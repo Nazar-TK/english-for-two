@@ -1,0 +1,614 @@
+/* Курс для двох голосів: А – хвоя, ліва половина кола; Б – ягода, права половина.
+   Головний колір телефона – колір того, чий він. */
+
+:root {
+  color-scheme: light dark;
+
+  --bg: #eaf0ee;
+  --surface: #fbfdfc;
+  --ink: #14211d;
+  --muted: #475851;
+  --line: #71827c;
+  --a: #0e6152;
+  --b: #b23a66;
+  --a-fill: #0e6152;
+  --b-fill: #a32f5a;
+  --a-soft: #9fdccb;
+  --b-soft: #f7a8bf;
+  --alert: #a3261b;
+  --warn-bg: #ffe2a8;
+  --warn-ink: #3a2800;
+
+  --me: var(--a);
+  --me-fill: var(--a-fill);
+  --partner-fill: var(--b-fill);
+  --on-fill: #fff;
+
+  --gap: 1rem;
+  --gap-l: 2rem;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --serif: ui-serif, "New York", "Noto Serif", Georgia, serif;
+}
+
+:root[data-profile="b"] {
+  --me: var(--b);
+  --me-fill: var(--b-fill);
+  --partner-fill: var(--a-fill);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1a17;
+    --surface: #1a2824;
+    --ink: #e8f1ee;
+    --muted: #a5b6b0;
+    --line: #6c7e78;
+    --a: #63c5af;
+    --b: #f291af;
+    --a-fill: #14705f;
+    --b-fill: #a83a62;
+    --alert: #ffa99c;
+    --warn-bg: #4a3706;
+    --warn-ink: #ffe9bd;
+  }
+}
+
+/* Основа */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  font: 112.5%/1.45 var(--sans);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+/* clip: блок заняття доходить до краю вікна, 100vw рахує і смугу прокрутки. */
+body { margin: 0; overflow-x: clip; }
+
+h1, h2, h3, p, ol, ul, dl, dd { margin: 0; }
+
+h1, h2, h3 { line-height: 1.15; text-wrap: balance; overflow-wrap: anywhere; }
+h1 { font-size: 2.25rem; font-weight: 800; letter-spacing: -0.02em; }
+h2 { font-size: 1.3rem; font-weight: 700; letter-spacing: -0.01em; }
+h3 { font-size: 1.05rem; font-weight: 700; }
+
+/* Англійська звучить іншим шрифтом, ніж українська. */
+:lang(en) { font-family: var(--serif); }
+
+a { color: var(--me); text-underline-offset: 0.2em; }
+
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 6px; }
+[tabindex="-1"]:focus { outline: none; }
+
+[hidden] { display: none !important; }
+
+/* Розкладка */
+
+#view, #notice > * {
+  max-width: 34rem;
+  margin: 0 auto;
+  padding-left: max(1.25rem, env(safe-area-inset-left));
+  padding-right: max(1.25rem, env(safe-area-inset-right));
+}
+
+#view {
+  padding-top: max(1rem, env(safe-area-inset-top));
+  padding-bottom: calc(2rem + env(safe-area-inset-bottom));
+}
+
+.screen, .stack { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--gap); }
+.screen { gap: 1.25rem; }
+.screen.is-loose { gap: 2rem; }
+.is-loose > .back + h1, .is-loose > h1 + .lead { margin-top: -0.75rem; }
+.aside { display: grid; gap: 0.75rem; margin-top: 1rem; }
+
+.lead { font-size: 1.1rem; }
+.hint { font-size: 0.9rem; color: var(--muted); }
+.center { text-align: center; }
+.error { color: var(--alert); font-weight: 600; }
+.error:empty { display: none; }
+.caution { font-weight: 600; }
+.note { padding-left: 1rem; border-left: 4px solid var(--me); }
+
+/* Дії */
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 3.5rem;
+  padding: 0.6rem 1.5rem;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  background: var(--me-fill);
+  color: var(--on-fill);
+  font: 700 1.1rem/1.2 var(--sans);
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.btn:active { transform: scale(0.98); }
+.btn:focus-visible { border-radius: 999px; }
+.btn-quiet { background: transparent; border-color: var(--me); color: var(--me); }
+.btn-small { width: auto; min-height: 2.75rem; justify-self: start; font-size: 1rem; }
+
+.link, .back, .links a, .bar a {
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+  min-height: 2.75rem;
+  min-width: 2.75rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--me);
+  font: 600 1rem/1.2 var(--sans);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+}
+.link { justify-self: center; }
+.back::before {
+  content: "";
+  width: 0.55em;
+  height: 0.55em;
+  margin: 0 0.5em 0 0.15em;
+  border: solid currentColor;
+  border-width: 0 0 2.5px 2.5px;
+  transform: rotate(45deg);
+}
+
+/* Знак: дві половини кола. Розмір задає font-size. */
+
+.halves { display: inline-flex; gap: 0.06em; font-size: 2.25rem; line-height: 1; flex: none; }
+.half { width: 0.5em; height: 1em; border: 0 solid var(--c); background: var(--c); }
+.half-a { --c: var(--a); border-radius: 1em 0 0 1em; }
+.half-b { --c: var(--b); border-radius: 0 1em 1em 0; }
+.half[data-off] { visibility: hidden; }
+.halves[data-who="both"] .half-a { transform: translateY(-0.14em); }
+.halves[data-who="both"] .half-b { transform: translateY(0.14em); }
+.halves.is-outline .half { background: transparent; border-width: 2px; }
+.halves.is-closed { gap: 0; padding: 0 0.03em; }
+.halves.is-closed .half { transform: none; }
+.halves.is-closed .half-b { margin-left: -1px; }
+
+.cover { padding: 1rem 0 0.5rem; }
+.cover .halves { font-size: 6rem; }
+
+/* Головна */
+
+.bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.me { display: flex; align-items: center; gap: 0.1rem; min-width: 0; font-weight: 700; }
+.me .halves { font-size: 1.5rem; gap: 0; }
+.me .half[data-off] { display: none; }
+.me-name { margin-left: 0.5rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bar a { flex: none; }
+
+.lessons { list-style: none; padding: 0; display: grid; gap: 0.25rem; }
+.lesson {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 0.25rem 1rem;
+  padding: 0.65rem 0;
+}
+.lesson .halves { min-width: 1.06em; }
+.lesson-title { font-weight: 700; line-height: 1.25; }
+
+.lesson.is-next, .focus {
+  --a: var(--a-soft);
+  --b: var(--b-soft);
+  margin: 0.25rem 0;
+  padding: 1.5rem 1rem 1rem;
+  border-radius: 1.75rem;
+  background: var(--me-fill);
+  color: var(--on-fill);
+}
+/* Наступне заняття. Окремо: блок є половиною кола власника, рівний край іде за край екрана.
+   Разом: поруч видно край другої половини, партнерової. */
+.lesson.is-next { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; margin: 0.75rem 0 1rem; padding: 1.75rem 1.5rem 1.5rem; }
+.lesson.is-next[data-who="a"] {
+  --bleed: calc(max(1.25rem, env(safe-area-inset-right)) + max(0px, (100vw - 34rem) / 2));
+  margin-right: calc(-1 * var(--bleed));
+  padding-left: 2.25rem;
+  padding-right: calc(var(--bleed) + 0.25rem);
+  border-radius: 5rem 0 0 5rem;
+}
+.lesson.is-next[data-who="b"] {
+  --bleed: calc(max(1.25rem, env(safe-area-inset-left)) + max(0px, (100vw - 34rem) / 2));
+  margin-left: calc(-1 * var(--bleed));
+  padding-left: calc(var(--bleed) + 0.25rem);
+  padding-right: 2.25rem;
+  border-radius: 0 5rem 5rem 0;
+}
+.lesson.is-next[data-who="both"] {
+  --seam: to right;
+  padding-right: 4rem;
+  border-radius: 3.5rem;
+  background: linear-gradient(var(--seam), var(--me-fill) calc(100% - 2.9rem), var(--bg) 0 calc(100% - 2.5rem), var(--partner-fill) 0);
+}
+:root[data-profile="b"] .lesson.is-next[data-who="both"] { --seam: to left; padding-right: 1.5rem; padding-left: 4rem; }
+.lesson.is-next h2 { font-size: 1.2rem; margin-bottom: 0.2rem; }
+.opening { display: grid; gap: 0.5rem; }
+.line { font-size: 1.9rem; line-height: 1.2; text-wrap: balance; }
+.focus { display: grid; gap: 1.25rem; }
+.is-next .btn, .focus .btn { background: #fff; color: #14211d; }
+.is-next :focus-visible, .focus :focus-visible { outline-color: #fff; }
+
+.review { display: flex; align-items: center; min-height: 2.75rem; }
+a.review { font-weight: 700; font-size: 1.1rem; }
+
+.links { display: flex; gap: 2rem; padding: 0.75rem 0 0; border-top: 1px solid var(--line); }
+
+.btn + h2 { margin-top: 1rem; }
+
+.loading { animation: appear 0s 0.4s both; }
+.loading.is-start { animation-delay: 1.5s; }
+@keyframes appear { from { visibility: hidden; } }
+
+/* Форми */
+
+.field { display: grid; gap: 0.5rem; }
+.field label[for] { font-weight: 700; }
+
+input[type="text"], textarea {
+  width: 100%;
+  min-height: 3.25rem;
+  padding: 0.7rem 1rem;
+  border: 2px solid var(--line);
+  border-radius: 0.9rem;
+  background: var(--surface);
+  color: var(--ink);
+  font: 1.1rem/1.4 var(--sans);
+}
+textarea { resize: vertical; }
+input[type="text"]:focus, textarea:focus { outline: none; border-color: var(--me); box-shadow: 0 0 0 2px var(--me); }
+
+/* Вибір половини: А ліворуч, Б праворуч. */
+.picker { display: flex; justify-content: center; gap: 0.5rem; padding: 0.75rem 0; }
+.pick { position: relative; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.pick input, .choice input { position: absolute; inset: 0; opacity: 0; margin: 0; width: 100%; height: 100%; cursor: pointer; }
+.pick-half {
+  display: grid;
+  place-items: center;
+  width: 6rem;
+  height: 12rem;
+  border: 3px solid var(--c);
+  color: var(--c);
+  font-size: 3.5rem;
+  font-weight: 800;
+}
+.pick-a { --c: var(--a); --fill: var(--a-fill); }
+.pick-b { --c: var(--b); --fill: var(--b-fill); }
+.pick-a .pick-half { border-radius: 12rem 0 0 12rem; padding-left: 1rem; }
+.pick-b .pick-half { border-radius: 0 12rem 12rem 0; padding-right: 1rem; }
+.pick input:checked + .pick-half { background: var(--fill); border-color: var(--fill); color: var(--on-fill); }
+.pick input:focus-visible + .pick-half { outline: 3px solid var(--ink); outline-offset: 3px; }
+
+.choice { display: flex; gap: 0.5rem; margin-top: 0.25rem; }
+.choice label { position: relative; flex: 1; }
+.choice span {
+  display: grid;
+  place-items: center;
+  min-height: 3.25rem;
+  border: 2px solid var(--line);
+  border-radius: 999px;
+  font-weight: 700;
+}
+.choice input:checked + span { background: var(--me-fill); border-color: var(--me-fill); color: var(--on-fill); }
+.choice input:focus-visible + span { outline: 3px solid var(--ink); outline-offset: 3px; }
+
+/* Заняття. Найбільше на екрані – англійська, яку кажеш або чуєш; українське навколо тихе. */
+
+.lesson-screen { gap: 1rem; }
+.lesson-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.25rem 1rem; }
+.step-name { font-size: 1.3rem; letter-spacing: -0.01em; }
+
+/* Довжина відрізка – хвилини кроку, поточний товщий. */
+.path { display: flex; align-items: center; gap: 0.2rem; width: 100%; height: 0.9rem; }
+.path span { flex-basis: 0; height: 0.3rem; border-radius: 1rem; background: var(--line); opacity: 0.45; }
+.path [data-at="done"] { background: var(--me); opacity: 1; }
+.path [data-at="now"] { height: 0.9rem; background: var(--me); opacity: 1; }
+
+.stage { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.1rem; }
+.task { font-size: 1.2rem; line-height: 1.35; }
+.field > .task { font-weight: 700; }
+.answer { display: grid; gap: 1rem; align-content: start; min-height: 8rem; }
+.answer .line, .turn { overflow-wrap: anywhere; }
+.is-hint .line { color: var(--me); }
+
+/* Твоя черга: порожня половина чекає на голос. */
+.turn { display: flex; align-items: center; gap: 1rem; min-height: 8rem; font-weight: 700; font-size: 1.2rem; }
+.turn .halves { font-size: 7rem; gap: 0; }
+.turn .half[data-off] { display: none; }
+.turn[data-who="b"] { flex-direction: row-reverse; justify-content: flex-end; }
+
+.marks { display: grid; grid-template-columns: repeat(auto-fit, minmax(7rem, 1fr)); gap: 0.5rem; }
+.marks.is-grades { grid-template-columns: minmax(0, 1fr); }
+
+.btn-sound::before {
+  content: "";
+  width: 0.5em;
+  height: 1em;
+  margin-right: 0.5em;
+  border-radius: 0 1em 1em 0;
+  background: currentColor;
+}
+
+/* Діалог: кожен голос має свою половину, звучить – половина повна. */
+.duo { display: flex; justify-content: center; gap: 0.5rem; padding: 0.5rem 0; }
+.voice { display: grid; gap: 0.75rem; justify-items: center; font-size: 1.2rem; }
+.voice-a { --c: var(--a); }
+.voice-b { --c: var(--b); }
+.voice-half { width: 6rem; height: 12rem; border: 3px solid var(--c); transition: background-color 0.15s; }
+.voice-a .voice-half { border-radius: 12rem 0 0 12rem; }
+.voice-b .voice-half { border-radius: 0 12rem 12rem 0; }
+.voice[data-speaking] .voice-half { background: var(--c); }
+
+.talk, .forms { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6rem; }
+.say { --c: var(--a); display: grid; gap: 0.2rem; padding: 0.8rem 1.1rem 0.9rem; border: 2px solid transparent; background: var(--surface); }
+.say-a { margin-right: 1.25rem; padding-left: 1.5rem; border-radius: 2.5rem 0.4rem 0.4rem 2.5rem; }
+.say-b { --c: var(--b); margin-left: 1.25rem; padding-right: 1.5rem; border-radius: 0.4rem 2.5rem 2.5rem 0.4rem; }
+.say[data-speaking] { border-color: var(--c); }
+.say-who { color: var(--c); font-weight: 700; }
+.say-line { font-size: 1.35rem; line-height: 1.3; }
+
+.forms { gap: 0.9rem; }
+.fix { display: grid; gap: 0.6rem; padding: 1rem 0 1.25rem; border: solid var(--line); border-width: 1px 0; }
+.fix-wrong { font-size: 1.35rem; color: var(--muted); }
+.fix del { text-decoration-thickness: 2px; text-decoration-color: var(--alert); }
+
+/* Таймер: половина кола власника – його час говорити. Сектор тане згори донизу,
+   а цифри стоять там, де була б друга половина. --left: частка часу, що лишилася. */
+@property --left { syntax: "<number>"; inherits: true; initial-value: 1; }
+
+.timer {
+  --d: min(13rem, 34vh);
+  --spent: var(--line);
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin: 0.25rem 0;
+  transition: --left 1s linear;
+}
+@supports (color: color-mix(in srgb, red, blue)) {
+  .timer { --spent: color-mix(in srgb, var(--me) 20%, transparent); }
+}
+.timer-half {
+  flex: none;
+  width: calc(var(--d) / 2);
+  height: var(--d);
+  border-radius: var(--d) 0 0 var(--d);
+  background: conic-gradient(from 180deg at 100% 50%, var(--me) calc(var(--left) * 180deg), var(--spent) 0);
+}
+.timer[data-who="b"] { flex-direction: row-reverse; }
+.timer[data-who="b"] .timer-half {
+  border-radius: 0 var(--d) var(--d) 0;
+  background: conic-gradient(from 0deg at 0% 50%, var(--spent) calc((1 - var(--left)) * 180deg), var(--me) 0);
+}
+/* Спільний час: два зсунуті півкола тануть разом. */
+.timer[data-who="both"] { --d: 8rem; margin: 0.5rem 0; }
+.timer-pair { flex: none; display: flex; gap: 0.25rem; }
+.timer-pair .timer-half { --me: var(--a); transform: translateY(-0.3rem); }
+.timer-pair .timer-half[data-half="b"] {
+  --me: var(--b);
+  transform: translateY(0.3rem);
+  border-radius: 0 var(--d) var(--d) 0;
+  background: conic-gradient(from 0deg at 0% 50%, var(--spent) calc((1 - var(--left)) * 180deg), var(--me) 0);
+}
+@supports (color: color-mix(in srgb, red, blue)) {
+  .timer-pair .timer-half { --spent: color-mix(in srgb, var(--me) 20%, transparent); }
+}
+.timer[data-who="both"] .timer-digits { font-size: min(3.7rem, 18vw); }
+.timer[data-who="both"] .timer-digits[data-long] { font-size: min(2.9rem, 14vw); }
+
+.timer-text { flex: 1; min-width: 0; }
+.timer[data-who="b"] .timer-text { text-align: right; }
+.timer-digits {
+  font-size: min(4.6rem, 22vw);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
+}
+.timer-digits[data-long] { font-size: min(3.4rem, 16vw); }
+.timer-note { min-height: 1.5em; margin-top: 0.4rem; font-weight: 700; }
+.timer-note[data-recording]::before {
+  content: "";
+  display: inline-block;
+  width: 0.65em;
+  height: 0.65em;
+  margin-right: 0.4em;
+  border-radius: 50%;
+  background: var(--alert);
+}
+
+.check { display: flex; align-items: center; gap: 0.75rem; min-height: 2.75rem; font-weight: 700; cursor: pointer; }
+.check input { flex: none; width: 1.5rem; height: 1.5rem; margin: 0; accent-color: var(--me-fill); }
+
+.model { font-size: 1.25rem; line-height: 1.5; }
+.advice, .hints { margin: 0; padding-left: 1.2rem; display: grid; gap: 0.5rem; }
+.fold-body.hints { padding: 0.25rem 0 1.25rem 1.2rem; }
+.hints [lang="en"] { font-size: 1.15rem; }
+.catch { gap: 0.4rem; }
+.takes { display: grid; gap: 1rem; }
+.take { display: grid; gap: 0.4rem; font-weight: 700; }
+.take audio { width: 100%; }
+
+/* Перед парним заняттям: дві половини поруч, своя повна, партнерова чекає. */
+.seats-title span { display: block; margin-top: 0.25rem; font-size: 1.4rem; }
+.seats { display: flex; justify-content: center; gap: 0.5rem; padding: 1rem 0; }
+.seat {
+  --d: min(14rem, 34vh);
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  width: calc(var(--d) / 2);
+  height: var(--d);
+  border: 3px solid var(--c);
+  color: var(--c);
+  font-weight: 700;
+}
+.seat-a { --c: var(--a); --fill: var(--a-fill); border-radius: var(--d) 0 0 var(--d); padding-left: 0.6rem; transform: translateY(-0.6rem); }
+.seat-b { --c: var(--b); --fill: var(--b-fill); border-radius: 0 var(--d) var(--d) 0; padding-right: 0.6rem; transform: translateY(0.6rem); }
+.seat[data-mine] { background: var(--fill); border-color: var(--fill); color: var(--on-fill); }
+.seat-letter { font-size: 4rem; font-weight: 800; line-height: 1; }
+
+/* Парні кроки: на телефон поглядають здалеку, тож текст великий. */
+.ask { list-style: none; padding: 0; display: grid; gap: 1.1rem; }
+.ask .line { font-size: 1.65rem; }
+.word-now { display: grid; gap: 0.5rem; align-content: center; min-height: 6rem; }
+.word-now .line { font-size: min(3.2rem, 14vw); line-height: 1.05; overflow-wrap: break-word; }
+.rescue { display: grid; gap: 0.7rem; margin: 0; padding-left: 1.5rem; }
+.rescue li::marker { font-weight: 700; color: var(--me); }
+.rescue [lang="en"] { font-size: 1.25rem; line-height: 1.3; }
+
+/* Те, що знаєш ти, – повна картка з твого боку; чого не знаєш – порожня, з боку партнера. */
+.part { --c: var(--a); display: grid; gap: 0.75rem; padding: 1.25rem 1.25rem 1.4rem; border: 2px solid transparent; background: var(--surface); }
+.part[data-who="a"] { border-radius: 2.75rem 0.5rem 0.5rem 2.75rem; padding-left: 1.75rem; }
+.part[data-who="b"] { --c: var(--b); border-radius: 0.5rem 2.75rem 2.75rem 0.5rem; padding-right: 1.75rem; }
+.part.is-open { background: none; border-color: var(--c); }
+.part h2 { color: var(--c); font-size: 1.1rem; }
+.part .task { font-weight: 700; }
+.part ul { padding-left: 1.1rem; display: grid; gap: 0.75rem; }
+.part li::marker { color: var(--c); }
+.part li { font-size: 1.2rem; line-height: 1.3; }
+.part li[lang="en"] { font-size: 1.4rem; }
+
+/* Репліка, яку можна сказати лише на цьому кроці. */
+.cue { display: grid; gap: 0.35rem; }
+
+/* «+ слово» під час розмови: завжди внизу екрана, під великим пальцем. */
+.word-bar {
+  position: sticky;
+  bottom: 0;
+  z-index: 1;
+  padding: 0.6rem 0 calc(0.6rem + env(safe-area-inset-bottom));
+  border-top: 1px solid var(--line);
+  background: var(--bg);
+}
+/* Фокус із клавіатури не ховається під цією смугою. */
+.stage :focus-visible { scroll-margin-bottom: 6rem; }
+.word, .word-form { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.5rem; }
+.word-form label { font-weight: 700; }
+.word-note { overflow-wrap: anywhere; }
+.word-note:empty { display: none; }
+
+/* Після розмови: записані слова. */
+.words { display: grid; gap: 0.75rem; padding-top: 0.5rem; }
+.words:focus { outline: none; }
+.word-list { list-style: none; padding: 0; border-bottom: 1px solid var(--line); }
+.word-row { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.6rem; padding: 0.8rem 0; border-top: 1px solid var(--line); }
+.word-row.is-taken { gap: 0.1rem; }
+.word-row label { font-weight: 700; }
+.word-row > .link { justify-self: start; }
+.word-uk { font-size: 1.2rem; font-weight: 700; }
+.word-uk, .word-row .say-line { overflow-wrap: anywhere; }
+.word-acts { display: flex; align-items: center; gap: 1.25rem; }
+
+/* Діагностика: відрізок шляху – частина, у поточній видно, скільки вже пройдено. */
+.path [style*="--passed"][data-at="now"] {
+  background: linear-gradient(to right, var(--me) calc(var(--passed) * 100%), transparent 0);
+  box-shadow: inset 0 0 0 2px var(--me);
+}
+.fold-body label { font-weight: 700; }
+
+/* Підсумок діагностики: одна відповідь – одна половина кола. Повна – без підказки, порожня – поки ні. */
+.tally { display: grid; gap: 1rem; }
+.tally > div { display: grid; gap: 0.4rem; }
+.tally-marks { --c: var(--me); display: flex; flex-wrap: wrap; gap: 0.3rem 0.45rem; min-height: 1.1rem; }
+.tally-marks span { width: 0.55rem; height: 1.1rem; border: 2px solid var(--c); border-radius: 1.1rem 0 0 1.1rem; }
+:root[data-profile="b"] .tally-marks span { border-radius: 0 1.1rem 1.1rem 0; }
+.tally-marks.is-clean span { background: var(--c); }
+.tally-marks.is-hint span { background: linear-gradient(to top, var(--c) 50%, transparent 0); }
+.facts.is-table { gap: 0; }
+.facts.is-table div { justify-content: space-between; padding: 0.4rem 0; border-top: 1px solid var(--line); }
+
+/* Довідник: погляд посеред розмови. Готове речення – перше й помітне, схема – тихо під ним. */
+.glance { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
+.reference { gap: 0.75rem; }
+.reference > h1 { font-weight: 600; letter-spacing: 0; }
+.reference > .stack { gap: 0.8rem; }
+.reference > .stack + .stack { margin-top: 1.5rem; }
+.glance.is-row { display: flex; flex-wrap: wrap; gap: 0.2rem 1.5rem; }
+.glance .say-line, .swap .say-line { font-size: 1.12rem; line-height: 1.25; }
+.glance .hint { font-size: 0.85rem; line-height: 1.3; }
+.swap { display: flex; flex-wrap: wrap; gap: 0.1rem 1rem; padding: 0.6rem 0; border: solid var(--line); border-width: 1px 0; }
+.swap .fix-wrong { font-size: 1.12rem; line-height: 1.25; }
+.search-label { font-size: 1.3rem; }
+
+/* Результати: аркуш, який побачить інша людина. Обрізаний край показує, що його можна гортати. */
+.sheet {
+  max-height: min(24rem, 52vh);
+  overflow-y: auto;
+  padding: 1rem 1.1rem;
+  border-radius: 0.4rem;
+  background: var(--surface);
+  font-size: 0.95rem;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+/* Слово й «Видалити» в один рядок; запитання стає під ними. */
+.word-row.is-line { grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 0.5rem 1rem; }
+.word-row.is-line > [role="alert"], .word-row.is-line > .marks { grid-column: 1 / -1; }
+.sheet + .hint { margin-top: 0.25rem; }
+.choice.is-many { flex-wrap: wrap; }
+.choice.is-many label { flex: 0 0 3.25rem; }
+
+/* На низькому екрані питання, таймер і кнопка мають бути видні разом. */
+@media (max-height: 700px) {
+  .timer { --d: 9.5rem; }
+  .stage .line { font-size: 1.6rem; }
+}
+
+/* Розгортки й списки */
+
+.fold { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.fold + .fold { border-top: 0; margin-top: -1.25rem; }
+.fold summary { display: flex; align-items: center; min-height: 3.25rem; font-weight: 700; cursor: pointer; list-style: none; }
+.fold summary::-webkit-details-marker { display: none; }
+.fold summary::after {
+  content: "";
+  flex: none;
+  width: 0.55em;
+  height: 0.55em;
+  margin: -0.25em 0.3em 0 auto;
+  border: solid currentColor;
+  border-width: 0 2.5px 2.5px 0;
+  transform: rotate(45deg);
+}
+.fold[open] summary::after { margin-top: 0.25em; transform: rotate(225deg); }
+.fold-body { display: grid; gap: 0.6rem; padding: 0.25rem 0 1.25rem; }
+
+.steps { display: grid; gap: 0.5rem; padding-left: 1.5rem; }
+.steps li::marker { font-weight: 700; color: var(--me); }
+
+.facts { display: grid; gap: 0.35rem; }
+.facts div { display: flex; flex-wrap: wrap; gap: 0 0.5rem; }
+.facts dt { color: var(--muted); }
+.facts dd { font-weight: 700; }
+
+/* Попередження про сховище */
+
+#notice > .warning {
+  display: grid;
+  gap: 0.5rem;
+  max-width: none;
+  padding-top: max(1rem, env(safe-area-inset-top));
+  padding-bottom: 1rem;
+  background: var(--warn-bg);
+  color: var(--warn-ink);
+}
+.warning > * { width: 100%; max-width: 31.5rem; margin: 0 auto; }
+.warning .btn { background: var(--warn-ink); color: var(--warn-bg); }
+.warning .hint { color: inherit; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; }
+  .btn:active { transform: none; }
+}

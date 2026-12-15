@@ -1,0 +1,352 @@
+{
+  "week": 1,
+  "title": "Знайомство",
+  "topic": "Хто ти, чим займаєшся і що любиш",
+  "englishOnly": 5,
+  "rule": {
+    "id": "present-simple-continuous",
+    "title": "Present Simple і Continuous: як буває і як зараз",
+    "when": "Present Simple – це про те, як є взагалі: ким працюєш, де живеш, що любиш, що робиш зазвичай. Коли знайомишся, майже все говориш саме так. Present Continuous – це про «зараз»: або просто в цю мить, або останнім часом. Наприклад, шукаєш квартиру чи вчишся водити.",
+    "how": [
+      { "pattern": "I / you / we / they + дія", "example": "I work downtown." },
+      { "pattern": "he / she / it + дія з -s", "example": "My sister works at a hospital." },
+      { "pattern": "don't / doesn't + дія", "example": "He doesn't drive." },
+      { "pattern": "do / does + хто + дія?", "example": "Where do you live?" },
+      { "pattern": "am / is / are + дія з -ing", "example": "I'm looking for a new place right now." },
+      { "pattern": "am / is / are + хто + дія з -ing?", "example": "What are you watching these days?" },
+      { "pattern": "like, want, know, need – без -ing, навіть коли це зараз", "example": "I want some coffee." }
+    ],
+    "mistake": {
+      "wrong": "Where you work?",
+      "right": "Where do you work?",
+      "why": "Українською питаємо просто «Де ти працюєш?», тому do губиться. В англійській воно потрібне: do для you і they, does для he і she. У швидкій мові do ледь чути, тож на слух його легко проґавити."
+    },
+    "prompts": [
+      { "uk": "Розкажи, як зазвичай починається твій день.", "sample": "I usually get up at seven and make coffee." },
+      { "uk": "Розкажи, що в тебе відбувається останнім часом: що вчиш, дивишся, шукаєш чи ремонтуєш.", "sample": "I'm learning to drive right now." },
+      { "uk": "Уяви, що поруч новий знайомий. Спитай, що він робить на вихідних.", "sample": "What do you usually do on weekends?" }
+    ],
+    "checks": [
+      { "uk": "Скажи одним реченням, що ти робиш зазвичай і що інакше саме цього тижня.", "sample": "I usually cook at home, but this week I'm just ordering pizza." },
+      { "uk": "Знайомий згадав свого брата. Спитай про нього: де живе, чим займається або що любить.", "sample": "What does your brother do?" }
+    ],
+    "card": {
+      "listenFor": "Чи є do або does у питаннях? Чи є -s після he і she? А коли мова про «зараз», чи є am, is, are і -ing?",
+      "examples": [
+        { "wrong": "What you do on weekends?", "right": "What do you do on weekends?" },
+        { "wrong": "She work at a school.", "right": "She works at a school." },
+        { "wrong": "I look for a job right now.", "right": "I'm looking for a job right now." }
+      ]
+    }
+  },
+  "small": {
+    "title": "a / an: маленьке слово перед професією",
+    "text": "Кажеш, ким працюєш, або вперше згадуєш якусь річ – став a. Українською ми кажемо просто «я вчитель», тому a найчастіше губиться саме тут: треба I'm a teacher. Якщо далі голосний звук, кажи an. Орієнтуйся на звук, а не на букву: an hour, бо h не вимовляємо.",
+    "examples": ["I'm a nurse.", "She's an engineer.", "We have a dog and two cats.", "It takes about an hour."]
+  },
+  "items": [
+    { "id": "w1-01", "rank": 1, "kind": "phrase", "uk": "Думка є, а слова ще не підібрались. Виграй собі кілька секунд: «Як би це сказати…»", "en": "How do I put it…", "example": "My boss is… how do I put it… a little loud." },
+    { "id": "w1-02", "rank": 2, "kind": "word", "uk": "зазвичай, як правило", "en": "usually", "example": "I usually get up around seven." },
+    { "id": "w1-03", "rank": 3, "kind": "phrase", "uk": "Не знаєш, як називається річ. Поясни через щось схоже: «Це щось на зразок…»", "en": "It's like a…", "example": "It's like a blanket, but with sleeves." },
+    { "id": "w1-04", "rank": 4, "kind": "word", "uk": "насправді, взагалі-то (але не «актуально»)", "en": "actually", "example": "I'm actually from a really small town." },
+    { "id": "w1-05", "rank": 5, "kind": "phrase", "uk": "Слово вилетіло з голови посеред речення. Спитай: «Як воно називається?»", "en": "What do you call it?", "example": "I need a, uh… What do you call it? A bottle opener!" },
+    { "id": "w1-06", "rank": 6, "kind": "word", "uk": "зайнятий: багато справ, немає часу", "en": "busy", "example": "I'm pretty busy this week." },
+    { "id": "w1-07", "rank": 7, "kind": "phrase", "uk": "Відповідаєш на питання про себе і хочеш почути те саме від людини: «А ти?»", "en": "How about you?", "example": "I live pretty close to here. How about you?" },
+    { "id": "w1-08", "rank": 8, "kind": "word", "uk": "здебільшого, переважно", "en": "mostly", "example": "I mostly work from home." },
+    { "id": "w1-09", "rank": 9, "kind": "phrase", "uk": "Скажи по-простому, чим захоплюєшся: «Дуже люблю…», «Фанатію від…»", "en": "I'm into…", "example": "I'm really into cooking these days.", "register": "informal" },
+    { "id": "w1-10", "rank": 10, "kind": "word", "uk": "колега: людина, з якою разом працюєш", "en": "coworker", "example": "I usually have lunch with a coworker." },
+    { "id": "w1-11", "rank": 11, "kind": "phrase", "uk": "Щойно познайомились. Спитай людину, чим вона заробляє на життя.", "en": "What do you do for a living?", "example": "So, what do you do for a living?" },
+    { "id": "w1-12", "rank": 12, "kind": "word", "uk": "по суті, якщо коротко", "en": "basically", "example": "I basically answer emails all day." },
+    { "id": "w1-13", "rank": 13, "kind": "phrase", "uk": "саме зараз, на цей момент", "en": "right now", "example": "I'm not working right now." },
+    { "id": "w1-14", "rank": 14, "kind": "word", "uk": "на неповний день, на пів ставки", "en": "part-time", "example": "She works part-time at a coffee shop." },
+    { "id": "w1-15", "rank": 15, "kind": "phrase", "uk": "Підкріпи свої слова: «точно», «сто відсотків»", "en": "for sure", "example": "It's a hard job, for sure.", "register": "informal" },
+    { "id": "w1-16", "rank": 16, "kind": "word", "uk": "улюблений", "en": "favorite", "example": "What's your favorite part of the day?" },
+    { "id": "w1-17", "rank": 17, "kind": "phrase", "uk": "бути з друзями без особливих планів: посидіти, погуляти, побалакати", "en": "hang out", "example": "We usually just hang out at my place.", "register": "informal" },
+    { "id": "w1-18", "rank": 18, "kind": "word", "uk": "коли весело й приємно (не плутай зі «смішно»)", "en": "fun", "example": "My job's a lot of fun, actually." },
+    { "id": "w1-19", "rank": 19, "kind": "phrase", "uk": "Зустрічаєш знайомого. Спитай, як справи, але без How are you?", "en": "How's it going?", "example": "Hey, Mark! How's it going?", "register": "informal" },
+    { "id": "w1-20", "rank": 20, "kind": "word", "uk": "класно, супер: так радіють добрій новині", "en": "awesome", "example": "You got the job? That's awesome!", "register": "informal" },
+    { "id": "w1-21", "rank": 21, "kind": "phrase", "uk": "Точної відповіді немає: «Коли як», «Дивлячись що»", "en": "It depends.", "example": "It depends. Some days I'm home by four." },
+    { "id": "w1-22", "rank": 22, "kind": "word", "uk": "район, де живеш, і люди навколо", "en": "neighborhood", "example": "I live in a really quiet neighborhood." },
+    { "id": "w1-23", "rank": 23, "kind": "phrase", "uk": "Людина каже щось про себе, а в тебе так само: «У мене теж», «І я»", "en": "Same here.", "example": "You hate Mondays? Same here.", "register": "informal" },
+    { "id": "w1-24", "rank": 24, "kind": "word", "uk": "товариський: легко знайомиться і любить бути серед людей", "en": "outgoing", "example": "My sister's really outgoing, but I'm kind of shy." },
+    { "id": "w1-25", "rank": 25, "kind": "phrase", "uk": "Розкажи, де минуло твоє дитинство.", "en": "I grew up in…", "example": "I grew up in a small town." }
+  ],
+  "lessons": [
+    {
+      "lesson": 1,
+      "mode": "solo",
+      "title": "Розкажи про себе",
+      "steps": [
+        { "type": "recall", "minutes": 3 },
+        {
+          "type": "listen",
+          "minutes": 4,
+          "lines": [
+            { "who": "Megan", "en": "Hey, how's it going? You're new here, right?", "uk": "Привіт, як воно? Ти ж тут недавно, так?" },
+            { "who": "Chris", "en": "Yeah, we just moved in. I'm Chris.", "uk": "Ага, ми щойно заїхали. Я Кріс." },
+            { "who": "Megan", "en": "Nice to meet you! I'm Megan. I live right upstairs. So, what do you do, Chris?", "uk": "Приємно познайомитись! Я Меган. Живу якраз над вами. То чим ти займаєшся, Крісе?" },
+            { "who": "Chris", "en": "I'm a cook. I work at a little place downtown. How about you?", "uk": "Я кухар. Працюю в маленькому закладі в центрі. А ти?" },
+            { "who": "Megan", "en": "I'm a nurse, but I'm not working right now. I'm home with the baby.", "uk": "Я медсестра, але зараз не працюю. Сиджу вдома з малюком." },
+            { "who": "Chris", "en": "Oh, wow. So you're pretty busy.", "uk": "Ого. То справ у тебе вистачає." },
+            { "who": "Megan", "en": "Yeah, just a little! What do you like to do when you're not cooking?", "uk": "Та є трохи! А що ти любиш робити, коли не готуєш?" },
+            { "who": "Chris", "en": "Honestly? I mostly sleep. But I'm really into music. I'm learning to play the… uh, what do you call it? It's like a tiny guitar.", "uk": "Чесно? Здебільшого сплю. Але ще дуже люблю музику. Зараз вчуся грати на цій… е-е, як вона називається? Типу малесенька гітара." },
+            { "who": "Megan", "en": "A ukulele?", "uk": "Укулеле?" },
+            { "who": "Chris", "en": "Yeah, a ukulele! I usually play at night, so… sorry.", "uk": "Так, укулеле! Граю зазвичай уночі, тож… вибач." },
+            { "who": "Megan", "en": "No worries. We're usually up anyway.", "uk": "Та нічого. Ми вночі зазвичай і так не спимо." }
+          ]
+        },
+        { "type": "rule", "minutes": 6 },
+        { "type": "take", "minutes": 5 },
+        {
+          "type": "talk3",
+          "minutes": 8,
+          "question": "So, tell me about yourself. What do you do, and what are you into?",
+          "model": "So, I'm Jen. I live just outside the city with my husband and our dog. I work at a small hotel. My job is… how do I put it… I fix everybody's problems. I usually work mornings, so I get up really early, like five thirty. But I like it, mostly because of my coworkers. They're great. When I'm not working, I'm really into cooking. I'm actually taking a class right now. This week we're making that French thing… what do you call it? It's like a really thin pancake. A crepe! On weekends I don't do much. I sleep in, I call my mom, we take the dog to the park. I'm not really a party person. So yeah, that's me. How about you?",
+          "support": {
+            "more": [
+              "I'm… and I live in…",
+              "I work at… / I'm a…",
+              "I usually… in the morning.",
+              "When I'm not working, I…",
+              "I'm really into…",
+              "Right now I'm learning… / looking for… / watching…",
+              "Слова, які стануть у пригоді: busy, mostly, actually, coworker, at home, on weekends",
+              "Слово загубилось? How do I put it… It's like a…"
+            ],
+            "less": [
+              "Почни з роботи, далі вільний час, а наприкінці додай, що в тебе відбувається зараз.",
+              "Слово не йде? Скажи How do I put it… і поясни простіше."
+            ]
+          }
+        },
+        { "type": "summary", "minutes": 2 }
+      ]
+    },
+    {
+      "lesson": 2,
+      "mode": "pair",
+      "title": "Поясни, коли бракує слова",
+      "steps": [
+        {
+          "type": "warmup",
+          "minutes": 3,
+          "questions": [
+            "How's your week going?",
+            "What do you usually do after dinner?",
+            "Are you watching anything good right now?",
+            "What are you really into these days?"
+          ]
+        },
+        {
+          "type": "describe",
+          "minutes": 8,
+          "a": [
+            { "en": "a pillow", "uk": "подушка" },
+            { "en": "an umbrella", "uk": "парасолька" },
+            { "en": "a fridge", "uk": "холодильник" },
+            { "en": "a neighbor", "uk": "сусід" },
+            { "en": "a haircut", "uk": "стрижка" },
+            { "en": "soup", "uk": "суп" }
+          ],
+          "b": [
+            { "en": "a mirror", "uk": "дзеркало" },
+            { "en": "scissors", "uk": "ножиці" },
+            { "en": "a suitcase", "uk": "валіза" },
+            { "en": "a dentist", "uk": "стоматолог" },
+            { "en": "a traffic jam", "uk": "затор" },
+            { "en": "a birthday cake", "uk": "торт на день народження" }
+          ]
+        },
+        {
+          "type": "roleplay",
+          "minutes": 10,
+          "scene": "Невеликий офіс, ранок. Ви вперше зустрілися на кухні й чекаєте, поки звариться кава. Хтось тут перший день, а хтось працює вже давно.",
+          "a": {
+            "role": "Сьогодні твій перший день. Ти ще нікого не знаєш.",
+            "goals": [
+              "Привітайся, назви себе і скажи, що сьогодні твій перший день.",
+              "Спитай, чим саме займається Б.",
+              "Дізнайся, де люди зазвичай обідають.",
+              "Розкажи, що любиш робити після роботи."
+            ]
+          },
+          "b": {
+            "role": "Ти працюєш тут уже три роки й знаєш усіх. Посаду вигадай або візьми свою.",
+            "goals": [
+              "Дізнайся, де А живе і як добирається на роботу.",
+              "Поясни свою роботу так, щоб зрозуміла навіть дитина.",
+              "Розкажи про когось із колег: яка це людина і що вона робить просто зараз.",
+              "Спитай, чим А захоплюється, і знайди щось спільне."
+            ]
+          },
+          "support": {
+            "more": [
+              "Hi, I'm… It's my first day.",
+              "So, what do you do here?",
+              "Where do people usually have lunch?",
+              "I mostly… and sometimes I…",
+              "That's Sam. He's really nice. He's talking to the boss right now.",
+              "Do you live around here? How about you?",
+              "Слово загубилось? What do you call it? It's like a…"
+            ],
+            "less": [
+              "На кожну відповідь став своє питання.",
+              "Не знаєш слова – опиши річ: It's like a…"
+            ]
+          }
+        },
+        { "type": "retry", "minutes": 4 },
+        { "type": "again", "minutes": 3 }
+      ]
+    },
+    {
+      "lesson": 3,
+      "mode": "solo",
+      "title": "Послухай і поговори",
+      "steps": [
+        { "type": "recall", "minutes": 3 },
+        {
+          "type": "excerpt",
+          "minutes": 4,
+          "url": "https://www.youtube.com/watch?v=Zg2_361CgzE",
+          "start": 136,
+          "end": 209,
+          "about": "Вулиця в Цинциннаті, США. Дівчина з мікрофоном питає офіціантку про роботу: що подобається, що ні, скільки годин вона працює. Зверни увагу на різницю: I do – як буває під час навчального року, I'm doing – як зараз. Наприкінці її питають і про заробіток. Для такого відео це нормально, а от новим знайомим це питання краще не ставити.",
+          "listenFor": [
+            "What do you do for a living?",
+            "favorite part about your job",
+            "basically",
+            "for sure",
+            "Right now, I'm doing",
+            "part-time"
+          ]
+        },
+        { "type": "take", "minutes": 4 },
+        {
+          "type": "claude",
+          "minutes": 12,
+          "topic": "Getting to know each other. You're Josh, my friendly new neighbor. We talk about what we do, what we usually do on weekdays and weekends, what we're into, and what we're busy with right now. Let me ask you questions too.",
+          "fallback": {
+            "question": "What's a normal week like for you? And what's different right now?",
+            "model": "Okay, so my normal week is pretty quiet. I work part-time at a bookstore, Monday to Thursday. I basically help people find stuff and drink way too much coffee. After work I usually go for a walk or hang out with my neighbor Kate. She talks, I listen. It works. But right now things are a little different. My brother's staying with me because he's looking for an apartment. So he's sleeping on my couch, and his stuff is everywhere. But he's also cooking every night, so I'm not complaining. My favorite day is Sunday, for sure. I don't set an alarm, I make pancakes, and I don't do anything useful. It's awesome.",
+            "support": {
+              "more": [
+                "On weekdays I usually…",
+                "I work… / I study… / I stay home with…",
+                "After work I mostly…",
+                "On weekends I hang out with…",
+                "My favorite day is… because…",
+                "But right now I'm …ing",
+                "This week I'm busy with…",
+                "Слова, які стануть у пригоді: part-time, basically, for sure, a lot of fun"
+              ],
+              "less": [
+                "Спершу розкажи, як буває зазвичай, а тоді – що зараз інакше.",
+                "Встав хоча б дві нові фрази цього тижня."
+              ]
+            }
+          }
+        },
+        { "type": "errors", "minutes": 4 },
+        { "type": "summary", "minutes": 1 }
+      ]
+    },
+    {
+      "lesson": 4,
+      "mode": "pair",
+      "title": "На вечірці",
+      "steps": [
+        {
+          "type": "warmup",
+          "minutes": 3,
+          "questions": [
+            "How's it going? Are you busy this week?",
+            "What's your favorite part of the day?",
+            "Who do you usually hang out with?",
+            "What do you do for fun when it's raining?"
+          ]
+        },
+        {
+          "type": "infogap",
+          "minutes": 8,
+          "goal": "У суботу ввечері ви смажите бургери й хочете запросити одного з п'яти нових сусідів. Потрібна людина, яка їсть м'ясо, не працює в суботу ввечері й зараз не в роз'їздах. З'ясуйте, хто це, і домовтеся, о котрій починати, щоб вистачило хоча б дві години посидіти разом.",
+          "a": {
+            "intro": "Ти знаєш про сусідів лише частину. Решту знає Б. Екран не показуй, розпитуй англійською.",
+            "facts": [
+              "Emma doesn't work on weekends, but she doesn't eat meat.",
+              "Jake loves burgers, and he's home this week.",
+              "Nicole eats everything.",
+              "Ryan loves burgers, and he doesn't work on weekends.",
+              "Olivia is traveling for work this week. She gets back on Monday.",
+              "You're helping a friend move on Saturday. You get home at seven."
+            ],
+            "ask": [
+              "Who works on Saturday night?",
+              "Is anybody out of town right now?",
+              "What do you know about Nicole?",
+              "Does anybody have to leave early?"
+            ]
+          },
+          "b": {
+            "intro": "Ти знаєш про сусідів лише частину. Решту знає А. Екран не показуй, розпитуй англійською.",
+            "facts": [
+              "Emma is home this week.",
+              "Jake works at a bar. He works every Saturday night.",
+              "Nicole works Monday to Friday, and she's home this week.",
+              "Ryan is staying with his parents in Texas right now. He gets back next week.",
+              "Olivia loves burgers, and she doesn't work on weekends.",
+              "Nicole runs on Sunday mornings, so she always goes home by ten on Saturdays."
+            ],
+            "ask": [
+              "Who doesn't eat meat?",
+              "Is anybody traveling right now?",
+              "What do you know about Nicole?",
+              "What are you doing on Saturday? When do you get home?"
+            ]
+          }
+        },
+        {
+          "type": "roleplay",
+          "minutes": 10,
+          "scene": "Вечірка у спільного друга. Ви вперше бачите одне одного й опинилися поруч біля столу з їжею. Грає музика, господар десь на кухні.",
+          "a": {
+            "role": "Ти живеш у цьому місті лише місяць і майже нікого тут не знаєш.",
+            "goals": [
+              "Заговори: привітайся, назви себе, скажи щось про вечірку або їжу.",
+              "Дізнайся, чим Б заробляє на життя і що в цій роботі найкраще.",
+              "Розкажи, що в тебе відбувається зараз, після переїзду.",
+              "Спитай, що тут люди роблять на вихідних."
+            ]
+          },
+          "b": {
+            "role": "Ти давно дружиш із господарем і знаєш тут майже всіх. Робота в тебе незвична: вигадай її.",
+            "goals": [
+              "Дізнайся, звідки А і чим займається.",
+              "Опиши свою роботу, але не називай професію одразу: хай А вгадає.",
+              "Розкажи про когось із гостей: хто це, яка це людина і що робить просто зараз.",
+              "Знайди дві речі, які ви обоє любите."
+            ]
+          },
+          "support": {
+            "more": [
+              "Hey, how's it going? I'm…",
+              "This is really good! Do you know what it is?",
+              "So, what do you do for a living?",
+              "What's your favorite part about it?",
+              "Right now I'm looking for… / learning…",
+              "What do people usually do here on weekends?",
+              "See that guy? That's Ben. He's… and right now he's …ing.",
+              "Really? I'm into that too!"
+            ],
+            "less": [
+              "Чуєш щось цікаве – розпитай далі, а вже потім розповідай про себе.",
+              "Сплутались думки? How do I put it… – і кажи простіше."
+            ]
+          }
+        },
+        { "type": "retry", "minutes": 4 },
+        { "type": "again", "minutes": 3 }
+      ]
+    }
+  ]
+}

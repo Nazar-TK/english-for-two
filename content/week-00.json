@@ -1,0 +1,46 @@
+{
+  "week": 0,
+  "speech": {
+    "question": "Tell me a little about yourself. What do you do, and what do you like to do when you're not working?",
+    "seconds": 120
+  },
+  "situations": [
+    { "uk": "Знайомий питає, як справи. Скажи, що все добре, і спитай те саме у відповідь.", "hint": "Pretty good…", "en": "Pretty good, thanks. How about you?" },
+    { "uk": "Тебе щойно познайомили з Еммою. Скажи, що приємно познайомитись.", "hint": "Nice to…", "en": "Nice to meet you, Emma." },
+    { "uk": "Людина сказала щось надто швидко. Попроси повторити.", "hint": "Sorry, could you…", "en": "Sorry, could you say that again?" },
+    { "uk": "Ти в кафе. Замов каву з собою.", "hint": "Can I get…", "en": "Can I get a coffee to go?" },
+    { "uk": "Розмовляєш із новим знайомим. Спитай, звідки він.", "hint": "So, where…", "en": "So, where are you from?" },
+    { "uk": "Тобі пропонують ще шматок піци, а ти вже не хочеш. Відмовся по-дружньому.", "hint": "I'm…", "en": "I'm good, thanks." },
+    { "uk": "Приміряєш куртку, а цінника немає. Спитай, скільки вона коштує.", "hint": "How much…", "en": "How much is this jacket?" },
+    { "uk": "Ти в ресторані. Спитай у працівника, де туалет.", "hint": "Excuse me, where's…", "en": "Excuse me, where's the restroom?" },
+    { "uk": "Друг запізнився на п'ять хвилин і вибачається. Скажи, що нічого страшного.", "hint": "No…", "en": "No worries." },
+    { "uk": "Тебе питають, що ти робиш вечорами. Зазвичай ти просто відпочиваєш удома.", "hint": "I usually…", "en": "I usually just relax at home." },
+    { "uk": "Подруга каже, що її взяли на нову роботу. Порадій за неї.", "hint": "That's…", "en": "That's awesome! Congratulations!" },
+    { "uk": "Подзвони другові: ти спізнишся хвилин на десять.", "hint": "Hey, I'm running…", "en": "Hey, I'm running about ten minutes late." },
+    { "uk": "Тебе питають, як минули вихідні. Нічого особливого: ви просто сиділи вдома й дивилися кіно.", "hint": "Pretty quiet. We just…", "en": "Pretty quiet. We just stayed home and watched a movie." },
+    { "uk": "Запропонуй знайомій якось цього тижня випити разом кави.", "hint": "Do you want to…", "en": "Do you want to grab coffee this week?" },
+    { "uk": "Тебе кличуть у гості в п'ятницю, але ти не можеш. Запропонуй суботу.", "hint": "I can't on Friday, but…", "en": "I can't on Friday, but how about Saturday?" },
+    { "uk": "Ти винаймаєш квартиру, і там не працює душ. Подзвони власникові й попроси глянути.", "hint": "Hi, the shower…", "en": "Hi, the shower isn't working. Could you take a look at it?" },
+    { "uk": "Ти в лікаря. Поясни, що горло болить уже три дні.", "hint": "I've had…", "en": "I've had a sore throat for three days." },
+    { "uk": "Тобі потрібен штопор, а слово вилетіло з голови. Поясни, що це за річ.", "hint": "It's a thing you…", "en": "It's a thing you use to open wine bottles." },
+    { "uk": "Другові не сподобався фільм, а тобі якраз навпаки. Заперечуй м'яко й поясни чому.", "hint": "I don't know, I actually…", "en": "I don't know, I actually liked it. The ending was great." },
+    { "uk": "Подруга хоче звільнитися, бо їй мало платять. Почни з «На твоєму місці…» і порадь спершу попросити підвищення.", "hint": "If I were you…", "en": "If I were you, I'd ask for a raise first." }
+  ],
+  "sentences": [
+    { "week": 1, "uk": "Знайомий розповідає про дружину. Спитай, де вона працює.", "hint": "Where…", "en": "Where does she work?" },
+    { "week": 1, "uk": "Зазвичай ти їздиш на роботу автобусом, а цього тижня ходиш пішки. Скажи це.", "hint": "I usually take the bus, but…", "en": "I usually take the bus, but this week I'm walking to work." },
+    { "week": 2, "uk": "Розкажи про свій район: біля дому є дві гарні кав'ярні.", "hint": "There…", "en": "There are two good coffee shops near my place." },
+    { "week": 2, "uk": "Порівняй нову квартиру зі старою: вона менша, зате набагато тихіша.", "hint": "The new apartment is…", "en": "The new apartment is smaller, but it's a lot quieter." },
+    { "week": 3, "uk": "Розкажи про вчора: ішов дощ, тож ви залишилися вдома.", "hint": "It…", "en": "It rained yesterday, so we stayed home." },
+    { "week": 3, "uk": "Розкажи історію: ви саме вечеряли, коли хтось постукав у двері.", "hint": "We were…", "en": "We were having dinner when somebody knocked on the door." },
+    { "week": 5, "uk": "Тебе кличуть гуляти в суботу, але на цей день у тебе вже домовлена зустріч із сестрою. Поясни.", "hint": "Sorry, I'm…", "en": "Sorry, I'm meeting my sister on Saturday." },
+    { "week": 5, "uk": "Спитай у друзів, що вони збираються робити влітку.", "hint": "What are you…", "en": "What are you going to do this summer?" },
+    { "week": 6, "uk": "Спитай знайомого, чи доводилося йому бувати в Іспанії.", "hint": "Have you…", "en": "Have you ever been to Spain?" },
+    { "week": 6, "uk": "Вам пропонують фільм, а ви його вже бачили: дивилися минулого року. Скажи це.", "hint": "We've already…", "en": "We've already seen it. We watched it last year." },
+    { "week": 7, "uk": "Скажи, що, можливо, пропустиш вечірку, бо завтра рано вставати.", "hint": "I might…", "en": "I might skip the party because I have to get up early." },
+    { "week": 9, "uk": "Друг просить допомогти з переїздом. Завтра ти мусиш працювати, а от у неділю можеш.", "hint": "I have to work tomorrow, but…", "en": "I have to work tomorrow, but I can help you on Sunday." },
+    { "week": 10, "uk": "Ви в ресторані. Ввічливо попроси офіціанта принести ще води.", "hint": "Could we…", "en": "Could we get some more water, please?" },
+    { "week": 11, "uk": "Пообіцяй подзвонити, якщо сьогодні раніше закінчиш роботу.", "hint": "If I get off work early…", "en": "If I get off work early, I'll call you." },
+    { "week": 11, "uk": "Помрій уголос: якби ж у тебе було більше вільного часу, то було б і більше подорожей.", "hint": "If I had…", "en": "If I had more free time, I'd travel more." }
+  ]
+}
