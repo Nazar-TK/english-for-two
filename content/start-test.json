@@ -1,0 +1,901 @@
+{
+  "tasks": [
+    {
+      "id": "t-be",
+      "type": "choose",
+      "topic": "be",
+      "text": "My parents ___ at home today.",
+      "options": [
+        "is",
+        "are",
+        "без слова"
+      ],
+      "answers": [
+        "are"
+      ],
+      "why": "Батьків двоє, тому are. Англійською «є» не пропускають.",
+      "wrong": {
+        "is": "Is – для однієї людини, а батьків двоє: are.",
+        "без слова": "Українською дієслова тут немає, а англійською потрібне are."
+      }
+    },
+    {
+      "id": "t-present-simple",
+      "type": "choose",
+      "topic": "present-simple",
+      "text": "My sister ___ at a bank. She likes her job.",
+      "options": [
+        "work",
+        "is work",
+        "works"
+      ],
+      "answers": [
+        "works"
+      ],
+      "why": "Після she й однієї людини дієслово має -s.",
+      "wrong": {
+        "work": "Сестра – she, тому works.",
+        "is work": "Work – уже дієслово, is зайве, а -s потрібне: works."
+      }
+    },
+    {
+      "id": "t-present-simple-questions",
+      "type": "choose",
+      "topic": "present-simple-questions",
+      "text": "What time ___ up every day?",
+      "options": [
+        "do you get",
+        "you get",
+        "are you get"
+      ],
+      "answers": [
+        "do you get"
+      ],
+      "why": "Після what time потрібне do, потім you, потім дієслово.",
+      "wrong": {
+        "you get": "Після питального слова бракує do.",
+        "are you get": "Get – дієслово, тому питаємо з do."
+      }
+    },
+    {
+      "id": "t-possessives-pronouns",
+      "type": "choose",
+      "topic": "possessives-pronouns",
+      "text": "This isn't your phone. It's ___.",
+      "options": [
+        "my",
+        "mine",
+        "me"
+      ],
+      "answers": [
+        "mine"
+      ],
+      "why": "Mine стоїть саме, без назви речі.",
+      "wrong": {
+        "my": "My потребує речі після себе: my phone. Саме по собі – mine.",
+        "me": "Me – це «мене, мені». «Мій» без назви речі – mine."
+      }
+    },
+    {
+      "id": "t-have",
+      "type": "choose",
+      "topic": "have",
+      "text": "My brother ___ two kids.",
+      "options": [
+        "have",
+        "is have",
+        "has"
+      ],
+      "answers": [
+        "has"
+      ],
+      "why": "Після he й однієї людини – has.",
+      "wrong": {
+        "have": "Have – для I, you, we, they. Брат – he: has.",
+        "is have": "Have – уже дієслово, is зайве: has."
+      }
+    },
+    {
+      "id": "t-there-is",
+      "type": "choose",
+      "topic": "there-is",
+      "text": "I'm hungry. – ___ a good café near here. Let's go!",
+      "options": [
+        "There is",
+        "Is",
+        "There are"
+      ],
+      "answers": [
+        "There is"
+      ],
+      "why": "Уперше кажемо, що десь щось є: there is.",
+      "wrong": {
+        "Is": "Українською «Тут поруч є кафе», а англійською на початку потрібне there: There is.",
+        "There are": "Кафе одне, тому there is."
+      }
+    },
+    {
+      "id": "t-present-continuous",
+      "type": "choose",
+      "topic": "present-continuous",
+      "text": "Josh can't talk right now. He ___.",
+      "options": [
+        "drives",
+        "is driving",
+        "driving"
+      ],
+      "answers": [
+        "is driving"
+      ],
+      "why": "Дія триває просто зараз: is + дієслово з -ing.",
+      "wrong": {
+        "drives": "Drives – про звичку. Просто зараз – is driving.",
+        "driving": "Форма на -ing сама не стоїть, перед нею потрібне is."
+      }
+    },
+    {
+      "id": "t-simple-or-continuous",
+      "type": "choose",
+      "topic": "simple-or-continuous",
+      "text": "Anna speaks three languages. Listen! Now she ___ Spanish.",
+      "options": [
+        "speaks",
+        "speak",
+        "is speaking"
+      ],
+      "answers": [
+        "is speaking"
+      ],
+      "why": "Перше речення – про вміння, друге – про цю хвилину.",
+      "wrong": {
+        "speaks": "Speaks – як буває зазвичай. Listen і now кажуть, що це просто зараз: is speaking.",
+        "speak": "Про цю хвилину кажемо is speaking."
+      }
+    },
+    {
+      "id": "t-stative-verbs",
+      "type": "choose",
+      "topic": "stative-verbs",
+      "text": "Look, that's Tom! I ___ him.",
+      "options": [
+        "am knowing",
+        "know",
+        "am know"
+      ],
+      "answers": [
+        "know"
+      ],
+      "why": "Know – стан, а не дія, тож без -ing навіть про зараз.",
+      "wrong": {
+        "am knowing": "Know зазвичай не має форми на -ing: I know.",
+        "am know": "Know – уже дієслово, am зайве."
+      }
+    },
+    {
+      "id": "t-articles",
+      "type": "choose",
+      "topic": "articles",
+      "text": "What does your mom do? – She's ___ doctor.",
+      "options": [
+        "the",
+        "без артикля",
+        "a"
+      ],
+      "answers": [
+        "a"
+      ],
+      "why": "Про професію кажемо з a: одна з багатьох лікарів.",
+      "wrong": {
+        "the": "The doctor – це той самий лікар, якого ми обоє знаємо. Про професію – a.",
+        "без артикля": "Одна людина чи річ не стоїть сама: a doctor."
+      }
+    },
+    {
+      "id": "t-some-any",
+      "type": "choose",
+      "topic": "some-any",
+      "text": "I can't pay. I don't have ___ money with me.",
+      "options": [
+        "any",
+        "no",
+        "a"
+      ],
+      "answers": [
+        "any"
+      ],
+      "why": "У запереченні – any.",
+      "wrong": {
+        "no": "Don't – уже «не». Друге заперечення зайве: any.",
+        "a": "Гроші не рахуємо поштучно, тому не a, а any."
+      }
+    },
+    {
+      "id": "t-quantity",
+      "type": "choose",
+      "topic": "quantity",
+      "text": "Hurry up! We don't have ___ time.",
+      "options": [
+        "many",
+        "much",
+        "a few"
+      ],
+      "answers": [
+        "much"
+      ],
+      "why": "Час не рахуємо поштучно: much.",
+      "wrong": {
+        "many": "Many – для того, що рахуємо: many days. Час – much.",
+        "a few": "A few – для того, що рахуємо. Час – much."
+      }
+    },
+    {
+      "id": "t-was-were",
+      "type": "choose",
+      "topic": "was-were",
+      "text": "We ___ at a party last night.",
+      "options": [
+        "was",
+        "are",
+        "were"
+      ],
+      "answers": [
+        "were"
+      ],
+      "why": "Про минуле з we – were.",
+      "wrong": {
+        "was": "Was – з I, he, she, it. З we – were.",
+        "are": "Last night – це минуле: were."
+      }
+    },
+    {
+      "id": "t-past-simple",
+      "type": "fill",
+      "topic": "past-simple",
+      "text": "We ___ to the beach last Sunday.",
+      "hint": "go",
+      "answers": [
+        "went"
+      ],
+      "why": "Минула форма go – went.",
+      "wrong": {
+        "goed": "Go має свою минулу форму: went.",
+        "go": "Last Sunday – це минуле: went.",
+        "were go": "Were тут зайве: went."
+      }
+    },
+    {
+      "id": "t-past-simple-questions",
+      "type": "fill",
+      "topic": "past-simple-questions",
+      "text": "Did you ___ Anna yesterday?",
+      "hint": "see",
+      "answers": [
+        "see"
+      ],
+      "why": "Минуле вже показує did, тому see не міняється.",
+      "wrong": {
+        "saw": "Did уже показує минуле, тож дієслово у звичайній формі: see.",
+        "seen": "Після did – звичайна форма: see."
+      }
+    },
+    {
+      "id": "t-past-continuous",
+      "type": "choose",
+      "topic": "past-continuous",
+      "text": "I didn't hear the phone. When you called, I ___.",
+      "options": [
+        "was sleeping",
+        "slept",
+        "am sleeping"
+      ],
+      "answers": [
+        "was sleeping"
+      ],
+      "why": "У ту мить дія тривала: was sleeping.",
+      "wrong": {
+        "slept": "У момент дзвінка сон уже тривав, тому was sleeping.",
+        "am sleeping": "Мова про минуле: was sleeping."
+      }
+    },
+    {
+      "id": "t-past-simple-or-continuous",
+      "type": "choose",
+      "topic": "past-simple-or-continuous",
+      "text": "We were watching a movie when suddenly the lights ___ out.",
+      "options": [
+        "were going",
+        "went",
+        "go"
+      ],
+      "answers": [
+        "went"
+      ],
+      "why": "Фільм тривав, а світло згасло раптом: коротка подія – went.",
+      "wrong": {
+        "were going": "Це одна коротка подія, вона не тривала: went out.",
+        "go": "Мова про минуле: went out."
+      }
+    },
+    {
+      "id": "t-used-to",
+      "type": "choose",
+      "topic": "used-to",
+      "text": "When I was a kid, we ___ in a small town. Now we live in the city.",
+      "options": [
+        "use to live",
+        "are used to live",
+        "used to live"
+      ],
+      "answers": [
+        "used to live"
+      ],
+      "why": "Колись було, тепер ні: used to + дієслово.",
+      "wrong": {
+        "use to live": "У твердженні потрібне -d: used to live.",
+        "are used to live": "Are зайве: be used to – це «бути звиклим»."
+      }
+    },
+    {
+      "id": "t-prepositions-place",
+      "type": "choose",
+      "topic": "prepositions-place",
+      "text": "Maya can't come now. She's ___ work until six.",
+      "options": [
+        "on",
+        "at",
+        "to"
+      ],
+      "answers": [
+        "at"
+      ],
+      "why": "«На роботі» – at work.",
+      "wrong": {
+        "on": "Українське «на» тут не on, а at: at work.",
+        "to": "To – це «куди?». А вона вже там: at work."
+      }
+    },
+    {
+      "id": "t-prepositions-time",
+      "type": "choose",
+      "topic": "prepositions-time",
+      "text": "My birthday is ___ Friday.",
+      "options": [
+        "in",
+        "at",
+        "on"
+      ],
+      "answers": [
+        "on"
+      ],
+      "why": "Із днями тижня – on.",
+      "wrong": {
+        "in": "In – для місяця чи року. День – on.",
+        "at": "At – для години. День – on."
+      }
+    },
+    {
+      "id": "t-prepositions-movement",
+      "type": "choose",
+      "topic": "prepositions-movement",
+      "text": "Come ___ my party on Saturday!",
+      "options": [
+        "to",
+        "on",
+        "in"
+      ],
+      "answers": [
+        "to"
+      ],
+      "why": "Куди? – to.",
+      "wrong": {
+        "on": "«На вечірку» – це «куди?», тому to.",
+        "in": "Рух до місця чи події – to."
+      }
+    },
+    {
+      "id": "t-going-to",
+      "type": "choose",
+      "topic": "going-to",
+      "text": "Look at those black clouds! It ___ rain.",
+      "options": [
+        "going to",
+        "is going to",
+        "goes to"
+      ],
+      "answers": [
+        "is going to"
+      ],
+      "why": "Видно, до чого йде: is going to.",
+      "wrong": {
+        "going to": "Бракує is: It is going to rain.",
+        "goes to": "Це «ходить кудись». «Схоже, буде» – is going to."
+      }
+    },
+    {
+      "id": "t-will",
+      "type": "choose",
+      "topic": "will",
+      "text": "I'm cold. – Wait, I ___ the window for you.",
+      "options": [
+        "close",
+        "closing",
+        "will close"
+      ],
+      "answers": [
+        "will close"
+      ],
+      "why": "Рішення просто під час розмови – will.",
+      "wrong": {
+        "close": "Це ще не зроблено, ти щойно вирішуєш: will close.",
+        "closing": "Форма на -ing сама не стоїть. Рішення на місці – will close."
+      }
+    },
+    {
+      "id": "t-present-continuous-plans",
+      "type": "choose",
+      "topic": "present-continuous-plans",
+      "text": "I can't come tomorrow night. I ___ my sister for dinner.",
+      "options": [
+        "am meeting",
+        "meet",
+        "meeting"
+      ],
+      "answers": [
+        "am meeting"
+      ],
+      "why": "Зустріч уже домовлено: am meeting.",
+      "wrong": {
+        "meet": "I meet – це звичка. Домовлена зустріч – I'm meeting my sister.",
+        "meeting": "Перед формою на -ing потрібне am."
+      }
+    },
+    {
+      "id": "t-present-perfect",
+      "type": "fill",
+      "topic": "present-perfect",
+      "text": "___ you ever been to Italy?",
+      "answers": [
+        "Have"
+      ],
+      "why": "Досвід за все життя: have + been.",
+      "wrong": {
+        "Did": "Been потребує have: Have you ever been…?",
+        "Were": "З ever been потрібне have.",
+        "Are": "З ever been потрібне have.",
+        "Do": "Been потребує have, а не do."
+      }
+    },
+    {
+      "id": "t-just-already-yet",
+      "type": "choose",
+      "topic": "just-already-yet",
+      "text": "Wait, please. I haven't finished my coffee ___.",
+      "options": [
+        "already",
+        "yet",
+        "still"
+      ],
+      "answers": [
+        "yet"
+      ],
+      "why": "«Ще не» в кінці речення – yet.",
+      "wrong": {
+        "already": "Already – «уже». «Ще не» – yet.",
+        "still": "Still стоїть перед haven't. У кінці – yet."
+      }
+    },
+    {
+      "id": "t-perfect-or-past",
+      "type": "choose",
+      "topic": "perfect-or-past",
+      "text": "I ___ Tom yesterday. He looks great!",
+      "options": [
+        "have seen",
+        "see",
+        "saw"
+      ],
+      "answers": [
+        "saw"
+      ],
+      "why": "Yesterday – закінчений час, тому Past Simple.",
+      "wrong": {
+        "have seen": "З yesterday Present Perfect не вживають: saw.",
+        "see": "Yesterday – це минуле: saw."
+      }
+    },
+    {
+      "id": "t-for-since",
+      "type": "choose",
+      "topic": "for-since",
+      "text": "We met in college. I ___ her since 2019.",
+      "options": [
+        "have known",
+        "know",
+        "am knowing"
+      ],
+      "answers": [
+        "have known"
+      ],
+      "why": "Почалося тоді й триває досі: have known.",
+      "wrong": {
+        "know": "Українською «знаю з 2019», а англійською із since – have known.",
+        "am knowing": "Із since потрібне have, а know не має -ing."
+      }
+    },
+    {
+      "id": "t-present-perfect-continuous",
+      "type": "choose",
+      "topic": "present-perfect-continuous",
+      "text": "I'm so tired! I ___ since six this morning.",
+      "options": [
+        "am working",
+        "have been working",
+        "work"
+      ],
+      "answers": [
+        "have been working"
+      ],
+      "why": "Почалося о шостій і триває досі: have been working.",
+      "wrong": {
+        "am working": "Am working – лише про зараз. Із since six – have been working.",
+        "work": "Work – про звичку. Із since six – have been working."
+      }
+    },
+    {
+      "id": "t-perfect-simple-or-continuous",
+      "type": "choose",
+      "topic": "perfect-simple-or-continuous",
+      "text": "I ___ five emails so far this morning.",
+      "options": [
+        "have been writing",
+        "am writing",
+        "have written"
+      ],
+      "answers": [
+        "have written"
+      ],
+      "why": "Сказано, скільки зроблено: have written.",
+      "wrong": {
+        "have been writing": "Це про сам процес. А тут результат, п'ять листів: have written.",
+        "am writing": "So far – «на цю мить уже»: have written."
+      }
+    },
+    {
+      "id": "t-comparatives",
+      "type": "fill",
+      "topic": "comparatives",
+      "text": "My new phone is ___ than my old one.",
+      "hint": "cheap",
+      "answers": [
+        "cheaper"
+      ],
+      "why": "Коротке слово отримує -er.",
+      "wrong": {
+        "more cheap": "Cheap – коротке слово, тому не more, а cheaper.",
+        "cheap": "Перед than потрібна форма порівняння: cheaper.",
+        "more cheaper": "Досить одного: або more, або -er. Тут cheaper.",
+        "cheapest": "Cheapest – «найдешевший». Перед than – cheaper."
+      }
+    },
+    {
+      "id": "t-as-as",
+      "type": "choose",
+      "topic": "as-as",
+      "text": "Today is ___ hot as yesterday.",
+      "options": [
+        "so",
+        "as",
+        "more"
+      ],
+      "answers": [
+        "as"
+      ],
+      "why": "Однаково: as hot as.",
+      "wrong": {
+        "so": "«Так само, як» – as … as.",
+        "more": "Далі стоїть as, а не than: as hot as."
+      }
+    },
+    {
+      "id": "t-too-enough",
+      "type": "choose",
+      "topic": "too-enough",
+      "text": "He's only fifteen. He isn't ___ to drive.",
+      "options": [
+        "old enough",
+        "enough old",
+        "too old"
+      ],
+      "answers": [
+        "old enough"
+      ],
+      "why": "Enough стоїть після ознаки.",
+      "wrong": {
+        "enough old": "Порядок навпаки: old enough.",
+        "too old": "Too old – «застарий». А йому лише 15: isn't old enough."
+      }
+    },
+    {
+      "id": "t-can-could",
+      "type": "choose",
+      "topic": "can-could",
+      "text": "My sister ___ very well.",
+      "options": [
+        "can to swim",
+        "can swim",
+        "can swims"
+      ],
+      "answers": [
+        "can swim"
+      ],
+      "why": "Після can дієслово без to і без -s.",
+      "wrong": {
+        "can to swim": "Після can слово to не потрібне.",
+        "can swims": "Після can дієслово без -s."
+      }
+    },
+    {
+      "id": "t-should",
+      "type": "choose",
+      "topic": "should",
+      "text": "You look sick. You ___ a doctor.",
+      "options": [
+        "should to see",
+        "should seeing",
+        "should see"
+      ],
+      "answers": [
+        "should see"
+      ],
+      "why": "Після should дієслово без to.",
+      "wrong": {
+        "should to see": "Після should слово to не потрібне.",
+        "should seeing": "Після should дієслово у звичайній формі."
+      }
+    },
+    {
+      "id": "t-have-to-must",
+      "type": "choose",
+      "topic": "have-to-must",
+      "text": "Tomorrow is Sunday, so I ___ get up early. I can stay in bed!",
+      "options": [
+        "don't have to",
+        "must not",
+        "haven't to"
+      ],
+      "answers": [
+        "don't have to"
+      ],
+      "why": "«Не мушу» – don't have to.",
+      "wrong": {
+        "must not": "Must not – «заборонено». «Не мушу» – don't have to.",
+        "haven't to": "Have to заперечуємо з do: don't have to."
+      }
+    },
+    {
+      "id": "t-first-conditional",
+      "type": "choose",
+      "topic": "first-conditional",
+      "text": "If it ___ tomorrow, we'll stay home.",
+      "options": [
+        "will rain",
+        "rains",
+        "rained"
+      ],
+      "answers": [
+        "rains"
+      ],
+      "why": "Після if про майбутнє – Present Simple.",
+      "wrong": {
+        "will rain": "Українською «буде дощ», але після if will не ставимо: rains.",
+        "rained": "Tomorrow і we'll – реальне майбутнє: rains."
+      }
+    },
+    {
+      "id": "t-second-conditional",
+      "type": "fill",
+      "topic": "second-conditional",
+      "text": "If I ___ more money, I would buy a house. But I don't.",
+      "hint": "have",
+      "answers": [
+        "had"
+      ],
+      "why": "Уявна ситуація: після if – минула форма.",
+      "wrong": {
+        "have": "Це уявна ситуація, далі стоїть would: had.",
+        "would have": "Would – лише в другій частині. Після if – had.",
+        "will have": "Після if will не ставимо. Ситуація уявна: had."
+      }
+    },
+    {
+      "id": "t-i-wish",
+      "type": "choose",
+      "topic": "i-wish",
+      "text": "It's so cold here. I wish it ___ warmer.",
+      "options": [
+        "is",
+        "will be",
+        "were"
+      ],
+      "answers": [
+        "were"
+      ],
+      "why": "Після I wish про теперішнє – минула форма. У розмові часто й was: I wish it was warmer. Обидва правильні.",
+      "wrong": {
+        "is": "Насправді не тепло, тому після wish минула форма: were.",
+        "will be": "Після I wish will не ставимо: were."
+      }
+    },
+    {
+      "id": "t-to-or-ing",
+      "type": "choose",
+      "topic": "to-or-ing",
+      "text": "I enjoy ___ for my friends.",
+      "options": [
+        "to cook",
+        "cooking",
+        "cook"
+      ],
+      "answers": [
+        "cooking"
+      ],
+      "why": "Після enjoy – форма на -ing.",
+      "wrong": {
+        "to cook": "Want to, але enjoy -ing: enjoy cooking.",
+        "cook": "Після enjoy потрібна форма на -ing."
+      }
+    },
+    {
+      "id": "t-verb-preposition",
+      "type": "choose",
+      "topic": "verb-preposition",
+      "text": "I always listen ___ music in the car.",
+      "options": [
+        "at",
+        "без прийменника",
+        "to"
+      ],
+      "answers": [
+        "to"
+      ],
+      "why": "«Слухати щось» – listen to.",
+      "wrong": {
+        "at": "At буває з look. А listen – to.",
+        "без прийменника": "Українською «слухати музику», а англійською listen to music."
+      }
+    },
+    {
+      "id": "t-phrasal-verbs",
+      "type": "choose",
+      "topic": "phrasal-verbs",
+      "text": "The music is too loud. Please ___.",
+      "options": [
+        "turn it down",
+        "turn down it",
+        "turn it up"
+      ],
+      "answers": [
+        "turn it down"
+      ],
+      "why": "Тихіше – turn down, а it стоїть усередині.",
+      "wrong": {
+        "turn down it": "It, them, me стоять усередині: turn it down.",
+        "turn it up": "Turn up – «зробити гучніше»."
+      }
+    },
+    {
+      "id": "t-passive",
+      "type": "choose",
+      "topic": "passive",
+      "text": "This house ___ in 1950.",
+      "options": [
+        "built",
+        "was built",
+        "is built"
+      ],
+      "answers": [
+        "was built"
+      ],
+      "why": "Дім не будував, його збудували: was built.",
+      "wrong": {
+        "built": "Дім не будував сам: потрібне was.",
+        "is built": "1950 – минуле: was built."
+      }
+    },
+    {
+      "id": "t-relative-clauses",
+      "type": "choose",
+      "topic": "relative-clauses",
+      "text": "The woman ___ lives next door is a nurse.",
+      "options": [
+        "which",
+        "what",
+        "who"
+      ],
+      "answers": [
+        "who"
+      ],
+      "why": "Про людину – who.",
+      "wrong": {
+        "which": "Which – про речі. Про людину – who.",
+        "what": "What не з'єднує речення так, як українське «що». Про людину – who."
+      }
+    },
+    {
+      "id": "t-linking-words",
+      "type": "choose",
+      "topic": "linking-words",
+      "text": "We stayed home ___ it was raining.",
+      "options": [
+        "because",
+        "because of",
+        "so"
+      ],
+      "answers": [
+        "because"
+      ],
+      "why": "Далі ціле речення з причиною: because.",
+      "wrong": {
+        "because of": "Because of – перед назвою речі: because of the rain.",
+        "so": "So вводить наслідок, а дощ – причина: because."
+      }
+    },
+    {
+      "id": "t-past-perfect",
+      "type": "choose",
+      "topic": "past-perfect",
+      "text": "When we got to the station, the train ___, so we waited for the next one.",
+      "options": [
+        "has left",
+        "had left",
+        "leaves"
+      ],
+      "answers": [
+        "had left"
+      ],
+      "why": "Поїзд поїхав ще до того: had left.",
+      "wrong": {
+        "has left": "Has left – про теперішнє. Раніше за інше минуле – had left.",
+        "leaves": "Мова про минуле: had left."
+      }
+    },
+    {
+      "id": "t-reported-speech",
+      "type": "choose",
+      "topic": "reported-speech",
+      "text": "Josh ___ me that he was busy.",
+      "options": [
+        "told",
+        "said",
+        "spoke"
+      ],
+      "answers": [
+        "told"
+      ],
+      "why": "Сказати комусь – tell: told me.",
+      "wrong": {
+        "said": "Said не бере людину одразу: said to me, але told me.",
+        "spoke": "Speak – «говорити». Сказати комусь, що… – told me."
+      }
+    },
+    {
+      "id": "t-indirect-questions",
+      "type": "choose",
+      "topic": "indirect-questions",
+      "text": "Do you know where ___?",
+      "options": [
+        "does she live",
+        "lives she",
+        "she lives"
+      ],
+      "answers": [
+        "she lives"
+      ],
+      "why": "Усередині іншого питання порядок звичайний: where she lives.",
+      "wrong": {
+        "does she live": "Питання вже почалося з Do you know. Далі звичайний порядок: where she lives.",
+        "lives she": "Спершу хто, потім дієслово: she lives."
+      }
+    }
+  ]
+}

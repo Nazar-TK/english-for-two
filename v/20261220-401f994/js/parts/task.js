@@ -1,0 +1,205 @@
+// Одне завдання: вигляд і те, як відповідь змінює чернетку аркуша.
+// Чернетка: { run, typed: { id: текст у полі }, notes: { id: { kind: 'layout' | 'same' | 'untouched' } | { kind: 'compare', text } } }.
+// run – прогін із core/practice.js; typed і notes – те, чого прогін не знає, але має пережити перезавантаження.
+import { h, mixed } from '../dom.js';
+import { check, lexiconOf, normalize } from '../core/answers.js';
+import { createRun, submit } from '../core/practice.js';
+import { optionOrder } from '../core/order.js';
+import { TENSE_TOPICS } from '../core/program.js';
+import { timeline } from './timeline.js';
+
+const PASSING = new Set(['right', 'typo']);
+const CYRILLIC = /\p{Script=Cyrillic}/u;
+
+// Що робити, коли автор не дав ask.
+const DEFAULT_ASK = {
+  choose: 'Вибери варіант.',
+  fill: 'Впиши пропущене.',
+  fix: 'Виправ помилку й напиши речення правильно.',
+  build: 'Склади речення з цих шматків.',
+  translate: 'Переклади англійською.',
+};
+
+const lexicons = new WeakMap();
+// Слова тижня для перевірки одруків; один раз на файл.
+export function lexiconFor(file) {
+  if (!file) return new Set();
+  if (!lexicons.has(file)) lexicons.set(file, lexiconOf(file));
+  return lexicons.get(file);
+}
+
+export const blankDraft = (ids, size, retry) => ({ run: createRun(ids, size, { retry }), typed: {}, notes: {} });
+
+const isObj = v => Boolean(v) && typeof v === 'object' && !Array.isArray(v);
+
+// Чернетка з того самого списку завдань; інакше (вміст тижня змінився чи запис зіпсований) – null.
+export function validDraft(draft, ids) {
+  const run = draft?.run;
+  if (!isObj(draft) || !isObj(run) || !Array.isArray(run.ids) || !isObj(run.entries) || !isObj(draft.typed) || !isObj(draft.notes)) return null;
+  return run.ids.length === ids.length && run.ids.every((id, i) => id === ids[i]) ? draft : null;
+}
+
+const without = (obj, id) => Object.fromEntries(Object.entries(obj).filter(([k]) => k !== id));
+
+// Завдання закрите: правильно або відповідь уже показано.
+export const isSettled = e => Boolean(e && (PASSING.has(e.last) || e.shown));
+
+// Текст у полі, поки людина нічого не вводила. У fix – саме речення з помилкою, щоб його виправити.
+export const startText = task => (task.type === 'fix' ? task.text : '');
+// У fix надіслано речення як є, з тією самою помилкою.
+export const isUnchanged = (task, text) => task.type === 'fix' && normalize(text) === normalize(task.text);
+const UNCHANGED = 'Тут є помилка.';
+// Enter у fix, якого ще не чіпали: спроби не забираємо.
+export const UNTOUCHED = 'Виправ речення й натисни Enter.';
+
+// Лінія часу теми для завдання: лише в часах. topics – Map id → тема з grammar.json.
+export const tenseLine = (topics, task) => (TENSE_TOPICS.has(task.topic) ? topics?.get(task.topic)?.timeline ?? null : null);
+
+// Відповідь на завдання. → { draft, verdict }; verdict 'empty' | 'same' | 'layout' | 'compare' | 'right' | 'typo' | 'wrong'.
+// Порожнє, розкладка, порівняння й той самий текст удруге спроби не витрачають.
+// fix без змін: 'empty', а з asIs (людина справді надіслала речення як є) – помилка.
+export function answerDraft(draft, task, text, lexicon, { asIs = false } = {}) {
+  const { id } = task;
+  const notes = without(draft.notes, id);
+  const unchanged = isUnchanged(task, text);
+  if (unchanged && !asIs) return { draft, verdict: 'empty' };
+  const { verdict } = unchanged ? { verdict: 'wrong' } : check(task, text, lexicon);
+  if (verdict === 'empty') return { draft, verdict };
+  if (verdict === 'layout') return { draft: { ...draft, notes: { ...notes, [id]: { kind: 'layout' } } }, verdict };
+  if (verdict === 'compare') return { draft: { ...draft, notes: { ...notes, [id]: { kind: 'compare', text } } }, verdict };
+  const run = submit(draft.run, id, { verdict, text });
+  if (run === draft.run) return { draft: { ...draft, notes: { ...notes, [id]: { kind: 'same' } } }, verdict: 'same' };
+  return { draft: { ...draft, run, notes }, verdict };
+}
+
+// «Так само» чи «Помилка» після порівняння зі зразком.
+export function selfDraft(draft, task, same) {
+  const note = draft.notes[task.id];
+  if (note?.kind !== 'compare') return draft;
+  const run = submit(draft.run, task.id, { verdict: same ? 'right' : 'wrong', text: note.text, self: true });
+  return { ...draft, run, notes: without(draft.notes, task.id) };
+}
+
+/* Вигляд */
+
+const en = text => h('span', { lang: 'en' }, text);
+const say = text => (CYRILLIC.test(text) ? mixed(text) : en(text));
+
+// Речення з пропуском: ___ стає позначеним місцем, або полем, або вибраним словом.
+function withGap(text, gap) {
+  const [before, ...rest] = text.split('___');
+  if (!rest.length) return [text];
+  return [before, gap, rest.join('___')];
+}
+
+// Лінія часу під поясненням; null, якщо її не намалювати.
+export function lineBox(line) {
+  const drawn = line && timeline(line);
+  return drawn ? h('div', { class: 'task-line' }, drawn) : null;
+}
+
+function verdictView(task, { entry, note, lexicon, onSelf, retry, silent, line }) {
+  if (note?.kind === 'layout') {
+    return h('div', { class: 'verdict is-hint is-note' },
+      h('p', null, 'Схоже, увімкнено українську розкладку. Перемкни на англійську й перевір ще раз. Спробу не витрачено.'));
+  }
+  if (note?.kind === 'untouched') {
+    return h('div', { class: 'verdict is-hint is-note' }, h('p', null, UNTOUCHED));
+  }
+  if (note?.kind === 'compare') {
+    return h('div', { class: 'verdict is-compare is-note' },
+      h('p', null, 'Такого варіанта немає в списку, тож порівняй сам. Зразок:'),
+      h('p', { class: 'sample', lang: 'en' }, task.answers[0]),
+      h('p', null, 'Твоя відповідь означає те саме й без помилок?'),
+      h('div', { class: 'actions' },
+        h('button', { type: 'button', class: 'btn btn-quiet', onclick: () => onSelf(true) }, 'Так само'),
+        h('button', { type: 'button', class: 'btn btn-quiet', onclick: () => onSelf(false) }, 'Помилка')));
+  }
+  if (!entry) return null;
+  if (silent) return h('p', { class: 'task-said' }, entry.text ? 'Записано' : 'Записано: не знаю');
+  const unchanged = entry.last === 'wrong' && isUnchanged(task, entry.text);
+  const result = unchanged ? { verdict: 'wrong', why: `${UNCHANGED} ${entry.shown ? task.why : 'Знайди її й виправ речення.'}` } : check(task, entry.text, lexicon);
+  const self = result.verdict === 'compare';
+  const why = h('p', null, mixed(result.why ?? task.why));
+  if (PASSING.has(entry.last)) {
+    return h('div', { class: 'verdict is-right' },
+      result.verdict === 'typo'
+        ? h('p', null, h('strong', null, 'Правильно, але перевір слово: ', en(result.typo.right)))
+        : h('p', null, h('strong', null, 'Правильно')),
+      self && h('p', null, 'Зразок: ', en(task.answers[0])),
+      why,
+      lineBox(line));
+  }
+  return h('div', { class: 'verdict is-wrong' },
+    // Одна спроба: «Ще ні» обіцяло б другу.
+    h('p', null, h('strong', null, self ? 'Помилка' : retry ? 'Ще ні' : 'Не так')),
+    why,
+    entry.shown
+      ? h('p', { class: 'right-answer' }, self ? 'Зразок: ' : 'Правильна відповідь: ', say(task.answers[0]))
+      : h('p', null, 'Спробуй ще раз.'),
+    note?.kind === 'same' && !entry.shown && h('p', { class: 'same' }, 'Та сама відповідь. Подивись на пояснення вище.'));
+}
+
+function body(task, { entry, value, settled, silent, number, onInput, onAnswer, onEnter }) {
+  const label = `Відповідь до завдання ${number ?? ''}`.trim();
+  const input = () => h('input', {
+    type: 'text', class: 'answer', lang: 'en', value, readonly: settled, autocomplete: 'off', autocapitalize: 'off',
+    spellcheck: 'false', 'aria-label': label, 'aria-invalid': !settled && entry?.last === 'wrong' ? 'true' : null,
+    oninput: event => onInput(event.target.value),
+    onkeydown: event => {
+      if (event.key !== 'Enter' || event.isComposing) return;
+      event.preventDefault();
+      if (!event.repeat) onEnter();
+    },
+    // У fix поле починається з речення з помилкою: виділяємо його, щоб можна було й переписати, й виправити.
+    onfocus: event => { if (!settled && task.type === 'fix' && event.target.value === task.text) event.target.select?.(); },
+  });
+  if (task.type === 'choose') {
+    const right = settled && !silent && PASSING.has(entry.last);
+    const shownGap = h('span', { class: right ? 'gap is-filled' : 'gap' }, right || (silent && entry?.text) ? entry.text : h('span', { class: 'sr' }, 'пропуск'));
+    return [
+      h('p', { class: 'task-text', lang: CYRILLIC.test(task.text) ? null : 'en' }, withGap(task.text, shownGap)),
+      h('div', { class: 'options', role: 'group', 'aria-label': `Варіанти до завдання ${number ?? ''}`.trim() },
+        optionOrder(task.id, task.options).map(option => {
+          const chosen = entry?.text === option;
+          const mark = silent ? (chosen && 'is-said') : (settled && option === task.answers[0]) ? 'is-right' : chosen && entry.last === 'wrong' ? 'is-wrong' : null;
+          return h('button', {
+            type: 'button', class: ['option', mark].filter(Boolean).join(' '), lang: CYRILLIC.test(option) ? null : 'en',
+            'aria-pressed': chosen ? 'true' : 'false', disabled: settled, onclick: () => onAnswer(option),
+          }, option);
+        })),
+    ];
+  }
+  if (task.type === 'fill') {
+    return h('p', { class: 'task-text', lang: 'en' }, withGap(task.text, input()),
+      task.hint && h('span', { class: 'hint' }, ` (${task.hint})`));
+  }
+  if (task.type === 'build') {
+    return [
+      h('ul', { class: 'parts', lang: 'en', 'aria-label': 'Шматки речення' }, task.parts.map(p => h('li', null, p))),
+      input(),
+    ];
+  }
+  if (task.type === 'translate') return [h('p', { class: 'task-text' }, mixed(task.uk)), input()];
+  return [h('p', { class: 'task-text', lang: 'en' }, task.text), input()];
+}
+
+// Завдання на аркуші. entry – з practice.entry(); text – введене в поле; note – підказка, що спроби не витратила.
+// onInput(text), onEnter() – Enter у полі, onAnswer(text) – вибір варіанта, onSelf(same), onFlag(on).
+// silent – тест: без оцінки й пояснень, onGiveUp – «Не знаю».
+// retry – чи буде друга спроба; line – лінія часу під правильною відповіддю (null – без неї).
+export function taskView(task, { entry = null, text, note = null, number = null, flagged = false, lexicon = new Set(), retry = true, silent = false, line = null, onInput = () => {}, onEnter = () => {}, onAnswer = () => {}, onSelf = () => {}, onGiveUp = () => {}, onFlag = () => {} } = {}) {
+  const settled = isSettled(entry);
+  const state = settled && silent ? 'is-said' : settled ? (PASSING.has(entry.last) ? 'is-right' : 'is-wrong') : 'is-open';
+  const value = text ?? entry?.text ?? startText(task);
+  return h('li', { class: `task ${state}${!settled && entry?.last === 'wrong' ? ' is-retry' : ''}`, 'data-task': task.id },
+    h('div', { class: 'task-head' },
+      number !== null && h('span', { class: 'task-num', 'aria-hidden': 'true' }, String(number)),
+      h('p', { class: 'task-ask' }, mixed(task.ask ?? DEFAULT_ASK[task.type] ?? ''))),
+    h('div', { class: 'task-body' }, body(task, { entry, value, settled, silent, number, onInput, onAnswer, onEnter })),
+    verdictView(task, { entry, note, lexicon, onSelf, retry, silent, line }),
+    silent && !settled && h('p', { class: 'task-skip' }, h('button', { type: 'button', class: 'link', onclick: onGiveUp }, 'Не знаю')),
+    h('div', { class: 'flag' }, flagged
+      ? [h('span', null, 'Позначено: тут щось не так. '), h('button', { type: 'button', class: 'link', onclick: () => onFlag(false) }, 'Зняти позначку')]
+      : h('button', { type: 'button', class: 'link', onclick: () => onFlag(true) }, 'Тут щось не так')));
+}

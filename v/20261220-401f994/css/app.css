@@ -1,0 +1,871 @@
+/* Golos Text: змінний шрифт, ліцензія OFL поруч із файлами. */
+@font-face {
+  font-family: "Golos Text";
+  src: url("fonts/GolosText-cyrillic.woff2") format("woff2");
+  font-weight: 400 900;
+  font-display: swap;
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: "Golos Text";
+  src: url("fonts/GolosText-latin.woff2") format("woff2");
+  font-weight: 400 900;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+    U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  --ink: #10233f;
+  --desk: #dfe6ef;
+  --sheet: #ffffff;
+  --soft: #51627c;
+  --line: #b7c3d3;
+  --blue: #1c55c9;
+  --blue-deep: #13419e;
+  --marker: #ffe34d;
+  --right: #146440;
+  --right-bg: #e3f6ea;
+  --wrong: #a52a18;
+  --wrong-bg: #fdeae6;
+  --past: #6a45d6;
+  --now: #d93a1c;
+  --future: #08757f;
+
+  /* Відтінки тих самих кольорів: тонка лінія на аркуші, права колонка, виділений рядок, увага. */
+  --hair: #dde3ec;
+  --side: #f3f6fa;
+  --pick: #eaf1ff;
+  --caution: #fff6c8;
+  --past-bg: #ebe6fb;
+  --now-bg: #fde6df;
+  --future-bg: #dff1f2;
+
+  --radius: 6px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body, h1, h2, h3, p, ol, ul, table { margin: 0; padding: 0; }
+ol, ul { list-style: none; }
+h1, h2, h3 { font-size: inherit; line-height: 1.25; text-wrap: balance; }
+p { text-wrap: pretty; }
+button, input, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+a { color: inherit; }
+[hidden] { display: none !important; }
+
+html { color-scheme: light; background: var(--desk); -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { color: var(--ink); background: var(--desk); font: 400 16px/1.5 "Golos Text", system-ui, sans-serif; }
+#view { min-height: 100vh; }
+
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; border-radius: 3px; }
+/* Заголовок, куди фокус ставить скрипт: читач екрана його читає, рамка навколо нього зайва. #view – лише сайт, не друк. */
+#view :is(h1, h2, h3)[tabindex="-1"]:focus-visible { outline: 0; }
+
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+mark { background: var(--marker); color: inherit; padding: 1px 3px; border-radius: 2px; }
+/* Частина слова: без полів і заокруглень, щоб слово читалося цілим. */
+mark.is-part { padding-inline: 0; border-radius: 0; }
+
+/* ---------- Кнопки ---------- */
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 44px; padding: 8px 20px;
+  border: 1.5px solid transparent; border-radius: var(--radius);
+  font-weight: 600; line-height: 1.25; white-space: nowrap;
+}
+.btn-main { min-height: 48px; padding-inline: 24px; background: var(--blue); color: #fff; font-size: 17px; }
+.btn-main:hover { background: var(--blue-deep); }
+.btn-quiet { border-color: var(--blue); background: var(--sheet); color: var(--blue); }
+.btn-quiet:hover { background: var(--pick); }
+.btn:active { translate: 0 1px; }
+.btn:disabled { opacity: .55; cursor: default; }
+
+/* Кнопка «Послухати»; під час звучання – «Зупинити». */
+.say {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-width: 40px; min-height: 40px; padding: 0 12px;
+  border: 1.5px solid var(--line); border-radius: 20px; background: var(--sheet);
+  color: var(--blue); font-size: 15px; font-weight: 600; line-height: 1;
+}
+.say:hover { border-color: var(--blue); background: var(--pick); }
+.say:focus-visible { border-radius: 20px; }
+.say.is-playing { border-color: var(--blue); background: var(--blue); color: #fff; }
+.say-trouble { margin-left: 8px; color: var(--wrong); font-size: 15px; font-weight: 400; }
+
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; }
+
+/* ---------- Три колонки ---------- */
+
+.desk { display: grid; grid-template-columns: 264px minmax(0, 1fr) 360px; min-height: 100vh; }
+.desk.no-side { grid-template-columns: 264px minmax(0, 1fr); }
+
+.sheet { padding: 36px 48px 64px; background: var(--sheet); }
+.sheet > * { max-width: 860px; }
+.sheet h1 { font-size: 32px; font-weight: 700; line-height: 1.15; letter-spacing: -.015em; }
+.lead { margin-top: 8px; max-width: 62ch; color: var(--soft); }
+.alone { min-height: 100vh; }
+.alone .actions { margin-top: 24px; }
+
+.side { padding: 40px 30px 48px; background: var(--side); border-left: 1px solid var(--line); }
+.side section + section { margin-top: 32px; }
+.side h2 { font-size: 17px; font-weight: 700; }
+.side section:first-child h2 { font-size: 20px; }
+.side p { margin-top: 6px; }
+.side .btn { margin-top: 14px; }
+
+.pages { margin-top: 4px; }
+.pages li { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; border-bottom: 1px solid var(--hair); }
+.pages a { flex: 1; padding: 8px 0; text-decoration-color: var(--line); text-underline-offset: 4px; }
+.pages a:hover { color: var(--blue); text-decoration-color: currentColor; }
+.pages li > span { color: var(--soft); font-size: 15px; white-space: nowrap; }
+
+/* ---------- Навігація ---------- */
+
+.rail { position: sticky; top: 0; align-self: start; max-height: 100vh; overflow-y: auto; scrollbar-width: thin; padding: 16px 14px 0; }
+.rail-top { padding: 0 10px; }
+.logo { display: grid; text-decoration: none; line-height: 1.35; }
+.logo strong { font-size: 18px; font-weight: 700; }
+.pair { color: var(--soft); font-size: 14px; overflow-wrap: anywhere; }
+.logo:hover strong { color: var(--blue); }
+.menu { display: none; }
+
+.skip { position: absolute; left: 14px; top: -100px; z-index: 1; }
+.skip:focus { top: 12px; }
+
+.find {
+  display: flex; align-items: center; gap: 8px;
+  min-height: 40px; margin: 10px 0 12px; padding: 6px 11px;
+  border: 1px solid var(--line); border-radius: var(--radius); background: var(--sheet);
+  color: var(--soft); font-size: 14.5px; letter-spacing: -.01em; text-decoration: none; white-space: nowrap;
+}
+.find::before {
+  content: ""; flex: none; width: 16px; height: 16px;
+  background: currentColor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='6.800' cy='6.800' r='5'/%3E%3Cpath d='m10.700 10.700 3.800 3.800'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.find:hover { border-color: var(--blue); color: var(--ink); }
+
+.rail h2 { font-size: 14px; font-weight: 600; color: var(--soft); }
+.rail section > h2:not(:has(button)) { padding: 0 10px 2px; }
+.rail li a, .rail-part { border-radius: 5px; font-size: 15px; line-height: 1.3; }
+.rail li a { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 40px; padding: 6px 10px; text-decoration: none; }
+.rail li a:hover, .rail-part:hover { background: #cfd9e6; }
+.rail-lessons a { padding-left: 30px !important; }
+.rail li a[aria-current] { background: var(--blue); color: #fff; font-weight: 600; }
+
+.rail-part {
+  position: relative; display: grid; width: 100%; min-height: 48px; padding: 4px 34px 4px 10px;
+  border: 0; background: none; text-align: left; font-weight: 400; color: var(--ink);
+}
+.rail-part-name { font-size: 14px; font-weight: 600; color: var(--soft); }
+.rail-part::after {
+  content: ""; position: absolute; right: 14px; top: 50%; width: 8px; height: 8px; margin-top: -6px;
+  border: solid var(--soft); border-width: 0 2px 2px 0; rotate: 45deg;
+}
+.rail-part[aria-expanded="true"]::after { margin-top: -2px; rotate: 225deg; }
+
+/* Завжди під рукою: тижні прокручуються над ними. */
+.rail-links { position: sticky; bottom: 0; margin-top: 8px; padding: 6px 0 8px; border-top: 1px solid var(--line); background: var(--desk); }
+
+.rail-due { display: inline-grid; place-items: center; min-width: 24px; height: 22px; margin-left: 8px; padding: 0 7px; border-radius: 11px; background: var(--ink); color: #fff; font-size: 13px; font-weight: 600; }
+
+/* Знаки стану: різні фігури, не лише різні кольори. */
+.mark { position: relative; flex: none; width: 14px; height: 14px; border-radius: 50%; }
+.mark.is-todo { border: 1.5px solid #7587a0; }
+.mark.is-active { border: 2px solid var(--blue); background: linear-gradient(90deg, var(--blue) 50%, transparent 50%); }
+.mark.is-next { background: var(--blue); }
+.mark.is-done::before {
+  content: ""; position: absolute; left: 4px; top: 0; width: 6px; height: 11px;
+  border: solid var(--right); border-width: 0 2.5px 2.5px 0; rotate: 42deg;
+}
+[aria-current] .mark.is-todo { border-color: #fff; }
+[aria-current] .mark.is-active { border-color: #fff; background: linear-gradient(90deg, #fff 50%, transparent 50%); }
+[aria-current] .mark.is-next { background: #fff; }
+[aria-current] .mark.is-done::before { border-color: #fff; }
+
+/* ---------- Тиждень ---------- */
+
+.next {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 32px;
+  margin-top: 24px; padding: 18px 20px; border-radius: 8px; background: var(--pick);
+}
+.next > div { flex: 1 1 320px; }
+.next.is-ahead { background: var(--caution); }
+
+.plan { margin-top: 26px; border-bottom: 1px solid var(--hair); }
+.plan li { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 8px 24px; padding: 18px 20px; border-top: 1px solid var(--hair); }
+.plan li:hover:has(a) { background: var(--side); }
+.plan h2 { font-size: 20px; font-weight: 700; }
+.plan h2 a { text-decoration-line: none; }
+/* Увесь рядок відкриває урок. */
+.plan h2 a::after { content: ""; position: absolute; inset: 0; }
+.plan h2 a:focus-visible { outline: 0; }
+.plan h2 a:focus-visible::after { outline: 3px solid var(--blue); outline-offset: -3px; border-radius: 8px; }
+.plan li:hover h2 a { color: var(--blue); text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1.5px; }
+.plan p { color: var(--soft); }
+.plan-text > p { margin-top: 4px; }
+.plan .plan-stop { color: var(--ink); font-weight: 600; }
+.plan .is-next { border-color: transparent; border-radius: 8px; background: var(--pick); }
+.plan .is-next + li { border-color: transparent; }
+.plan .plan-done { display: grid; grid-template-columns: auto auto; align-items: center; gap: 0 10px; flex: none; color: var(--right); font-weight: 600; }
+.plan-done small { grid-column: 2; color: var(--soft); font-size: 14px; font-weight: 400; }
+.plan.is-waiting h2 { color: var(--soft); }
+
+.basic { margin-top: 20px; padding: 0 20px; }
+.basic h2 { font-size: 17px; }
+.basic h2 a { display: inline-block; padding: 10px 0; text-decoration-color: var(--line); text-underline-offset: 4px; }
+.basic h2 a:hover { color: var(--blue); text-decoration-color: currentColor; }
+.basic p { color: var(--soft); }
+
+.go-link { display: inline-block; margin-top: 16px; padding: 8px 0; color: var(--blue); font-weight: 600; text-underline-offset: 4px; }
+.sheet > .lead + .actions { margin: 28px 0 24px; }
+
+/* ---------- Поля ---------- */
+
+.field { display: grid; gap: 6px; align-content: start; }
+.field label { font-weight: 600; }
+input[type="text"], textarea {
+  width: 100%; min-height: 44px; padding: 8px 12px;
+  border: 1.5px solid #7587a0; border-radius: var(--radius); background: var(--sheet);
+}
+input[type="text"]:focus, textarea:focus { outline: 3px solid #a9c4ff; outline-offset: 0; border-color: var(--blue); }
+[aria-invalid="true"] { border-color: var(--wrong) !important; background: var(--wrong-bg) !important; }
+textarea { display: block; resize: vertical; font-size: 15px; }
+.error { color: var(--wrong); font-size: 15px; }
+.error:empty, .note:empty { display: none; }
+.note { color: var(--soft); font-size: 15px; }
+.names { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 20px; }
+.only-phone { display: none; }
+
+.block { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--hair); max-width: 680px !important; }
+.block h2 { font-size: 20px; }
+.block > p, .block > h2 + p { margin-top: 6px; }
+.block form { margin-top: 16px; }
+.block .actions { margin-top: 18px; }
+
+.restore > * + * { margin-top: 14px; }
+.block .restore { margin-top: 6px; }
+.restore h3 { font-size: 17px; }
+.block .restore h3 { margin-top: 14px; }
+.compare { border-collapse: collapse; width: 100%; }
+.compare th, .compare td { padding: 9px 16px 9px 0; border-bottom: 1px solid var(--hair); text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+.compare tbody th { width: 34%; font-weight: 400; color: var(--soft); }
+.compare td { font-weight: 600; }
+.compare .is-other > * { background: var(--caution); }
+.compare .is-other > :first-child { padding-left: 12px; }
+.compare .is-other:has(+ .is-other) > * { border-bottom: 0; }
+.compare .is-other + .is-other > * { padding-top: 0; }
+.previous { margin: 14px 0 22px; padding: 16px 20px 18px; border-radius: 8px; background: var(--pick); }
+.previous h3 { font-size: 17px; }
+.previous p { margin-top: 4px; }
+.block .previous .actions { margin-top: 12px; }
+.caution { padding: 12px 16px; border-radius: var(--radius); background: var(--caution); }
+
+/* ---------- Попередження над екраном ---------- */
+
+.strip { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px; padding: 14px 24px; background: var(--caution); border-bottom: 1px solid #d9c34a; }
+.strip > div:first-child { flex: 1 1 420px; max-width: 78ch; }
+
+/* ---------- Вітання ---------- */
+
+.welcome { display: grid; grid-template-rows: 1fr auto; min-height: 100vh; background: var(--sheet); }
+.welcome-sheet { align-self: center; width: 100%; max-width: 792px; padding: 40px 56px; }
+.welcome h1 { font-size: 72px; font-weight: 800; line-height: 1.02; letter-spacing: -.035em; }
+.welcome .lead { margin-top: 18px; font-size: 19px; text-wrap: balance; }
+.welcome .caution { margin-top: 22px; }
+.start { display: flex; align-items: flex-start; gap: 20px; margin: 36px 0 18px; }
+.start input { min-height: 48px; }
+.start .names { flex: 1; }
+/* Кнопка стоїть на рівні полів, а не підписів. */
+.start .btn { margin-top: 30px; }
+.fold { margin-top: 8px; }
+.fold summary { display: inline-flex; align-items: center; min-height: 40px; color: var(--blue); font-weight: 600; cursor: pointer; text-decoration: underline; text-underline-offset: 4px; }
+.fold summary::-webkit-details-marker { display: none; }
+.fold .restore { margin: 8px 0 16px; padding: 18px 20px 20px; border-radius: 8px; background: var(--side); }
+
+.axis { position: relative; display: grid; grid-template-columns: 1fr 1fr 1fr; }
+.axis::after { content: ""; position: absolute; left: 0; right: 0; bottom: 57px; height: 3px; background: var(--ink); transform-origin: 0 50%; }
+.axis li { position: relative; padding: 44px 24px 16px 56px; }
+.axis-say { margin-bottom: 68px; font-size: 21px; font-weight: 500; line-height: 1.35; }
+.axis strong { font-weight: 800; }
+.axis-name { font-size: 19px; font-weight: 700; line-height: 1.3; }
+/* Що було – точка, що зараз – відрізок, що буде – порожнє кільце. */
+.axis li::before { content: ""; position: absolute; z-index: 1; left: 56px; bottom: 49px; width: 19px; height: 19px; border-radius: 50%; background: currentColor; }
+.axis .is-now::before { width: 120px; }
+.axis .is-now::before { border-radius: 10px; }
+.axis .is-future::before { border: 5px solid currentColor; background: var(--future-bg); }
+.axis .is-past { background: var(--past-bg); color: var(--past); }
+.axis .is-now { background: var(--now-bg); color: var(--now); }
+.axis .is-future { background: var(--future-bg); color: var(--future); }
+.axis-say { color: var(--ink); }
+.is-past strong { color: var(--past); } .is-now strong { color: #c8320f; } .is-future strong { color: var(--future); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .axis::after { animation: draw .9s .15s cubic-bezier(.3, 0, .2, 1) both; }
+  @keyframes draw { from { transform: scaleX(0); } }
+}
+
+/* ---------- Граматика ---------- */
+
+/* Поле в навігації: рамка на формі, бо всередині ще й лупа. */
+.find:focus-within { outline: 3px solid #a9c4ff; border-color: var(--blue); }
+.find input { flex: 1; min-width: 0; padding: 0; border: 0; outline: 0; background: none; color: var(--ink); letter-spacing: inherit; }
+/* Без місця під хрестик: інакше обрізається підказка. */
+.find input { appearance: none; }
+.find input::-webkit-search-cancel-button { display: none; }
+.find input::placeholder, .search input::placeholder { color: var(--soft); opacity: 1; }
+
+.sheet > .wide { max-width: none; }
+.wide .next { max-width: 760px; }
+
+.search { display: grid; gap: 6px; max-width: 560px; margin-top: 18px; }
+.search label { font-weight: 600; }
+.search input { width: 100%; min-height: 48px; padding: 8px 14px; border: 1.5px solid #7587a0; border-radius: var(--radius); background: var(--sheet); font-size: 17px; }
+.search input:focus { outline: 3px solid #a9c4ff; outline-offset: 0; border-color: var(--blue); }
+.found-count { margin-top: 18px; color: var(--soft); }
+.found-count:empty { display: none; }
+.found { max-width: 760px; margin-top: 18px; }
+.found h2 { padding-bottom: 8px; font-size: 17px; }
+.found li { position: relative; padding: 11px 0; border-top: 1px solid var(--hair); }
+.found li a { font-size: 18px; font-weight: 600; text-decoration-color: var(--line); text-underline-offset: 4px; }
+.found li a::after { content: ""; position: absolute; inset: 0; }
+.found li a:focus-visible { outline: 0; }
+.found li a:focus-visible::after { outline: 3px solid var(--blue); border-radius: 3px; }
+.found li:hover a { color: var(--blue); text-decoration-color: currentColor; }
+.found li p { color: var(--soft); }
+.sheet .next .actions { margin-top: 14px; }
+.no-words { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; margin-top: 24px; }
+
+.books { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 12px; margin-top: 22px; }
+.books a { padding: 14px 18px 16px; border: 1px solid var(--line); border-radius: 8px; text-decoration: none; }
+.books a:hover { border-color: var(--blue); }
+.books a:hover strong { color: var(--blue); }
+.books strong { display: block; font-size: 17px; font-weight: 700; }
+.books span { color: var(--soft); }
+/* Смужка трьох часів угорі: та сама лінія, що й на карті. */
+.books .book-map { border-color: transparent; background: linear-gradient(90deg, var(--past) 40%, var(--now) 40% 60%, var(--future) 60%) 0 0 / 100% 5px no-repeat var(--pick); overflow: hidden; }
+
+.topics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px 28px; margin-top: 30px; }
+.topics h2 { font-size: 18px; font-weight: 700; }
+.topics h3 { margin-top: 14px; color: var(--soft); font-size: 14px; font-weight: 400; }
+.topics li a { display: block; padding: 5px 0; line-height: 1.3; text-decoration: none; }
+.topics li a:hover { color: var(--blue); text-decoration: underline; text-underline-offset: 4px; }
+
+/* Сторінка правила. Та сама розмітка йде в урок (is-compact) і в PDF. */
+.rule section { margin-top: 28px; }
+.rule h2 { margin-bottom: 8px; font-size: 17px; font-weight: 700; }
+.rule-short p { max-width: 46ch; font-size: 21px; line-height: 1.45; }
+.rule table, .book { border-collapse: collapse; width: 100%; }
+.rule th, .rule td, .book th, .book td { padding: 9px 16px 9px 0; border-bottom: 1px solid var(--hair); text-align: left; vertical-align: baseline; overflow-wrap: break-word; }
+.rule thead th, .book thead th { padding-top: 0; border-color: var(--line); color: var(--soft); font-size: 15px; font-weight: 400; }
+.rule tbody th { color: var(--soft); font-weight: 400; }
+.rule td { font-size: 18px; font-weight: 500; }
+.rule-hints li { position: relative; padding-left: 18px; }
+.rule-hints li::before { content: ""; position: absolute; left: 1px; top: .55em; width: 6px; height: 6px; border-radius: 50%; background: var(--line); }
+.rule-hints li + li { margin-top: 4px; }
+.rule-compare ul { display: grid; grid-template-columns: 1fr 1fr; }
+.rule-compare li { padding-right: 24px; }
+.rule-compare li + li { padding: 0 0 0 24px; border-left: 1px solid var(--line); }
+.rule-compare [lang] { font-size: 19px; font-weight: 500; line-height: 1.4; }
+.rule-compare p + p { margin-top: 2px; color: var(--soft); }
+.rule-mistake dl { display: grid; gap: 6px; margin: 0; }
+.rule-mistake dl > div { display: grid; grid-template-columns: 104px 1fr; align-items: baseline; padding: 8px 14px; border-radius: var(--radius); }
+.rule-mistake dt { font-size: 15px; font-weight: 600; }
+.rule-mistake dd { margin: 0; font-size: 18px; font-weight: 500; }
+.rule-mistake .is-wrong { background: var(--wrong-bg); } .rule-mistake .is-wrong dt { color: var(--wrong); }
+.rule-mistake .is-right { background: var(--right-bg); } .rule-mistake .is-right dt { color: var(--right); }
+.rule-mistake s { text-decoration-color: var(--wrong); text-decoration-thickness: 1.5px; }
+.rule-mistake dl + p { margin-top: 10px; max-width: 70ch; }
+.rule-see ul { display: flex; flex-wrap: wrap; gap: 4px 28px; }
+.rule-see a, .rule-week a { display: inline-block; padding: 8px 0; text-decoration-color: var(--line); text-underline-offset: 4px; }
+.rule-see a:hover, .rule-week a:hover { color: var(--blue); text-decoration-color: currentColor; }
+.rule-week { margin-top: 24px; color: var(--soft); }
+
+.rule.is-compact section { margin-top: 20px; }
+.rule.is-compact section:first-child { margin-top: 0; }
+.rule.is-compact h2 { margin-bottom: 5px; font-size: 16px; }
+.is-compact .rule-short p { margin: 0; font-size: 17px; }
+.is-compact p, .is-compact li { font-size: 15px; }
+.is-compact .rule-table th, .is-compact .rule-table td { padding: 6px 8px 6px 0; border-color: #d5dde8; font-size: 15px; }
+/* Права колонка на ноутбуці 1150–1320 px – лише 248 px. */
+.rule.is-compact { container-type: inline-size; }
+@container (max-width: 280px) {
+  .is-compact .rule-table th, .is-compact .rule-table td { padding-right: 5px; font-size: 13px; }
+  .is-compact .rule-table mark:not(.is-part) { padding-inline: 1px; }
+}
+.is-compact .rule-mistake dl > div { display: block; padding: 7px 10px; }
+.is-compact .rule-mistake dt { font-size: 14px; }
+.is-compact .rule-mistake dd { font-size: 16px; }
+
+.around { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; padding-top: 20px; border-top: 1px solid var(--hair); }
+.around a { display: grid; padding: 12px 16px; border: 1px solid var(--line); border-radius: 8px; text-decoration: none; }
+.around a:hover { border-color: var(--blue); color: var(--blue); }
+.around a > span { color: var(--soft); font-size: 15px; }
+.around strong { font-weight: 600; }
+.around .is-after { grid-column: 2; text-align: right; }
+
+.book { margin-top: 10px; }
+.book th { font-weight: 600; }
+.book td { font-size: 16px; }
+.book-part { margin-top: 30px; }
+.book-part h2 { font-size: 20px; }
+.book-part th, .book-part td { width: 33.3%; }
+.book-part tbody th { font-weight: 400; }
+.book-part td[lang] { font-weight: 600; }
+.verbs { margin-top: 20px; }
+.verbs th, .verbs td { width: 24%; padding-block: 7px; }
+.verbs td[lang] { font-weight: 500; }
+.verbs thead th { position: sticky; top: 0; padding-block: 10px 8px; background: var(--sheet); box-shadow: 0 1px var(--line); }
+.verbs tbody tr:hover, .book-part tbody tr:hover { background: var(--side); }
+
+/* ---------- Лінія часу ---------- */
+
+.tl { display: block; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+.tl text { font-family: inherit; fill: var(--ink); }
+.tl-band-past { fill: var(--past-bg); } .tl-band-now { fill: var(--now-bg); } .tl-band-future { fill: var(--future-bg); }
+.tl-past { --c: var(--past); } .tl-now { --c: var(--now); } .tl-future { --c: var(--future); }
+.tl-full { fill: var(--c); }
+.tl-open { fill: var(--future-bg); stroke: var(--c); stroke-width: 2.5; }
+.tl-hollow { fill: var(--future-bg); }
+.tl-edge { stroke: var(--c); stroke-width: 2.5; }
+.tl-shaft { stroke: var(--c); stroke-width: 4; }
+.tl-head { fill: none; stroke: var(--c); stroke-width: 4; stroke-linejoin: round; stroke-linecap: round; }
+.tl-hair { stroke: var(--ink); stroke-width: 1; opacity: .16; }
+.tl-axis { stroke: var(--ink); stroke-width: 3; }
+.tl-en { font-size: 16px; font-weight: 600; }
+.tl text.tl-uk { font-size: 14px; fill: var(--soft); }
+.tl text.tl-name { font-size: 16px; font-weight: 700; fill: var(--c); }
+.tl text.tl-name.tl-now { fill: #c8320f; }
+.tl-sample { flex: none; }
+.tl-ink { fill: var(--ink); }
+.tl-ink-line { fill: none; stroke: var(--ink); stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+
+/* Карта має вміститися на екрані ноутбука цілком, тож поля аркуша менші. */
+.sheet:has(.map) { padding-block: 24px 20px; }
+
+/* Карта: одна лінія на всі часи. Смуги «було», «зараз», «буде» йдуть крізь усі рядки без перерви. */
+.map { --cols: 92px 262px 232px minmax(0, 1fr); margin-top: 8px; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+.map-keys { display: flex; flex-wrap: wrap; gap: 4px 24px; margin-bottom: 10px; color: var(--soft); font-size: 15px; }
+.map-keys li { display: flex; align-items: center; gap: 8px; }
+.map-head { display: grid; grid-template-columns: var(--cols); position: sticky; top: 0; z-index: 1; background: var(--sheet); }
+.map-head > div { grid-column: 3; display: grid; grid-template-columns: 2fr 1fr 2fr; font-size: 15px; font-weight: 700; text-align: center; line-height: 28px; }
+.map-head .is-past { background: var(--past-bg); color: var(--past); }
+.map-head .is-now { background: var(--now-bg); color: #c8320f; }
+.map-head .is-future { background: var(--future-bg); color: var(--future); }
+.map-group { display: grid; grid-template-columns: 92px minmax(0, 1fr); border-top: 1.5px solid var(--line); }
+.map-group h2 { padding-top: 3px; font-size: 15px; font-weight: 700; }
+.map-group.is-past h2 { color: var(--past); } .map-group.is-now h2 { color: #c8320f; } .map-group.is-future h2 { color: var(--future); }
+.map-row { position: relative; display: grid; grid-template-columns: 262px 232px minmax(0, 1fr); font-size: 14.5px; line-height: 19px; }
+.map-row + .map-row { border-top: 1px solid var(--hair); }
+.map-row > a { align-self: center; padding: 3px 12px 3px 0; font-weight: 600; text-decoration: none; }
+.map-row > a::after { content: ""; position: absolute; inset: 0; }
+.map-row > a:focus-visible { outline: 0; }
+.map-row > a:focus-visible::after { outline: 3px solid var(--blue); outline-offset: -2px; border-radius: 3px; }
+.map-row:hover { background: var(--pick); }
+.map-row:hover > a { color: var(--blue); text-decoration: underline; text-underline-offset: 3px; }
+.map-line { position: relative; background: linear-gradient(90deg, var(--past-bg) 40%, var(--now-bg) 40% 60%, var(--future-bg) 60%); }
+.map-line .tl { position: absolute; inset: 0; }
+.map-say { align-self: center; padding: 3px 0 3px 18px; }
+.map-say p { display: flex; flex-wrap: wrap; gap: 0 12px; }
+.map-say [lang] { font-weight: 500; }
+.map-say [lang] + span { color: var(--soft); }
+
+/* Видно, лише коли скрипти не стартували за півтори секунди. */
+.loading { animation: appear 0s 1.5s both; }
+@keyframes appear { from { visibility: hidden; } }
+
+/* ---------- Урок ---------- */
+/* Усе під .lesson і .lesson-side: ті самі назви (.parts, .steps) є в PDF, туди урок не має протікати. */
+
+.lesson .eyebrow { margin-bottom: 6px; color: var(--soft); font-size: 15px; }
+.lesson .eyebrow a { text-decoration-color: var(--line); text-underline-offset: 3px; }
+.lesson .eyebrow a:hover { color: var(--blue); text-decoration-color: currentColor; }
+.lesson .step-count { margin-top: 6px; color: var(--soft); font-size: 15px; }
+.lesson .steps { display: flex; flex-wrap: wrap; gap: 6px 8px; margin-top: 12px; padding-bottom: 20px; border-bottom: 1px solid var(--hair); }
+.lesson .steps li { display: inline-flex; align-items: center; gap: 7px; padding: 3px 12px 3px 4px; border-radius: 16px; background: var(--side); color: var(--soft); font-size: 14px; }
+.lesson .step-n { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--sheet); font-size: 13px; font-weight: 600; }
+.lesson .steps .is-done { color: var(--right); }
+.lesson .steps .is-done .step-n { background: var(--right-bg); }
+.lesson .steps .is-current { background: var(--blue); color: #fff; font-weight: 600; }
+.lesson .steps .is-current .step-n { color: var(--blue); }
+.lesson .step { margin-top: 20px; }
+.lesson .step .lead { margin-top: 0; }
+.lesson .step-actions { margin-top: 24px; }
+.lesson .step-sub { margin-top: 4px; font-size: 22px; }
+.lesson .step .next { margin-top: 28px; }
+.lesson .offer .actions { flex: 0 1 auto; }
+.lesson .loading { margin-top: 16px; }
+
+/* Аркуш завдань */
+.lesson .run { margin-top: 18px; }
+.lesson .run-count { color: var(--soft); font-size: 15px; font-weight: 600; }
+.lesson .run-count:empty { display: none; }
+.lesson .run-news { max-width: 680px; margin-top: 14px; padding: 8px 14px; border-radius: var(--radius); background: var(--caution); overflow-wrap: anywhere; }
+.lesson .run-news:empty { display: none; }
+.lesson .tasks { margin-top: 6px; border-bottom: 1px solid var(--hair); }
+.lesson .task { display: grid; grid-template-columns: 30px minmax(0, 1fr); gap: 0 4px; padding: 16px 0 12px; border-top: 1px solid var(--hair); }
+.lesson .task > * { grid-column: 2; }
+.lesson .task-head { display: contents; }
+.lesson .task-num { grid-column: 1; grid-row: 1; padding-top: 1px; color: var(--soft); font-weight: 600; }
+.lesson .task-ask { grid-column: 2; color: var(--soft); font-size: 15px; }
+.lesson .task-body { margin-top: 4px; }
+.lesson .task-text { font-size: 20px; line-height: 1.5; overflow-wrap: break-word; }
+.lesson .task-text + .answer, .lesson .parts + .answer { margin-top: 8px; }
+.lesson .task .answer { display: block; width: 100%; max-width: 620px; min-height: 44px; padding: 6px 12px; border: 1.5px solid #7587a0; border-radius: var(--radius); background: var(--sheet); font-size: 18px; font-weight: 500; }
+.lesson .task-text .answer { display: inline-block; width: 9.5em; min-height: 38px; padding: 2px 10px; vertical-align: baseline; font-size: 18px; }
+.lesson .task .answer:focus { outline: 3px solid #a9c4ff; outline-offset: 0; border-color: var(--blue); }
+.lesson .task .answer[readonly] { border-style: solid; }
+.lesson .task.is-right .answer { border-color: var(--right); background: var(--right-bg); }
+.lesson .task.is-wrong .answer { border-color: var(--wrong); background: var(--wrong-bg); }
+.lesson .hint { color: var(--soft); font-size: 17px; }
+.lesson .gap { display: inline-block; min-width: 3.5em; min-height: 1.2em; border-bottom: 2px solid var(--ink); text-align: center; line-height: 1.2; vertical-align: baseline; }
+.lesson .gap.is-filled { color: var(--right); font-weight: 600; border-color: var(--right); }
+.lesson .parts { display: flex; flex-wrap: wrap; gap: 8px; }
+.lesson .parts li { padding: 4px 12px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--side); font-size: 18px; font-weight: 500; }
+.lesson .options { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+.lesson .option { min-height: 44px; padding: 6px 18px; border: 1.5px solid var(--line); border-radius: var(--radius); background: var(--sheet); font-size: 17px; font-weight: 500; }
+.lesson .option:hover:not(:disabled) { border-color: var(--blue); background: var(--pick); }
+.lesson .option:disabled { cursor: default; color: var(--soft); }
+.lesson .option.is-right { border-color: var(--right); background: var(--right-bg); color: var(--right); font-weight: 600; }
+.lesson .option.is-wrong { border-color: var(--wrong); background: var(--wrong-bg); color: var(--wrong); }
+.lesson .option.is-wrong:disabled { text-decoration: line-through; }
+.lesson .verdict { max-width: 680px; margin-top: 10px; padding: 10px 14px; border-radius: var(--radius); }
+.lesson .verdict p + p { margin-top: 4px; }
+.lesson .verdict.is-right { background: var(--right-bg); }
+.lesson .verdict.is-right strong { color: var(--right); }
+.lesson .verdict.is-wrong { background: var(--wrong-bg); }
+.lesson .verdict.is-wrong strong { color: var(--wrong); }
+.lesson .verdict.is-hint { background: var(--caution); }
+.lesson .verdict.is-compare { background: var(--pick); }
+.lesson .verdict .sample { font-size: 19px; font-weight: 600; }
+.lesson .verdict .actions { margin-top: 10px; }
+.lesson .verdict .right-answer { font-weight: 600; }
+.lesson .task-line { max-width: 480px; margin-top: 10px; }
+.lesson .flag { margin-top: 4px; color: var(--soft); font-size: 14px; }
+.lesson .link { min-height: 32px; padding: 4px 0; border: 0; background: none; color: var(--soft); font-size: 14px; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+.lesson .link:hover { color: var(--blue); text-decoration-color: currentColor; }
+.lesson .task-group { padding: 22px 0 4px; border-top: 1.5px solid var(--line); }
+.lesson .task-group h2 { font-size: 18px; }
+.lesson .run-actions { margin-top: 18px; }
+
+/* Правило в уроці */
+.lesson .rule-part { max-width: 760px; margin-top: 30px; }
+.lesson .rule-part h2 { font-size: 22px; }
+.lesson .rule-part > p { margin-top: 8px; max-width: 64ch; font-size: 17px; }
+.lesson .examples { margin-top: 14px; }
+.lesson .examples li { padding: 8px 0; border-top: 1px solid var(--hair); }
+.lesson .examples li:last-child { border-bottom: 1px solid var(--hair); }
+.lesson .examples li > p[lang="en"] { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; font-size: 19px; font-weight: 500; }
+.lesson .examples p + p { color: var(--soft); }
+.lesson .rule-line { margin-top: 16px; }
+.lesson .rule-q { margin-top: 18px; padding: 14px 18px 6px; border-radius: 8px; background: var(--side); }
+.lesson .rule-q h3 { font-size: 15px; color: var(--soft); }
+.lesson .rule-q .run { margin-top: 0; }
+.lesson .rule-q .tasks { border-bottom: 0; }
+.lesson .rule-q .task { grid-template-columns: 0 minmax(0, 1fr); border-top: 0; padding-top: 6px; }
+.lesson .rule-q .task .answer, .lesson .rule-q .option { background: var(--sheet); }
+.lesson .rule-done { margin-top: 28px; }
+.lesson .step-rule > .actions { margin-top: 24px; }
+.lesson .rule-fold { margin-top: 18px; }
+.lesson .rule-fold summary { display: inline-flex; align-items: center; min-height: 44px; color: var(--blue); font-weight: 600; cursor: pointer; text-decoration: underline; text-underline-offset: 4px; }
+.lesson .rule-fold[open] summary { margin-bottom: 4px; }
+
+.lesson .known-offer { max-width: 680px; margin-top: 40px; padding-top: 22px; border-top: 1px solid var(--hair); }
+.lesson .known-offer h2 { font-size: 18px; }
+.lesson .known-offer p { margin-top: 4px; color: var(--soft); }
+.lesson .known-offer .btn { margin-top: 14px; }
+.lesson .step-check > p:last-child .btn { margin-top: 18px; }
+
+/* Картка слова й слова теми */
+.lesson .word-run .next .actions { flex: 0 1 auto; }
+.lesson :is(.word-run, .step-words, .step-speak) > .run-news { margin: 0 0 14px; }
+.lesson .word-card { max-width: 720px; margin-top: 10px; padding: 20px 24px 22px; border: 1px solid var(--line); border-radius: 8px; }
+.lesson .card-uk { font-size: 22px; font-weight: 700; line-height: 1.3; }
+.lesson .card-gap-uk { margin-top: 4px; color: var(--soft); font-size: 17px; }
+.lesson .card-text { margin-top: 14px; font-size: 20px; line-height: 1.8; overflow-wrap: break-word; }
+.lesson .card-text .answer { display: inline-block; width: 13em; max-width: 100%; min-height: 40px; padding: 2px 10px; vertical-align: baseline; font-size: 19px; font-weight: 500; }
+.lesson .card-hint { margin-top: 6px; }
+.lesson .card-hint [lang="en"] { font-weight: 700; }
+.lesson .card-actions { margin-top: 16px; }
+.lesson .word-card .note { margin-top: 10px; }
+.lesson .card-said { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; margin-top: 14px; }
+.lesson .card-said .card-text { margin-top: 0; }
+.lesson .verdict:focus, .lesson .run-news:focus { outline: 0; }
+.lesson .card-also { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-top: 12px; }
+
+.lesson .word-rows { margin-top: 18px; border-bottom: 1px solid var(--hair); }
+.lesson .word-row { padding: 14px 0; border-top: 1px solid var(--hair); }
+.lesson .word-row .word-card { margin: 0; }
+.lesson .word-plain { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px 24px; }
+.lesson .word-en { font-size: 20px; font-weight: 700; }
+.lesson .word-en:focus-visible { outline: 0; }
+.lesson .word-uk { color: var(--soft); }
+.lesson .word-text { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; margin-top: 6px; font-size: 18px; }
+.lesson .word-gap-uk { color: var(--soft); }
+.lesson .word-known { flex: none; color: var(--right); font-weight: 600; }
+
+.lesson .dialogue { margin-top: 16px; }
+.lesson .lines { max-width: 760px; margin-top: 14px; }
+.lesson .line { display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 0 12px; padding: 9px 12px; border-radius: var(--radius); }
+.lesson .line.is-on { background: var(--pick); box-shadow: inset 3px 0 var(--blue); }
+.lesson .line-who { color: var(--soft); font-weight: 600; line-height: 1.6; }
+.lesson .line-en { font-size: 18px; }
+.lesson .line-uk { color: var(--soft); }
+.lesson .dialogue [aria-pressed="true"] { background: var(--pick); }
+
+/* Базові слова */
+.words-screen .base-words { margin-top: 12px; border-bottom: 1px solid var(--hair); }
+.words-screen .base-word { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; padding: 8px 0; border-top: 1px solid var(--hair); }
+.words-screen .base-en { min-height: 44px; padding: 6px 0; border: 0; background: none; font-size: 19px; font-weight: 600; text-align: left; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 5px; }
+.words-screen .base-en:hover { color: var(--blue); text-decoration-color: currentColor; }
+.words-screen .base-more { padding-bottom: 8px; }
+.words-screen .base-side { flex: none; }
+.words-screen .base-state { display: inline-flex; align-items: center; min-height: 44px; color: var(--soft); font-weight: 600; }
+.words-screen .run-count { margin-top: 18px; }
+
+/* Скажи вголос */
+.lesson .step-speak .run-count { margin-top: 20px; }
+.lesson .speak-q { margin-top: 4px; max-width: 30ch; font-size: 26px; }
+.lesson .voice { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; min-height: 54px; margin-top: 18px; }
+.lesson .voice audio { width: 320px; max-width: 100%; }
+.lesson .voice .note:focus { outline: 0; }
+.lesson .speak-sample { max-width: 720px; margin-top: 18px; padding: 16px 20px 18px; border-radius: 8px; background: var(--pick); }
+.lesson .step-speak h3 { font-size: 17px; }
+.lesson .speak-sample .sample { margin-top: 4px; font-size: 20px; line-height: 1.5; }
+.lesson .speak-sample .say { margin-top: 12px; }
+.lesson .speak-self { max-width: 720px; margin-top: 22px; }
+.lesson .speak-self li { margin-top: 8px; padding-left: 20px; position: relative; }
+.lesson .speak-self li::before { content: ""; position: absolute; left: 2px; top: .6em; width: 7px; height: 7px; border-radius: 50%; background: var(--blue); }
+.lesson .speak-self ul + p { margin-top: 12px; color: var(--soft); }
+
+/* Права колонка уроку */
+.lesson-side .side-rule > h2 { margin-bottom: 14px; }
+.lesson-side .side-rule > p { color: var(--soft); }
+.lesson-side .side-rule .go-link { margin-top: 12px; }
+@media (max-width: 1149px) {
+  .side:has(> .lesson-side:empty) { display: none; }
+}
+.lesson-side .side-words li { padding: 7px 0; border-top: 1px solid var(--hair); color: var(--soft); }
+.lesson-side .side-words li [lang="en"] { color: var(--ink); font-weight: 600; }
+
+@media (max-width: 767px) {
+  .lesson .steps { gap: 6px; }
+  .lesson .steps li { padding-right: 10px; font-size: 13px; }
+  .lesson .task { grid-template-columns: 24px minmax(0, 1fr); }
+  .lesson .task-text { font-size: 18px; }
+  .lesson .task-text .answer { width: 7.5em; }
+  .lesson .options .option { flex: 1 1 auto; }
+  .lesson .rule-q { margin-inline: -8px; padding-inline: 12px; }
+  .lesson .offer .actions .btn { width: 100%; }
+  .lesson .word-card { padding: 16px; }
+  .lesson .word-plain { flex-wrap: wrap; }
+  .lesson .line { grid-template-columns: 1fr; padding-inline: 10px; }
+  .lesson .speak-q { font-size: 22px; }
+}
+
+/* ---------- Менші екрани ---------- */
+
+@media (min-width: 1150px) and (max-width: 1320px) {
+  .desk { grid-template-columns: 264px minmax(0, 1fr) 296px; }
+  .sheet { padding-inline: 32px; }
+  .side { padding-inline: 24px; }
+}
+
+/* Карта вужча: назва групи стає над рядками, приклад – у два рядки. */
+@media (max-width: 1399px) {
+  .map { --cols: 180px 220px minmax(0, 1fr); }
+  .map-head > div { grid-column: 2; }
+  .map-group { display: block; }
+  .map-group h2 { padding: 10px 0 4px; }
+  .map-row { grid-template-columns: var(--cols); border-top: 1px solid var(--hair); }
+  .books { grid-template-columns: 1.6fr 1fr 1fr; }
+}
+
+@media (max-width: 1149px) {
+  .desk, .desk.no-side { display: block; }
+  .rail { position: static; max-height: none; padding: 12px 24px; }
+  .rail-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 0; }
+  .menu { display: inline-flex; }
+  .rail-links { position: static; }
+  .rail nav { display: none; padding-bottom: 12px; }
+  .rail.is-open nav { display: block; }
+  .sheet { padding: 28px 32px 44px; }
+  .side { padding: 32px 32px 48px; border-left: 0; border-top: 1px solid var(--line); }
+  .topics { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 767px) {
+  .only-phone { display: block; }
+  .rail { padding: 10px 20px; }
+  .sheet { padding: 24px 20px 36px; }
+  .sheet h1 { font-size: 28px; }
+  .side { padding: 28px 20px 48px; }
+  .next { margin-inline: -8px; padding: 16px; }
+  .next .btn { width: 100%; }
+  .next .actions .btn { width: auto; }
+  .plan li { flex-wrap: wrap; padding: 16px 0; }
+  .plan .is-next { margin-inline: -8px; padding: 16px 16px 18px; }
+  .plan .is-next .btn { width: 100%; margin-top: 6px; }
+  .plan li:hover:has(a) { background: none; }
+  .basic { padding: 0; }
+  .names { grid-template-columns: 1fr; }
+
+  .books, .topics { grid-template-columns: 1fr; }
+  .topics li a { padding: 9px 0; }
+  .rule-short p { font-size: 19px; }
+  .rule th, .rule td, .book th, .book td { padding-right: 10px; }
+  .rule td { font-size: 16px; }
+  .rule-compare ul { grid-template-columns: 1fr; gap: 14px; }
+  .rule-compare li + li { padding: 14px 0 0; border-left: 0; border-top: 1px solid var(--hair); }
+  .rule-mistake dl > div { display: block; }
+  .around { grid-template-columns: 1fr; }
+  .around .is-after { grid-column: auto; }
+  .book, .verbs { font-size: 15px; }
+  .book td { font-size: 15px; }
+
+  .map { --cols: 1fr; }
+  .map-head > div { grid-column: 1; }
+  .map-row { padding: 8px 0 10px; }
+  .map-line { height: 30px; margin: 2px 0 4px; }
+  .map-row.is-two .map-line { height: 50px; }
+  .map-say { padding: 0; }
+
+  .welcome-sheet { padding: 32px 20px 24px; }
+  .welcome h1 { font-size: 44px; }
+  .welcome .lead { font-size: 17px; }
+  .start { display: grid; margin-top: 24px; }
+  .start .btn { margin-top: 0; }
+  .only-phone { margin-top: 10px; }
+  .axis { grid-template-columns: 1fr; }
+  .axis::after { left: 28px; right: auto; top: 0; bottom: 0; width: 3px; height: auto; transform-origin: 50% 0; }
+  .axis li { display: flex; flex-direction: column-reverse; padding: 16px 20px 18px 56px; }
+  .axis-say { margin: 0; font-size: 19px; }
+  .axis li::before { left: 20px; bottom: auto; top: 18px; }
+  .axis .is-now::before { width: 19px; height: 52px; }
+  @keyframes draw { from { transform: scaleY(0); } }
+}
+
+/* ---------- Результати й копія ---------- */
+
+a.btn { text-decoration: none; }
+.week-done { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; margin: 20px 0 22px; padding: 18px 22px; border-radius: 8px; background: var(--right-bg); }
+.week-done > div:first-child { flex: 1 1 300px; }
+.week-done h2 { font-size: 20px; color: var(--right); }
+.week-done p { margin-top: 4px; }
+.week-done .note { flex-basis: 100%; }
+.weeks-pick { margin: 22px 0 0; padding: 0; border: 0; min-width: 0; }
+.weeks-pick legend { padding: 0; font-size: 20px; font-weight: 600; }
+.weeks-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 2px 16px; margin: 10px 0 14px; }
+.weeks-grid .check { display: flex; align-items: center; gap: 10px; min-height: 40px; }
+.weeks-grid input { width: 20px; height: 20px; accent-color: var(--blue); }
+.results-actions { margin: 18px 0 8px; }
+.sheet .results-actions + .note { margin-bottom: 10px; }
+.results-text { margin: 8px 0 0; padding: 16px 18px; max-height: 70vh; overflow: auto; border: 1.5px solid var(--line); border-radius: var(--radius); background: var(--side); font: 400 14px/1.55 ui-monospace, "SF Mono", Menlo, Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+@media (max-width: 767px) {
+  .week-done .btn { width: 100%; }
+  .results-actions .btn { width: 100%; }
+}
+
+/* ---------- Спільний урок і стартовий тест ---------- */
+/* Усе під .lesson: назви не протікають у PDF. */
+
+.next.test-offer > .actions { flex: 0 1 auto; }
+
+.lesson .goal { max-width: 68ch; font-size: 18px; }
+.lesson .warm { margin-top: 18px; border-bottom: 1px solid var(--hair); counter-reset: warm; }
+.lesson .warm li { display: grid; grid-template-columns: 30px minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 4px 12px; min-height: 64px; padding: 9px 0; border-top: 1px solid var(--hair); counter-increment: warm; }
+.lesson .warm li::before { content: counter(warm); color: var(--soft); font-weight: 600; }
+.lesson .warm .btn { justify-self: start; }
+.lesson .warm-uk { font-size: 18px; }
+.lesson .warm-en { font-size: 19px; font-weight: 600; }
+.lesson .step-warmup .caution { max-width: 68ch; margin-bottom: 18px; }
+.lesson :is(.warm-en, .pick-ask, .run-news)[tabindex="-1"]:focus { outline: 0; }
+
+.lesson .pick { margin-top: 22px; padding: 16px 20px 18px; border-radius: 8px; background: var(--pick); }
+.lesson .pick h2 { font-size: 20px; }
+.lesson .pick .actions { margin-top: 10px; }
+.lesson .pick-ask { font-weight: 600; }
+.lesson .pick-other { overflow-wrap: anywhere; }
+.lesson .pick-other em { font-style: normal; font-weight: 600; }
+.lesson .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 24px 40px; margin-top: 24px; }
+.lesson .cards h2, .lesson .gap-answer h2 { font-size: 18px; }
+.lesson .facts { margin-top: 6px; }
+.lesson .facts li { padding: 8px 0; border-top: 1px solid var(--hair); overflow-wrap: break-word; }
+.lesson .facts li.is-en, .lesson .facts:not(.is-plain) li > [lang="en"] { font-weight: 500; }
+.lesson .facts li.is-en { font-size: 17px; }
+.lesson .gap-answer { margin-top: 24px; }
+.lesson .gap-answer .actions { margin-top: 12px; }
+.lesson .gap-answer ul { margin-top: 6px; padding: 10px 18px; border-radius: 8px; background: var(--right-bg); }
+.lesson .gap-answer li { padding: 6px 0; }
+
+.lesson .timer { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; margin-top: 26px; padding-top: 18px; border-top: 1px solid var(--hair); }
+.lesson .timer-time { min-width: 3.1em; font-size: 30px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.lesson .timer-said { flex-basis: 100%; font-weight: 600; }
+.lesson .timer-said:empty { display: none; }
+.lesson .extra { margin-top: 14px; }
+.lesson .extra summary { min-height: 44px; padding: 10px 0; color: var(--blue); font-weight: 600; cursor: pointer; }
+.lesson .extra ol { padding-left: 22px; list-style: decimal; }
+.lesson .extra li { padding: 4px 0; }
+.lesson .extra .actions { margin: 12px 0; }
+.lesson .claude-text { padding: 14px 18px; border-radius: 8px; background: var(--side); white-space: pre-wrap; overflow-wrap: break-word; }
+
+.lesson .note-word { margin-top: 26px; padding-top: 18px; border-top: 1px solid var(--hair); }
+.lesson .note-word label { font-weight: 600; }
+.lesson .note-row { display: flex; gap: 12px; max-width: 560px; margin-top: 6px; }
+.lesson .note-word .note { margin-top: 8px; }
+.lesson .note-list { max-width: 560px; margin-top: 6px; }
+.lesson .note-list li { display: flex; align-items: center; justify-content: space-between; gap: 16px; border-top: 1px solid var(--hair); }
+.lesson .note-list li > span, .lesson .miss-uk { min-width: 0; overflow-wrap: anywhere; }
+
+.lesson .retry-card { margin-top: 20px; padding: 20px 24px; border: 1px solid var(--line); border-radius: 8px; }
+.lesson .retry-card h2 { font-size: 26px; }
+.lesson .retry-card > p { margin-top: 6px; max-width: 64ch; }
+.lesson .week-rules { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px 28px; margin-top: 18px; }
+.lesson .week-rules li { padding-top: 12px; border-top: 1.5px solid var(--line); }
+.lesson .week-rules h3 a { text-decoration-color: var(--line); text-underline-offset: 4px; }
+.lesson .week-rules p { margin-top: 6px; font-size: 15px; }
+.lesson .week-wrong { color: var(--wrong); }
+.lesson .week-right { color: var(--right); font-weight: 600; }
+
+.lesson .miss { margin-top: 14px; border-bottom: 1px solid var(--hair); }
+.lesson .miss form { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) auto auto; align-items: center; gap: 6px 14px; padding: 12px 0; border-top: 1px solid var(--hair); }
+.lesson .miss-uk { font-weight: 600; }
+.lesson .miss form.is-full { grid-template-columns: minmax(0, 1fr) auto; }
+.lesson .step-missing div:has(> .miss) + .note-word { padding-top: 0; border-top: 0; }
+.lesson .miss .error { grid-column: 2 / -1; }
+.lesson .miss-own { margin-top: 16px; padding: 14px 18px; border-radius: 8px; background: var(--right-bg); }
+.lesson .miss-own + p { margin-top: 14px; }
+.lesson .miss-own h2 { font-size: 17px; }
+.lesson .miss-own li { overflow-wrap: anywhere; }
+.lesson .miss-own .link { margin-left: 12px; }
+.lesson .pick-start { margin-top: 14px; overflow-wrap: anywhere; }
+.lesson .pick-start em { font-style: normal; font-weight: 600; }
+
+.lesson.test .lead + .lead { margin-top: 6px; }
+.lesson .task-said { margin-top: 8px; color: var(--soft); font-weight: 600; }
+.lesson .option.is-said { border-color: var(--ink); background: var(--side); color: var(--ink); font-weight: 600; }
+.lesson .task.is-said .answer { background: var(--side); }
+.lesson .task-skip .link { color: var(--blue); }
+.lesson .test-skip { margin-top: 32px; }
+.lesson .test-weeks { margin-top: 20px; border-bottom: 1px solid var(--hair); }
+.lesson .test-weeks li { display: grid; grid-template-columns: minmax(0, 1fr) auto 4em; align-items: center; gap: 16px; border-top: 1px solid var(--hair); }
+.lesson .test-weeks a { padding: 8px 0; text-decoration-color: var(--line); text-underline-offset: 4px; }
+.lesson .test-weeks a:hover { color: var(--blue); }
+.lesson .test-dots { display: flex; gap: 5px; }
+.lesson .test-dots i { width: 14px; height: 14px; border: 1.5px solid #7587a0; border-radius: 3px; }
+.lesson .test-dots .is-on { border-color: var(--right); background: var(--right); }
+.lesson .test-score { text-align: right; font-weight: 600; }
+.lesson .test-weeks + .note { margin-top: 14px; }
+
+@media (max-width: 767px) {
+  .lesson .warm li { grid-template-columns: 24px minmax(0, 1fr); }
+  .lesson .warm li > :last-child { grid-column: 2; }
+  .lesson .cards, .lesson .week-rules { grid-template-columns: 1fr; }
+  .lesson .miss form { grid-template-columns: minmax(0, 1fr) auto; }
+  .lesson .miss form > :is(.miss-uk, input, .error) { grid-column: 1 / -1; }
+  .lesson .miss .btn { justify-self: start; }
+  .lesson .test-weeks li { grid-template-columns: minmax(0, 1fr) auto auto; gap: 10px; }
+}

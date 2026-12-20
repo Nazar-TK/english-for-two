@@ -1,0 +1,4825 @@
+{
+  "topics": [
+    {
+      "id": "be",
+      "title": "am/is/are",
+      "uk": "Хто це, який він і де він",
+      "search": [
+        "am is are",
+        "to be",
+        "be",
+        "i'm",
+        "im",
+        "isnt",
+        "arent",
+        "дієслово бути",
+        "бути",
+        "є",
+        "хто я",
+        "скільки років",
+        "скільки мені років",
+        "вік"
+      ],
+      "short": "Коли кажеш, хто або що це, яке воно чи де воно, в англійському реченні потрібне «є»: {am}, {is} або {are}. Українською ми його пропускаємо: «Я вдома» – I{'m} home.",
+      "table": {
+        "head": [
+          "Хто",
+          "+",
+          "−",
+          "?"
+        ],
+        "rows": [
+          [
+            "I",
+            "I{'m} / I {am} late",
+            "I{'m not} / I {am not} late",
+            "{Am} I late?"
+          ],
+          [
+            "he, she, it",
+            "she{'s} / she {is} late",
+            "she {isn't} / she {is not} late",
+            "{Is} she late?"
+          ],
+          [
+            "we, you, they",
+            "they{'re} / they {are} late",
+            "they {aren't} / they {are not} late",
+            "{Are} they late?"
+          ]
+        ]
+      },
+      "hints": [
+        "У реченні немає жодного дієслова? Постав am, is або are: He{'s} in a meeting.",
+        "Вік, голод, холод – теж сюди: She{'s} 34. I{'m} hungry. We{'re} cold.",
+        "Про двох і більше – are: Mia and Leo {are} on vacation.",
+        "Коротка відповідь «так» – лише повна форма: Yes, I {am}. А не Yes, I'm.",
+        "She{'s not} і she {isn't} – те саме. Так само they{'re not} і they {aren't}. А з I варіант один: I{'m not}."
+      ],
+      "compare": [
+        {
+          "en": "You{'re} from Chicago.",
+          "uk": "Ти з Чикаго. (Я це знаю.)"
+        },
+        {
+          "en": "{Are} you from Chicago?",
+          "uk": "Ти з Чикаго? (Я питаю.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "We very tired today.",
+        "right": "We{'re} very tired today.",
+        "why": "Українською «Ми дуже втомлені» – повне речення без дієслова. Англійською без are воно розсипається."
+      },
+      "see": [
+        "was-were",
+        "present-continuous",
+        "there-is"
+      ]
+    },
+    {
+      "id": "present-simple",
+      "title": "Present Simple",
+      "uk": "Як буває зазвичай: звички, факти, розклад",
+      "search": [
+        "present simple",
+        "simple present",
+        "теперішній час",
+        "теперішній простий",
+        "теперішній неозначений",
+        "звичка",
+        "розклад",
+        "закінчення s",
+        "he works",
+        "щодня",
+        "every day",
+        "usually",
+        "презент сімпл",
+        "how often"
+      ],
+      "short": "Так кажемо про те, що буває зазвичай або є правдою взагалі, а не саме зараз. Дієслово не змінюється, лише після he, she, it додай {-s}: I work, she work{s}.",
+      "table": {
+        "head": [
+          "Хто",
+          "+",
+          "−",
+          "?"
+        ],
+        "rows": [
+          [
+            "I, you, we, they",
+            "I work",
+            "I {don't} / {do not} work",
+            "{Do} you work?"
+          ],
+          [
+            "he, she, it",
+            "she work{s}",
+            "she {doesn't} / {does not} work",
+            "{Does} she work?"
+          ]
+        ]
+      },
+      "hints": [
+        "Always, usually, often, sometimes, never, every day, on Fridays.",
+        "Usually, often, never стоять перед дієсловом, але після am, is, are: She {usually} drives. She's {usually} late.",
+        "Now і today самі не вирішують: I {need} it now. The store {closes} at six today.",
+        "Пиши: go – go{es}, watch – watch{es}, study – stud{ies}, have – {has}."
+      ],
+      "compare": [
+        {
+          "en": "My sister {teaches} yoga.",
+          "uk": "Сестра викладає йогу. (Це її робота.)"
+        },
+        {
+          "en": "My sister{'s teaching} yoga.",
+          "uk": "Сестра веде заняття з йоги. (Просто зараз, подзвони пізніше.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "My brother live in Denver.",
+        "right": "My brother live{s} in Denver.",
+        "why": "Українською закінчення змінюється щоразу: живу, живеш, живе. Англійською лишилося тільки одне, тому його легко забути: після he, she, it завжди -s."
+      },
+      "timeline": {
+        "events": [
+          {
+            "kind": "habit",
+            "at": "past",
+            "to": "future",
+            "en": "She teaches yoga.",
+            "uk": "Вона викладає йогу."
+          }
+        ]
+      },
+      "see": [
+        "present-simple-questions",
+        "simple-or-continuous",
+        "present-continuous"
+      ]
+    },
+    {
+      "id": "present-simple-questions",
+      "title": "Питання й заперечення з do/does",
+      "uk": "Як спитати про звичку й сказати «ні»",
+      "search": [
+        "do does",
+        "dont doesnt",
+        "don't",
+        "doesn't",
+        "do you",
+        "does she",
+        "питання present simple",
+        "заперечення present simple",
+        "як поставити питання",
+        "питальне речення",
+        "what do you do",
+        "порядок слів",
+        "how often",
+        "презент сімпл"
+      ],
+      "short": "Щоб спитати про звичку чи факт, постав на початок {do} або {does}; щоб заперечити, додай {don't} або {doesn't}. Закінчення -s переходить на do{es}, тому дієслово лишається без нього: Does she work?",
+      "table": {
+        "head": [
+          "Що кажемо",
+          "I, you, we, they",
+          "he, she, it"
+        ],
+        "rows": [
+          [
+            "Питання",
+            "{Do} you drive?",
+            "{Does} he drive?"
+          ],
+          [
+            "Питання зі словом",
+            "Where {do} you live?",
+            "Where {does} he live?"
+          ],
+          [
+            "Заперечення",
+            "I {don't} / {do not} drive",
+            "he {doesn't} / {does not} drive"
+          ],
+          [
+            "Відповідь «так»",
+            "Yes, I {do}.",
+            "Yes, he {does}."
+          ],
+          [
+            "Відповідь «ні»",
+            "No, I {don't}.",
+            "No, he {doesn't}."
+          ]
+        ]
+      },
+      "hints": [
+        "Порядок завжди один: питальне слово, do або does, хто, дієслово: What time {do} they open?",
+        "Є am, is, are – слово do не потрібне: Are you busy? А не Do you busy?",
+        "Питаєш, хто це робить, – теж без do: Who lives upstairs?",
+        "What {do} you do? – «Ким працюєш?». Перше do робить питання, друге означає «робити»."
+      ],
+      "compare": [
+        {
+          "en": "What {does} he {do}?",
+          "uk": "Ким він працює?"
+        },
+        {
+          "en": "What{'s} he {doing}?",
+          "uk": "Що він зараз робить?"
+        }
+      ],
+      "mistake": {
+        "wrong": "What time you get up?",
+        "right": "What time {do} you get up?",
+        "why": "Українською досить питального слова: «О котрій ти встаєш?». Англійською після нього потрібне ще do або does, і лише потім – хто й що робить."
+      },
+      "see": [
+        "present-simple",
+        "past-simple-questions",
+        "be"
+      ]
+    },
+    {
+      "id": "possessives-pronouns",
+      "title": "my/mine, me/him",
+      "uk": "Чий це і кого: my, mine, me",
+      "search": [
+        "my mine",
+        "me him her",
+        "his hers",
+        "your yours",
+        "their theirs",
+        "its",
+        "займенники",
+        "присвійні займенники",
+        "особові займенники",
+        "мій твій",
+        "мене йому",
+        "свій",
+        "pronouns",
+        "possessive",
+        "їхній"
+      ],
+      "short": "{My} стоїть перед назвою речі (my bag), а {mine} її заміняє: It's mine. {Me}, {him}, {them} – «мене, йому, їх» – стоять після дієслова або прийменника: Call {me}.",
+      "table": {
+        "head": [
+          "Хто діє",
+          "Кого, кому",
+          "Чий + річ",
+          "Чий, без речі"
+        ],
+        "rows": [
+          [
+            "I",
+            "{me}",
+            "{my} bag",
+            "{mine}"
+          ],
+          [
+            "you",
+            "{you}",
+            "{your} bag",
+            "{yours}"
+          ],
+          [
+            "he",
+            "{him}",
+            "{his} bag",
+            "{his}"
+          ],
+          [
+            "she",
+            "{her}",
+            "{her} bag",
+            "{hers}"
+          ],
+          [
+            "we",
+            "{us}",
+            "{our} bag",
+            "{ours}"
+          ],
+          [
+            "they",
+            "{them}",
+            "{their} bag",
+            "{theirs}"
+          ]
+        ]
+      },
+      "hints": [
+        "З іменем додай {'s}: Olivia{'s} apartment. Якщо слово вже має -s, бо людей кілька, – лише апостроф: my parents{'} house.",
+        "Про річ: it, а «її, його» – {its}, без апострофа. It's – це it is.",
+        "Українське «свій» – це my, your, his, залежно від людини: He forgot {his} phone.",
+        "Англійською «чий» кажуть і там, де ми мовчимо: Wash {your} hands."
+      ],
+      "compare": [
+        {
+          "en": "Is this {her}?",
+          "uk": "Це вона? (На фото.)"
+        },
+        {
+          "en": "Is this {hers}?",
+          "uk": "Це її? (Шарф, сумка, телефон.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "Sorry, this seat is my.",
+        "right": "Sorry, this seat is {mine}.",
+        "why": "Українською «мій» однакове і в «моє місце», і в «місце моє». Англійською, коли після нього речі немає, потрібне mine."
+      },
+      "see": [
+        "have",
+        "articles"
+      ]
+    },
+    {
+      "id": "have",
+      "title": "have",
+      "uk": "У мене є: речі, рідні, плани, застуда",
+      "search": [
+        "have has",
+        "have got",
+        "don't have",
+        "doesnt have",
+        "do you have",
+        "у мене є",
+        "у мене немає",
+        "мати",
+        "мав",
+        "мала",
+        "have lunch",
+        "have a cold",
+        "скільки мені років"
+      ],
+      "short": "«У мене є» англійською – I {have}, дослівно «я маю». Після he, she, it кажемо {has}, а питання й заперечення робимо з do: Do you {have} a minute?",
+      "table": {
+        "head": [
+          "Хто",
+          "+",
+          "−",
+          "?"
+        ],
+        "rows": [
+          [
+            "I, you, we, they",
+            "I {have} a car",
+            "I {don't} / {do not} {have} a car",
+            "{Do} you {have} a car?"
+          ],
+          [
+            "he, she, it",
+            "she {has} a car",
+            "she {doesn't} / {does not} {have} a car",
+            "{Does} she {have} a car?"
+          ],
+          [
+            "Минуле",
+            "I {had} a car",
+            "I {didn't} / {did not} {have} a car",
+            "{Did} you {have} a car?"
+          ]
+        ]
+      },
+      "hints": [
+        "Не лише про речі: have a question, have plans, have a meeting, have a headache.",
+        "Замість eat і drink теж кажуть have: I usually {have} coffee first.",
+        "Коли have – це дія, можна й з -ing: We{'re having} lunch. «Мати» з -ing не буває.",
+        "I{'ve got} a car – те саме. Так кажуть британці, у США це теж чути, але have простіше й підходить завжди."
+      ],
+      "compare": [
+        {
+          "en": "He {has} a cold.",
+          "uk": "У нього застуда."
+        },
+        {
+          "en": "He{'s} cold.",
+          "uk": "Йому холодно."
+        }
+      ],
+      "mistake": {
+        "wrong": "My son has seven years.",
+        "right": "My son {is} seven.",
+        "why": "Українською можна «мати сім років», а англійською про вік кажуть з am, is, are: he {is} seven. Або повністю: seven years old. Лише seven years – теж помилка."
+      },
+      "see": [
+        "there-is",
+        "possessives-pronouns",
+        "present-simple-questions"
+      ]
+    },
+    {
+      "id": "there-is",
+      "title": "there is/are",
+      "uk": "Десь щось є або чогось немає",
+      "search": [
+        "there is there are",
+        "theres",
+        "there's",
+        "there isnt",
+        "there arent",
+        "is there",
+        "there was",
+        "є",
+        "немає",
+        "знаходиться",
+        "де що є"
+      ],
+      "short": "Коли вперше кажеш, що десь щось є, починай з {there's} (одне) або {there are} (кілька), а місце став у кінці. Слово there тут не означає «там».",
+      "table": {
+        "head": [
+          "Скільки",
+          "+",
+          "−",
+          "?"
+        ],
+        "rows": [
+          [
+            "Одне",
+            "{there's} / {there is} a gym",
+            "{there isn't} / {there is not} a gym",
+            "{Is there} a gym?"
+          ],
+          [
+            "Кілька",
+            "{there are} two gyms",
+            "{there aren't} / {there are not} any gyms",
+            "{Are there} any gyms?"
+          ],
+          [
+            "Не рахуємо",
+            "{there's} milk",
+            "{there isn't} any milk",
+            "{Is there} any milk?"
+          ],
+          [
+            "Минуле",
+            "{there was} a gym, {there were} two gyms",
+            "{there wasn't} / {there was not} a gym",
+            "{Was there} a gym?"
+          ]
+        ]
+      },
+      "hints": [
+        "У переліку дивись на те, що назвеш першим: There {is} a couch and two chairs. There {are} two chairs and a couch.",
+        "Річ уже відома, і ти кажеш, де вона, – there не потрібне: The keys {are} in my bag.",
+        "Про події й людей теж: {There's} a meeting at ten. {There are} five of us.",
+        "У розмові чути there's і про кілька речей (There's two left). У тексті пиши there are."
+      ],
+      "compare": [
+        {
+          "en": "{There's a dog} in the yard.",
+          "uk": "У дворі собака. (Якийсь, уперше про нього кажу.)"
+        },
+        {
+          "en": "{The dog's} in the yard.",
+          "uk": "Собака у дворі. (Наш, відповідаю, де він.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "In our building is a laundry room.",
+        "right": "{There's} a laundry room in our building.",
+        "why": "Українською речення починається з місця: «У нашому будинку є пральня». Англійською спершу there is, а місце йде в кінець."
+      },
+      "see": [
+        "have",
+        "be",
+        "articles"
+      ]
+    },
+    {
+      "id": "present-continuous",
+      "title": "Present Continuous",
+      "uk": "Те, що триває зараз або в ці дні",
+      "search": [
+        "present continuous",
+        "present progressive",
+        "теперішній час",
+        "теперішній тривалий",
+        "am is are ing",
+        "ing",
+        "зараз",
+        "right now",
+        "is doing",
+        "im working",
+        "тимчасово"
+      ],
+      "short": "Дія вже почалася й ще не закінчилася: вона триває просто зараз або в ці дні. Потрібні дві частини, {am}, {is}, {are} + дієслово з {-ing}: I{'m} cook{ing}.",
+      "table": {
+        "head": [
+          "Хто",
+          "+",
+          "−",
+          "?"
+        ],
+        "rows": [
+          [
+            "I",
+            "I{'m} / I {am} help{ing}",
+            "I{'m not} / I {am not} help{ing}",
+            "{Am} I help{ing}?"
+          ],
+          [
+            "he, she, it",
+            "he{'s} / he {is} help{ing}",
+            "he {isn't} / he {is not} help{ing}",
+            "{Is} he help{ing}?"
+          ],
+          [
+            "we, you, they",
+            "we{'re} / we {are} help{ing}",
+            "we {aren't} / we {are not} help{ing}",
+            "{Are} you help{ing}?"
+          ]
+        ]
+      },
+      "hints": [
+        "Right now, at the moment, these days, Look! Listen!",
+        "Today, now, this week самі не вирішують: I{'m working} from home today, але I {have} a meeting today.",
+        "Не обов'язково цієї секунди: I{'m reading} a great book можна сказати й за вечерею.",
+        "Пиши: make – mak{ing}, run – run{ning}, lie – l{ying}."
+      ],
+      "compare": [
+        {
+          "en": "I{'m living} with my parents.",
+          "uk": "Зараз живу в батьків. (Тимчасово, шукаю квартиру.)"
+        },
+        {
+          "en": "I {live} with my parents.",
+          "uk": "Живу з батьками. (Постійно.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "I can't talk, I driving.",
+        "right": "I can't talk, I{'m} driving.",
+        "why": "Українською «я їду» – це одне дієслово, тому am губиться. Але саме driving ще нічого не каже про час: перед ним завжди am, is або are."
+      },
+      "timeline": {
+        "events": [
+          {
+            "kind": "span",
+            "at": "now",
+            "to": "now",
+            "en": "I'm driving.",
+            "uk": "Я зараз за кермом."
+          },
+          {
+            "kind": "span",
+            "at": "past",
+            "to": "future",
+            "en": "I'm reading a book.",
+            "uk": "Читаю книжку (у ці дні)."
+          }
+        ]
+      },
+      "see": [
+        "simple-or-continuous",
+        "stative-verbs",
+        "present-continuous-plans"
+      ]
+    },
+    {
+      "id": "simple-or-continuous",
+      "title": "Simple чи Continuous",
+      "uk": "Завжди чи просто зараз: I work або I'm working",
+      "search": [
+        "present simple чи present continuous",
+        "present simple vs present continuous",
+        "simple or continuous",
+        "різниця simple continuous",
+        "теперішні часи",
+        "i work im working",
+        "теперішній простий чи тривалий"
+      ],
+      "short": "Present Simple каже, як буває зазвичай: I {work}. Present Continuous каже, що триває саме зараз або тимчасово: I{'m working}.",
+      "table": {
+        "head": [
+          "Що кажемо",
+          "Present Simple",
+          "Present Continuous"
+        ],
+        "rows": [
+          [
+            "Зміст",
+            "так буває",
+            "триває зараз, тимчасово"
+          ],
+          [
+            "+",
+            "she work{s}",
+            "she{'s} / she {is} work{ing}"
+          ],
+          [
+            "−",
+            "she {doesn't} / {does not} work",
+            "she {isn't} / {is not} work{ing}"
+          ],
+          [
+            "?",
+            "{Does} she work?",
+            "{Is} she work{ing}?"
+          ],
+          [
+            "Підказки",
+            "usually, every day, never",
+            "right now, at the moment"
+          ]
+        ]
+      },
+      "hints": [
+        "Спитай себе: це «так буває» чи «саме тепер, і це мине»? Перше – Simple, друге – Continuous.",
+        "Today підходить до обох: I {work} today (за графіком) і I{'m working} today (усі відпочивають, а я ні).",
+        "Always буває й з -ing, коли щось дратує: He{'s always losing} his keys.",
+        "Know, want, like, need лишаються в Simple навіть зараз: I {need} help."
+      ],
+      "compare": [
+        {
+          "en": "{Do} you {drive}?",
+          "uk": "Ти водиш машину? (Узагалі, чи є права.)"
+        },
+        {
+          "en": "{Are} you {driving}?",
+          "uk": "Ти за кермом? (Зараз, чи зручно говорити.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "Shh, the baby sleeps.",
+        "right": "Shh, the baby{'s sleeping}.",
+        "why": "«Спить» українською – і щоночі, і цієї миті. Англійською sleeps – лише «спить зазвичай»."
+      },
+      "timeline": {
+        "events": [
+          {
+            "kind": "habit",
+            "at": "past",
+            "to": "future",
+            "en": "I drive to work.",
+            "uk": "Їжджу на роботу машиною."
+          },
+          {
+            "kind": "span",
+            "at": "now",
+            "to": "now",
+            "en": "I'm driving.",
+            "uk": "Я зараз за кермом."
+          }
+        ]
+      },
+      "see": [
+        "present-simple",
+        "present-continuous",
+        "stative-verbs"
+      ]
+    },
+    {
+      "id": "stative-verbs",
+      "title": "Дієслова без -ing",
+      "uk": "Know, want, like, need: стан, а не дія",
+      "search": [
+        "stative verbs",
+        "state verbs",
+        "дієслова стану",
+        "дієслова без ing",
+        "know want like need",
+        "im knowing",
+        "im agree",
+        "i agree",
+        "think",
+        "love",
+        "believe",
+        "understand"
+      ],
+      "short": "Дієслова про думки, почуття, належність і враження описують стан, а не дію, тому зазвичай не мають -ing, навіть коли мова про зараз. Кажи просто: I {know}, I {want}, I {need} it now.",
+      "table": {
+        "head": [
+          "Про що",
+          "Дієслова",
+          "Приклад"
+        ],
+        "rows": [
+          [
+            "Думка",
+            "know, understand, believe, agree",
+            "I {understand} now."
+          ],
+          [
+            "Почуття",
+            "like, love, hate, want, need",
+            "She {wants} a refund."
+          ],
+          [
+            "Належність",
+            "have, own, belong",
+            "It {belongs} to Ben."
+          ],
+          [
+            "Враження",
+            "seem, sound, taste, smell",
+            "It {smells} amazing."
+          ],
+          [
+            "Ціна й зміст",
+            "cost, mean, depend",
+            "What {does} it {mean}?"
+          ]
+        ]
+      },
+      "hints": [
+        "Перевірка: чи можна встати й почати це робити? Бігати – так, знати – ні.",
+        "Think має два змісти: I {think} so (така моя думка) і I{'m thinking} about it (ще обмірковую).",
+        "Have теж: I {have} a dog (мати), але We{'re having} dinner (їмо).",
+        "I'm loving it чути в рекламі й розмові, щоб підсилити почуття. Із know такого не буває."
+      ],
+      "compare": [
+        {
+          "en": "She {has} a baby.",
+          "uk": "У неї є немовля."
+        },
+        {
+          "en": "She{'s having} a baby.",
+          "uk": "Вона чекає на дитину."
+        }
+      ],
+      "mistake": {
+        "wrong": "I'm agree with you.",
+        "right": "I {agree} with you.",
+        "why": "Українські «згоден» і «згодна» – не дієслова, тому здається, що потрібне am. А agree – дієслово, як know, і стоїть саме."
+      },
+      "see": [
+        "simple-or-continuous",
+        "present-continuous",
+        "have"
+      ]
+    },
+    {
+      "id": "articles",
+      "title": "a/an/the",
+      "uk": "Якийсь чи той самий: a, an, the або нічого",
+      "search": [
+        "a an the",
+        "articles",
+        "article",
+        "артикль",
+        "артиклі",
+        "означений артикль",
+        "неозначений артикль",
+        "нульовий артикль",
+        "без артикля",
+        "the",
+        "коли ставити the"
+      ],
+      "short": "{A} – якийсь один, і людина навпроти ще не знає, який; {the} – той самий, і ви обоє розумієте, про що мова. Про щось загалом артикля немає: I love dogs. I drink tea.",
+      "table": {
+        "head": [
+          "Коли",
+          "Артикль",
+          "Приклад"
+        ],
+        "rows": [
+          [
+            "Якийсь один, уперше",
+            "{a}",
+            "I need {a} charger."
+          ],
+          [
+            "Те саме перед голосним звуком",
+            "{an}",
+            "{an} email, {an} hour"
+          ],
+          [
+            "Обоє знаємо, який",
+            "{the}",
+            "Where's {the} charger?"
+          ],
+          [
+            "Такий лише один",
+            "{the}",
+            "{the} sun, {the} best pizza"
+          ],
+          [
+            "Про щось загалом",
+            "без артикля",
+            "Dogs need exercise."
+          ],
+          [
+            "Імена, міста, більшість країн",
+            "без артикля",
+            "Kate, Boston, Canada, але {the} US"
+          ]
+        ]
+      },
+      "hints": [
+        "Спитай себе: чи зрозуміло співрозмовнику, який саме? Так – the. Ні – a, а про кілька речей чи воду, чай, гроші – без артикля або some.",
+        "Ким людина працює – з a: He's {a} nurse.",
+        "Важить звук, а не літера: {an} hour, але {a} university.",
+        "Після my, this, Kate's артикля немає: my car.",
+        "Вчи фразами: at home, go to bed, have lunch, але go to {the} gym, in {the} morning."
+      ],
+      "compare": [
+        {
+          "en": "She married {a} doctor.",
+          "uk": "Вона вийшла за лікаря. (Така в нього професія.)"
+        },
+        {
+          "en": "She married {the} doctor.",
+          "uk": "Вона вийшла за того лікаря. (Про якого ми вже говорили.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "I have close friend in Canada.",
+        "right": "I have {a} close friend in Canada.",
+        "why": "В українській артиклів немає, і речення здається повним. Англійською одна річ чи людина майже ніколи не стоїть сама: перед нею a, the або my."
+      },
+      "see": [
+        "some-any",
+        "there-is",
+        "quantity"
+      ]
+    },
+    {
+      "id": "some-any",
+      "title": "some/any",
+      "uk": "Трохи, кілька, жодного: some, any, no",
+      "search": [
+        "some any",
+        "something anything",
+        "someone anyone",
+        "somebody anybody",
+        "nothing nobody",
+        "no one",
+        "кілька",
+        "трохи",
+        "щось",
+        "хтось",
+        "ніхто",
+        "нічого",
+        "подвійне заперечення",
+        "double negative"
+      ],
+      "short": "{Some} – «кілька, трохи, якісь», коли вони є; {any} – те саме в питаннях і запереченнях. Заперечення в реченні одне: I don't have {any} cash або I have {no} cash, але не «I don't have no cash».",
+      "table": {
+        "head": [
+          "Речення",
+          "Приклад",
+          "Хтось, щось"
+        ],
+        "rows": [
+          [
+            "+",
+            "I have {some} cash.",
+            "{someone}, {something}"
+          ],
+          [
+            "−",
+            "I don't have {any} cash.",
+            "{anyone}, {anything}"
+          ],
+          [
+            "− без not",
+            "I have {no} cash.",
+            "{no one}, {nothing}"
+          ],
+          [
+            "?",
+            "Do you have {any} cash?",
+            "{anyone}, {anything}"
+          ],
+          [
+            "Пропоную, прошу",
+            "Do you want {some} coffee?",
+            "{something}"
+          ]
+        ]
+      },
+      "hints": [
+        "Пропонуєш або просиш – some і в питанні: Can I have {some} water?",
+        "Not … any і no означають одне: I {don't} have {any} cash = I have {no} cash.",
+        "Any без not і без питання – «будь-який»: {Any} day works for me.",
+        "Somebody і someone – одне й те саме, anybody й anyone теж."
+      ],
+      "compare": [
+        {
+          "en": "I don't know {any} of her friends.",
+          "uk": "Я не знаю нікого з її друзів."
+        },
+        {
+          "en": "I don't know {some} of her friends.",
+          "uk": "Декого з її друзів я не знаю. (А декого знаю.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "I don't know nothing about it.",
+        "right": "I don't know {anything} about it.",
+        "why": "Українською «не знаю нічого» має два заперечення, і це правильно. Англійською вистачає одного: або not, або nothing."
+      },
+      "see": [
+        "quantity",
+        "articles",
+        "there-is"
+      ]
+    },
+    {
+      "id": "quantity",
+      "title": "much/many/a few",
+      "uk": "Багато, мало, кілька, скільки",
+      "search": [
+        "much many",
+        "a few",
+        "few",
+        "a little",
+        "little",
+        "a lot of",
+        "lots of",
+        "how much how many",
+        "багато",
+        "мало",
+        "кілька",
+        "трохи",
+        "скільки",
+        "злічувані незлічувані",
+        "countable uncountable"
+      ],
+      "short": "Те, що рахуємо поштучно (eggs, days), іде з {many} і {a few}; те, що не рахуємо (water, time, money), – з {much} і {a little}. {A lot of} підходить до всього.",
+      "table": {
+        "head": [
+          "Скільки",
+          "Рахуємо",
+          "Не рахуємо"
+        ],
+        "rows": [
+          [
+            "Багато",
+            "{a lot of} eggs",
+            "{a lot of} water"
+          ],
+          [
+            "Небагато",
+            "not {many} eggs",
+            "not {much} water"
+          ],
+          [
+            "Скільки?",
+            "How {many} eggs?",
+            "How {much} water?"
+          ],
+          [
+            "Кілька, трохи",
+            "{a few} eggs",
+            "{a little} water"
+          ],
+          [
+            "Обмаль",
+            "{few} eggs",
+            "{little} water"
+          ],
+          [
+            "Забагато",
+            "too {many} eggs",
+            "too {much} water"
+          ]
+        ]
+      },
+      "hints": [
+        "У реченні без not і без питання кажи a lot of: We have {a lot of} time. Much time там звучить дивно.",
+        "Англійською не рахуємо: money, advice, information, furniture, luggage. News теж: має -s, але це одне: The news {is} good.",
+        "Замість few і little в розмові частіше not many і not much.",
+        "Про ціну – How {much} is it?"
+      ],
+      "compare": [
+        {
+          "en": "We have {a little} time.",
+          "uk": "Маємо трохи часу. (Встигнемо на каву.)"
+        },
+        {
+          "en": "We have {little} time.",
+          "uk": "Часу обмаль. (Треба поспішати.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "She gave me many good advices.",
+        "right": "She gave me {a lot of} good {advice}.",
+        "why": "Поради українською рахуємо: одна, дві, багато. Англійське advice не рахують, тому воно не має -s і не стоїть із many."
+      },
+      "see": [
+        "some-any",
+        "too-enough",
+        "articles"
+      ]
+    },
+    {
+      "id": "was-were",
+      "title": "was/were",
+      "uk": "Те саме am, is, are, тільки про минуле",
+      "search": [
+        "was were",
+        "wasnt werent",
+        "wasn't",
+        "weren't",
+        "був була були",
+        "минулий час be",
+        "past simple be",
+        "to be past",
+        "was born",
+        "where were you"
+      ],
+      "short": "Так кажеш, хто це був, яким був або де був: це am, is, are, тільки в минулому. {Was} – з I, he, she, it, {were} – з you, we, they.",
+      "table": {
+        "head": [
+          "Хто",
+          "+",
+          "−",
+          "?"
+        ],
+        "rows": [
+          [
+            "I, he, she, it",
+            "she {was} home",
+            "she {wasn't} / {was not} home",
+            "{Was} she home?"
+          ],
+          [
+            "we, you, they",
+            "they {were} home",
+            "they {weren't} / {were not} home",
+            "{Were} they home?"
+          ],
+          [
+            "there",
+            "there {was} a line",
+            "there {wasn't} / {was not} a line",
+            "{Was} there a line?"
+          ]
+        ]
+      },
+      "hints": [
+        "Yesterday, last night, last summer, two days ago, in 2019.",
+        "Did тут не потрібне: {Were} you tired? А не Did you tired?",
+        "Про народження теж was або were: She {was} born in Odesa.",
+        "Описуєш поїздку чи вечірку – починай звідси: It {was} fun. The food {was} great."
+      ],
+      "compare": [
+        {
+          "en": "He{'s} my boss.",
+          "uk": "Він мій начальник."
+        },
+        {
+          "en": "He {was} my boss.",
+          "uk": "Він був моїм начальником. (Тепер уже ні.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "You was right about the hotel.",
+        "right": "You {were} right about the hotel.",
+        "why": "«Ти» – одна людина, тому хочеться сказати was. Але you завжди поводиться як «ви»: you are, you were."
+      },
+      "timeline": {
+        "events": [
+          {
+            "kind": "span",
+            "at": "past",
+            "to": "past",
+            "en": "She was home.",
+            "uk": "Вона була вдома."
+          },
+          {
+            "kind": "span",
+            "at": "now",
+            "to": "now",
+            "en": "She's at work.",
+            "uk": "Вона на роботі."
+          }
+        ]
+      },
+      "see": [
+        "be",
+        "past-simple",
+        "past-continuous"
+      ]
+    },
+    {
+      "id": "past-simple",
+      "title": "Past Simple",
+      "uk": "Що сталося й закінчилося: правильні й неправильні дієслова",
+      "search": [
+        "past simple",
+        "simple past",
+        "минулий час",
+        "минуле",
+        "правильні й неправильні дієслова",
+        "минулий простий",
+        "минулий неозначений",
+        "правильні дієслова",
+        "неправильні дієслова",
+        "regular irregular verbs",
+        "закінчення ed",
+        "друга форма",
+        "минула форма",
+        "went",
+        "yesterday",
+        "ago",
+        "вчора",
+        "паст сімпл"
+      ],
+      "short": "Дія сталася в минулому, і той час закінчився: вчора, торік, годину тому. Більшість дієслів отримують {-ed} (call{ed}), а найуживаніші мають свою минулу форму (go – {went}), однакову для всіх.",
+      "table": {
+        "head": [
+          "Дієслово",
+          "+",
+          "−",
+          "?"
+        ],
+        "rows": [
+          [
+            "call (правильне)",
+            "she call{ed}",
+            "she {didn't} / {did not} call",
+            "{Did} she call?"
+          ],
+          [
+            "go (неправильне)",
+            "she {went}",
+            "she {didn't} / {did not} go",
+            "{Did} she go?"
+          ]
+        ]
+      },
+      "hints": [
+        "Yesterday, last week, an hour ago, in 2019, When…?",
+        "Кілька подій поспіль – усі в минулій формі: I {got} up, {made} coffee and {left}.",
+        "Today і this morning теж бувають тут, якщо це вже позаду: I {saw} her this morning.",
+        "Пиши: live – live{d}, stop – stop{ped}, try – tr{ied}. Форми на зразок went – у списку неправильних дієслів."
+      ],
+      "compare": [
+        {
+          "en": "We {lost} the game.",
+          "uk": "Ми програли. (Гру закінчено.)"
+        },
+        {
+          "en": "We{'re losing} the game.",
+          "uk": "Ми програємо. (Гра триває, ще є шанс.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "We were go to the lake on Sunday.",
+        "right": "We {went} to the lake on Sunday.",
+        "why": "Українською кажемо «ми були на озері», і were проситься в речення. Але were каже, де або якими ми були, а дія має свою минулу форму: go – went."
+      },
+      "timeline": {
+        "events": [
+          {
+            "kind": "dot",
+            "at": "past",
+            "en": "She called.",
+            "uk": "Вона подзвонила."
+          }
+        ]
+      },
+      "see": [
+        "past-simple-questions",
+        "perfect-or-past",
+        "past-simple-or-continuous"
+      ]
+    },
+    {
+      "id": "past-simple-questions",
+      "title": "Питання й заперечення з did",
+      "uk": "Як спитати про минуле й сказати «ні»",
+      "search": [
+        "did didnt",
+        "didn't",
+        "did you",
+        "did not",
+        "питання past simple",
+        "заперечення past simple",
+        "питання в минулому",
+        "заперечення в минулому",
+        "what did you do",
+        "what happened",
+        "порядок слів"
+      ],
+      "short": "Минуле вже показує слово {did}, тому дієслово поруч стоїть у звичайній формі: Did you {go}? I didn't {go}. Did однакове для всіх: I, she, they.",
+      "table": {
+        "head": [
+          "Що кажемо",
+          "Приклад",
+          "Українською"
+        ],
+        "rows": [
+          [
+            "Питання",
+            "{Did} they call?",
+            "Вони дзвонили?"
+          ],
+          [
+            "Питання зі словом",
+            "What {did} they say?",
+            "Що вони сказали?"
+          ],
+          [
+            "Заперечення",
+            "They {didn't} / {did not} call.",
+            "Вони не дзвонили."
+          ],
+          [
+            "Відповідь «так»",
+            "Yes, they {did}.",
+            "Так, дзвонили."
+          ],
+          [
+            "Відповідь «ні»",
+            "No, they {didn't}.",
+            "Ні, не дзвонили."
+          ]
+        ]
+      },
+      "hints": [
+        "Є did – форми на зразок called чи went поруч уже не потрібні.",
+        "Питаєш, хто або що це зробило, – без did: Who {broke} it? What {happened}?",
+        "З was і were теж без did: {Were} you busy?",
+        "Готова фраза після співбесіди чи побачення: How {did} it {go}? – «Як усе минуло?»"
+      ],
+      "compare": [
+        {
+          "en": "Who {did} she {call}?",
+          "uk": "Кому вона дзвонила?"
+        },
+        {
+          "en": "Who {called} her?",
+          "uk": "Хто їй дзвонив?"
+        }
+      ],
+      "mistake": {
+        "wrong": "Did you saw my message?",
+        "right": "Did you {see} my message?",
+        "why": "Українською минуле видно в самому дієслові, тому хочеться сказати saw. Англійською час уже показало did, удруге не треба."
+      },
+      "see": [
+        "past-simple",
+        "present-simple-questions",
+        "was-were"
+      ]
+    },
+    {
+      "id": "past-continuous",
+      "title": "Past Continuous",
+      "uk": "Що саме тривало в той момент",
+      "search": [
+        "past continuous",
+        "past progressive",
+        "минулий тривалий",
+        "was were ing",
+        "was doing",
+        "was working",
+        "while",
+        "що робили в той момент",
+        "о восьмій вечора",
+        "поки"
+      ],
+      "short": "У певний момент минулого дія вже тривала й ще не закінчилася, наприклад о восьмій або коли пролунав дзвінок. Форма: {was} або {were} + дієслово з {-ing}: We {were} driv{ing}.",
+      "table": {
+        "head": [
+          "Хто",
+          "+",
+          "−",
+          "?"
+        ],
+        "rows": [
+          [
+            "I, he, she, it",
+            "she {was} driv{ing}",
+            "she {wasn't} / {was not} driv{ing}",
+            "{Was} she driv{ing}?"
+          ],
+          [
+            "we, you, they",
+            "they {were} driv{ing}",
+            "they {weren't} / {were not} driv{ing}",
+            "{Were} they driv{ing}?"
+          ]
+        ]
+      },
+      "hints": [
+        "At that moment, while, when you called, at this time yesterday.",
+        "Точна година не вирішує: At eight we {had} dinner (тоді сіли їсти), At eight we {were having} dinner (саме їли).",
+        "Добре починає історію, бо малює тло: It {was snowing}, and nobody {was working}.",
+        "Know, want, need і тут без -ing: I {wanted} to ask you."
+      ],
+      "compare": [
+        {
+          "en": "My phone {was dying}.",
+          "uk": "Телефон сідав. (Ще трохи працював.)"
+        },
+        {
+          "en": "My phone {died}.",
+          "uk": "Телефон сів. (Вимкнувся.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "She didn't answer because she slept.",
+        "right": "She didn't answer because she {was sleeping}.",
+        "why": "«Спала» українською підходить і до всієї ночі, і до миті дзвінка. Англійською те, що тривало саме в ту мить, показує was + -ing."
+      },
+      "timeline": {
+        "events": [
+          {
+            "kind": "span",
+            "at": "past",
+            "to": "past",
+            "en": "We were driving.",
+            "uk": "Ми саме їхали."
+          }
+        ]
+      },
+      "see": [
+        "past-simple-or-continuous",
+        "was-were",
+        "present-continuous"
+      ]
+    },
+    {
+      "id": "past-simple-or-continuous",
+      "title": "Past Simple чи Continuous",
+      "uk": "Довга дія і подія, що сталася під час неї",
+      "search": [
+        "past simple чи past continuous",
+        "past simple vs past continuous",
+        "when while",
+        "минулий простий чи тривалий",
+        "різниця past simple past continuous",
+        "was doing when",
+        "коли раптом"
+      ],
+      "short": "Те, що вже тривало, – Past Continuous; те, що сталося під час нього, – Past Simple. We {were eating} when the lights {went} out.",
+      "table": {
+        "head": [
+          "Що кажемо",
+          "Past Simple",
+          "Past Continuous"
+        ],
+        "rows": [
+          [
+            "Зміст",
+            "сталося й закінчилося",
+            "саме тривало"
+          ],
+          [
+            "+",
+            "it rain{ed}",
+            "it {was} rain{ing}"
+          ],
+          [
+            "−",
+            "it {didn't} / {did not} rain",
+            "it {wasn't} / {was not} rain{ing}"
+          ],
+          [
+            "?",
+            "{Did} it rain?",
+            "{Was} it rain{ing}?"
+          ],
+          [
+            "Часто поруч",
+            "when",
+            "while"
+          ]
+        ]
+      },
+      "hints": [
+        "When частіше стоїть перед подією, while – перед довгою дією, але вирішує зміст.",
+        "Події одна за одною – усі Past Simple: The doorbell {rang}, and I {opened} the door.",
+        "Є тривалість (for two hours) – зазвичай Past Simple: We {talked} for two hours.",
+        "Українське дієслово не підкаже: «їли» – це і ate, і were eating."
+      ],
+      "compare": [
+        {
+          "en": "When we arrived, they {left}.",
+          "uk": "Коли ми приїхали, вони пішли. (Одразу після цього.)"
+        },
+        {
+          "en": "When we arrived, they {were leaving}.",
+          "uk": "Коли ми приїхали, вони саме йшли. (Були вже у дверях.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "Last summer we were going to the beach every day.",
+        "right": "Last summer we {went} to the beach every day.",
+        "why": "«Їздили» звучить довго, і рука тягнеться до -ing. Але те, що повторювалося, – Past Simple."
+      },
+      "timeline": {
+        "events": [
+          {
+            "kind": "span",
+            "at": "past",
+            "to": "past",
+            "en": "We were eating.",
+            "uk": "Ми саме їли."
+          },
+          {
+            "kind": "dot",
+            "at": "past",
+            "en": "The lights went out.",
+            "uk": "Світло згасло."
+          }
+        ]
+      },
+      "see": [
+        "past-continuous",
+        "past-simple",
+        "past-perfect"
+      ]
+    },
+    {
+      "id": "used-to",
+      "title": "used to",
+      "uk": "Раніше так було, а тепер уже ні",
+      "search": [
+        "used to",
+        "didnt use to",
+        "did you use to",
+        "раніше",
+        "колись",
+        "звички в минулому",
+        "звик",
+        "be used to",
+        "get used to",
+        "зазвичай"
+      ],
+      "short": "Колись так було постійно або часто, а тепер уже ні. Для всіх однаково, {used to} + дієслово у звичайній формі: She {used to} smoke.",
+      "table": {
+        "head": [
+          "Хто",
+          "+",
+          "−",
+          "?"
+        ],
+        "rows": [
+          [
+            "I, she, they…",
+            "she {used to} smoke",
+            "she {didn't} / {did not} {use to} smoke",
+            "{Did} she {use to} smoke?"
+          ],
+          [
+            "there",
+            "there {used to} be a park",
+            "there {didn't} / {did not} {use to} be a park",
+            "{Did} there {use to} be a park?"
+          ]
+        ]
+      },
+      "hints": [
+        "Після did пиши use to без -d. На слух різниці немає.",
+        "Сталося один раз або кажеш, скільки тривало, – Past Simple: We {lived} there for two years.",
+        "I{'m used to} the noise – зовсім інше: «шум мені вже не заважає».",
+        "Заперечення рідкісне. Простіше сказати never used to: He {never used to} cook."
+      ],
+      "compare": [
+        {
+          "en": "She {used to work} nights.",
+          "uk": "Раніше вона працювала ночами. (Тепер уже ні.)"
+        },
+        {
+          "en": "She{'s used to working} nights.",
+          "uk": "Вона звикла працювати ночами. (І працює так далі.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "I use to get up at seven.",
+        "right": "I {usually} get up at seven.",
+        "why": "«Маю звичку вставати о сьомій» хочеться перекласти тим самим used to. Але воно лише про минуле, а про зараз кажемо usually."
+      },
+      "timeline": {
+        "events": [
+          {
+            "kind": "habit",
+            "at": "past",
+            "en": "She used to smoke.",
+            "uk": "Раніше вона курила."
+          },
+          {
+            "kind": "dot",
+            "at": "now",
+            "en": "Now she doesn't.",
+            "uk": "Тепер ні."
+          }
+        ]
+      },
+      "see": [
+        "past-simple",
+        "present-simple",
+        "to-or-ing"
+      ]
+    },
+    {
+      "id": "prepositions-place",
+      "title": "in/on/at: місце",
+      "uk": "Де: усередині, на поверхні, у точці",
+      "search": [
+        "in on at",
+        "in on at place",
+        "прийменники місця",
+        "місце",
+        "де",
+        "вдома",
+        "на роботі",
+        "at home",
+        "at work",
+        "in the kitchen",
+        "on the street",
+        "на вулиці",
+        "outside"
+      ],
+      "short": "{In} – усередині чогось, {on} – на поверхні чи лінії, {at} – у точці, де щось відбувається. Українські «в» і «на» не підкажуть: «на кухні» – {in} the kitchen, «на роботі» – {at} work.",
+      "table": {
+        "head": [
+          "Прийменник",
+          "Де",
+          "Приклади"
+        ],
+        "rows": [
+          [
+            "{in}",
+            "кімната, місто, країна",
+            "{in} the kitchen, {in} Chicago"
+          ],
+          [
+            "{on}",
+            "поверхня, поверх, вулиця",
+            "{on} the wall, {on} Main Street"
+          ],
+          [
+            "{at}",
+            "точка, подія, адреса",
+            "{at} the bus stop, {at} a party"
+          ],
+          [
+            "{in} / {on}",
+            "машина / громадський транспорт",
+            "{in} a taxi, {on} the bus"
+          ],
+          [
+            "{at} / {in}",
+            "готові фрази без the",
+            "{at} home, {at} work, {in} bed"
+          ]
+        ]
+      },
+      "hints": [
+        "Вулиця – {on} Main Street, а з номером будинку – {at} 25 Main Street.",
+        "Телефон, інтернет, телебачення – {on}: on the phone, on the internet, on TV.",
+        "На фото й на небі – {in}: in the photo, in the sky.",
+        "Часто можна по-різному: {at} the airport – просто там, {in} the airport – усередині будівлі.",
+        "«На вулиці» в значенні «надворі» – outside: It's cold {outside}. А не on the street."
+      ],
+      "compare": [
+        {
+          "en": "Dad's {at} the hospital.",
+          "uk": "Тато в лікарні. (Працює там або когось відвідує.)"
+        },
+        {
+          "en": "Dad's {in} the hospital.",
+          "uk": "Тато лежить у лікарні. (Він пацієнт.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "I'm on work until six.",
+        "right": "I'm {at} work until six.",
+        "why": "Українською «на роботі», і «на» здається словом on. Але on – про поверхню, а про місце, де ти працюєш, кажуть at."
+      },
+      "see": [
+        "prepositions-time",
+        "prepositions-movement"
+      ]
+    },
+    {
+      "id": "prepositions-time",
+      "title": "in/on/at: час",
+      "uk": "Коли: рік, день, година",
+      "search": [
+        "in on at time",
+        "in on at",
+        "прийменники часу",
+        "час",
+        "коли",
+        "о котрій",
+        "через годину",
+        "on friday",
+        "at night",
+        "on the weekend",
+        "until by",
+        "на вихідних"
+      ],
+      "short": "{In} – великий відрізок (місяць, рік, ранок), {on} – день або дата, {at} – година чи точний момент. Перед last, next, this, every прийменника немає: See you next Friday.",
+      "table": {
+        "head": [
+          "Прийменник",
+          "Коли",
+          "Приклади"
+        ],
+        "rows": [
+          [
+            "{in}",
+            "місяць, рік, пора року",
+            "{in} May, {in} 2024, {in} the summer"
+          ],
+          [
+            "{in}",
+            "частина дня",
+            "{in} the morning, {in} the evening"
+          ],
+          [
+            "{in}",
+            "через скільки часу",
+            "{in} ten minutes"
+          ],
+          [
+            "{on}",
+            "день, дата, вихідні",
+            "{on} Friday, {on} May 5, {on} the weekend"
+          ],
+          [
+            "{at}",
+            "година, ніч, полудень",
+            "{at} seven, {at} night, {at} noon"
+          ],
+          [
+            "без прийменника",
+            "last, next, this, every",
+            "last night, this week"
+          ]
+        ]
+      },
+      "hints": [
+        "День сильніший за частину дня: {on} Friday night, {on} Monday morning.",
+        "«Через годину» від цієї миті – {in} an hour, а не after an hour.",
+        "Until – до якого часу триває, by – не пізніше ніж: open {until} six, finish {by} six.",
+        "On the weekend – американське, at the weekend – британське."
+      ],
+      "compare": [
+        {
+          "en": "Call me {at} five.",
+          "uk": "Подзвони о п'ятій."
+        },
+        {
+          "en": "Call me {in} five.",
+          "uk": "Подзвони через п'ять хвилин."
+        }
+      ],
+      "mistake": {
+        "wrong": "See you in Monday.",
+        "right": "See you {on} Monday.",
+        "why": "Українське «в понеділок» тягне за собою in. Але перед днями тижня завжди on."
+      },
+      "see": [
+        "prepositions-place",
+        "prepositions-movement",
+        "for-since"
+      ]
+    },
+    {
+      "id": "prepositions-movement",
+      "title": "Рух: to, from, into",
+      "uk": "Куди й звідки",
+      "search": [
+        "to from into",
+        "into out of",
+        "onto",
+        "through across",
+        "прийменники руху",
+        "рух",
+        "напрямок",
+        "куди",
+        "звідки",
+        "go home",
+        "go to",
+        "get on get off",
+        "додому"
+      ],
+      "short": "{To} – куди, {from} – звідки, {into} – усередину, {out of} – назовні. Українське «в» буває про два різні питання: «де?» – це in або at, «куди?» – це to або into.",
+      "table": {
+        "head": [
+          "Прийменник",
+          "Напрямок",
+          "Приклад"
+        ],
+        "rows": [
+          [
+            "{to}",
+            "до місця",
+            "We drove {to} Boston."
+          ],
+          [
+            "{from}",
+            "від місця",
+            "She flew in {from} Warsaw."
+          ],
+          [
+            "{into}",
+            "усередину",
+            "He jumped {into} the pool."
+          ],
+          [
+            "{out of}",
+            "зсередини",
+            "Take it {out of} the box."
+          ],
+          [
+            "{across} / {through}",
+            "на той бік / крізь",
+            "{across} the street, {through} the park"
+          ],
+          [
+            "без прийменника",
+            "додому, сюди, туди",
+            "go home, come here"
+          ]
+        ]
+      },
+      "hints": [
+        "Із to: go {to} work, go {to} bed, go {to} the store.",
+        "Сісти в машину – get {in} the car, вийти – get {out of} the car. Автобус, поїзд, літак: get {on} the bus, get {off} the bus.",
+        "Після arrive не буває to: arrive {in} Paris, arrive {at} the airport. Простіше сказати get {to}: We got {to} the airport.",
+        "«Від … до» – {from} … {to}: from Monday to Friday."
+      ],
+      "compare": [
+        {
+          "en": "She walked {in} the park.",
+          "uk": "Вона гуляла в парку."
+        },
+        {
+          "en": "She walked {to} the park.",
+          "uk": "Вона пішла пішки до парку."
+        }
+      ],
+      "mistake": {
+        "wrong": "We went to home early.",
+        "right": "We went {home} early.",
+        "why": "У слові «додому» чути «до», і хочеться поставити to. Але home вже означає «додому», так само як here – «сюди»."
+      },
+      "see": [
+        "prepositions-place",
+        "phrasal-verbs",
+        "verb-preposition"
+      ]
+    },
+    {
+      "id": "going-to",
+      "title": "going to",
+      "uk": "Плани, які вже вирішено, і те, до чого йде",
+      "search": [
+        "going to",
+        "be going to",
+        "gonna",
+        "im going to",
+        "збираюся",
+        "планую",
+        "намір",
+        "плани",
+        "майбутній час",
+        "future",
+        "майбутнє",
+        "завтра",
+        "tomorrow"
+      ],
+      "short": "Рішення вже є або вже видно, до чого йде: «збираюся», «схоже, буде». Форма: {am}, {is}, {are} + {going to} + дієслово: We{'re going to} move.",
+      "table": {
+        "head": [
+          "Хто",
+          "+",
+          "−",
+          "?"
+        ],
+        "rows": [
+          [
+            "I",
+            "I{'m} / I {am} {going to} win",
+            "I{'m not} / I {am not} {going to} win",
+            "{Am} I {going to} win?"
+          ],
+          [
+            "he, she, it",
+            "she{'s} / she {is} {going to} win",
+            "she {isn't} / {is not} {going to} win",
+            "{Is} she {going to} win?"
+          ],
+          [
+            "we, you, they",
+            "they{'re} / they {are} {going to} win",
+            "they {aren't} / {are not} {going to} win",
+            "{Are} they {going to} win?"
+          ]
+        ]
+      },
+      "hints": [
+        "Tomorrow, next week, soon тут не вирішують: вони бувають з усіма формами про майбутнє.",
+        "Бачиш причину своїми очима – going to: Look at those clouds. It{'s going to} rain.",
+        "У розмові чути {gonna}: I'm gonna call her. У листах пиши going to.",
+        "Далі йде місце, а не дієслово, – це просто «їхати»: We{'re going to} Mexico."
+      ],
+      "compare": [
+        {
+          "en": "He{'s going to} quit.",
+          "uk": "Він збирається звільнитися."
+        },
+        {
+          "en": "He {was going to} quit.",
+          "uk": "Він збирався звільнитися. (Але передумав.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "Next month I buy a new laptop.",
+        "right": "Next month I{'m going to} buy a new laptop.",
+        "why": "Українською план можна сказати теперішнім часом: «наступного місяця купую ноутбук». Англійською I buy – це звичка, тому для плану потрібне going to."
+      },
+      "timeline": {
+        "events": [
+          {
+            "kind": "arrow",
+            "at": "now",
+            "to": "future",
+            "en": "We're going to move.",
+            "uk": "Збираємось переїхати."
+          }
+        ]
+      },
+      "see": [
+        "will",
+        "present-continuous-plans"
+      ]
+    },
+    {
+      "id": "will",
+      "title": "will",
+      "uk": "Рішення цієї миті, обіцянки, прогнози",
+      "search": [
+        "will",
+        "wont",
+        "won't",
+        "ill",
+        "i'll",
+        "future simple",
+        "майбутній простий",
+        "майбутній час",
+        "майбутнє",
+        "буду",
+        "обіцянка",
+        "прогноз",
+        "shall",
+        "завтра",
+        "tomorrow"
+      ],
+      "short": "{Will} – коли вирішуєш, обіцяєш чи пропонуєш просто під час розмови або кажеш, що, на твою думку, буде. Форма однакова для всіх, {will} + дієслово, а в розмові {'ll}: I{'ll} call you.",
+      "table": {
+        "head": [
+          "Хто",
+          "+",
+          "−",
+          "?"
+        ],
+        "rows": [
+          [
+            "I, she, they…",
+            "she{'ll} / she {will} help",
+            "she {won't} / {will not} help",
+            "{Will} she help?"
+          ],
+          [
+            "be",
+            "it{'ll} / it {will} be fun",
+            "it {won't} / {will not} be fun",
+            "{Will} it be fun?"
+          ],
+          [
+            "there",
+            "there{'ll} / there {will} be snow",
+            "there {won't} / {will not} be snow",
+            "{Will} there be snow?"
+          ]
+        ]
+      },
+      "hints": [
+        "Часто поруч: I think, probably, maybe, I promise, don't worry.",
+        "План з'явився ще до розмови – going to або Present Continuous, а не will.",
+        "Won't – ще й «не хоче, відмовляється»: The car {won't} start.",
+        "«Коли прийду», «якщо встигну» – після when і if без will: I{'ll} text you when I {get} home. А в питаннях will є: When {will} you be home? I don't know if he{'ll} come."
+      ],
+      "compare": [
+        {
+          "en": "I{'ll} get some milk.",
+          "uk": "Куплю молока. (Ой, його немає. Вирішую просто зараз.)"
+        },
+        {
+          "en": "I{'m going to} get some milk.",
+          "uk": "Іду купити молока. (Так і планувалося.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "It will be not easy.",
+        "right": "It {won't} be easy.",
+        "why": "Українською «не» стоїть біля ознаки: «буде не легко». Англійською not тримається за will: will not, а коротко won't."
+      },
+      "timeline": {
+        "events": [
+          {
+            "kind": "dot",
+            "at": "future",
+            "en": "I'll call you.",
+            "uk": "Я тобі подзвоню."
+          }
+        ]
+      },
+      "see": [
+        "going-to",
+        "present-continuous-plans",
+        "first-conditional"
+      ]
+    },
+    {
+      "id": "present-continuous-plans",
+      "title": "Present Continuous для домовленостей",
+      "uk": "Уже домовлено: зустріч, квитки, запис",
+      "search": [
+        "present continuous future",
+        "present continuous майбутнє",
+        "домовленість",
+        "домовленості",
+        "зустріч",
+        "плани",
+        "im meeting",
+        "are you doing anything",
+        "what are you doing tonight",
+        "теперішній тривалий для майбутнього"
+      ],
+      "short": "Про зустріч, поїздку чи запис, які вже домовлено, кажемо тією самою формою, що й про зараз: {am}, {is}, {are} + {-ing}. На майбутнє вказує час: I{'m seeing} the dentist on Monday.",
+      "table": {
+        "head": [
+          "Речення",
+          "Приклад",
+          "Українською"
+        ],
+        "rows": [
+          [
+            "+",
+            "We{'re} / We {are} fly{ing} out on Friday.",
+            "Ми вилітаємо в п'ятницю."
+          ],
+          [
+            "−",
+            "She {isn't} / {is not} com{ing} tonight.",
+            "Вона сьогодні не прийде."
+          ],
+          [
+            "?",
+            "{Are} you do{ing} anything tonight?",
+            "Маєш плани на вечір?"
+          ],
+          [
+            "? зі словом",
+            "What time {are} they arriv{ing}?",
+            "О котрій вони приїздять?"
+          ]
+        ]
+      },
+      "hints": [
+        "Має бути ясно, коли це: tonight, on Friday, at six. Інакше речення означає «зараз».",
+        "Перевірка: про це знає ще хтось або є квиток чи запис? Тоді ця форма.",
+        "Від певного до щойно вирішеного: I{'m meeting} Ben (домовлено), I{'m going to} call Ben (є намір), I{'ll} call Ben (вирішую зараз).",
+        "Розклад транспорту й закладів – Present Simple: The train {leaves} at 7:40."
+      ],
+      "compare": [
+        {
+          "en": "What {are} you {doing} on Friday?",
+          "uk": "Які плани на п'ятницю?"
+        },
+        {
+          "en": "What {do} you {do} on Fridays?",
+          "uk": "Чим зазвичай займаєшся в п'ятниці?"
+        }
+      ],
+      "mistake": {
+        "wrong": "I can't, I will meet Ben at six.",
+        "right": "I can't, I{'m meeting} Ben at six.",
+        "why": "Українське «зустрінуся» одразу тягне will. Але will звучить так, ніби рішення з'явилося щойно, а про цю зустріч уже домовлено."
+      },
+      "timeline": {
+        "events": [
+          {
+            "kind": "dot",
+            "at": "future",
+            "en": "I'm meeting Ben.",
+            "uk": "Зустрічаюся з Беном."
+          },
+          {
+            "kind": "dot",
+            "at": "now",
+            "en": "It's all set.",
+            "uk": "Уже домовлено."
+          }
+        ]
+      },
+      "see": [
+        "going-to",
+        "will",
+        "present-continuous"
+      ]
+    },
+    {
+      "id": "present-perfect",
+      "title": "Present Perfect: ever/never",
+      "uk": "Досвід: чи було таке хоч раз",
+      "search": [
+        "present perfect",
+        "i've",
+        "past participle",
+        "теперішній доконаний",
+        "теперішній перфект",
+        "have has третя форма",
+        "ever never",
+        "have you ever",
+        "have been",
+        "havent hasnt",
+        "досвід",
+        "хоч раз",
+        "ніколи",
+        "been to gone to",
+        "презент перфект"
+      ],
+      "short": "Важливо, що це вже траплялося в житті, а не коли саме: досвід, який є в людини тепер. Форма: {have} або {has} + третя форма: We{'ve been} to Japan.",
+      "table": {
+        "head": [
+          "Хто",
+          "+",
+          "−",
+          "?"
+        ],
+        "rows": [
+          [
+            "I, you, we, they",
+            "we{'ve} / we {have} {tried} it",
+            "we {haven't} / {have not} {tried} it",
+            "{Have} you {tried} it?"
+          ],
+          [
+            "he, she, it",
+            "she{'s} / she {has} {tried} it",
+            "she {hasn't} / {has not} {tried} it",
+            "{Has} she {tried} it?"
+          ]
+        ]
+      },
+      "hints": [
+        "Ever (хоч раз, у питанні), never (ніколи), before, once, many times.",
+        "Є yesterday, last year чи in 2019 – потрібен Past Simple.",
+        "Never уже має в собі «ні», тому без not: She{'s never tried} sushi.",
+        "'s буває is і has. Третя форма далі – найчастіше has: She{'s seen} it.",
+        "Третя форма – остання в списку неправильних дієслів: go, went, {gone}. У правильних вона така сама, як минула: try, tried, {tried}."
+      ],
+      "compare": [
+        {
+          "en": "Leo{'s been} to Portugal.",
+          "uk": "Лео бував у Португалії. (І повернувся.)"
+        },
+        {
+          "en": "Leo{'s gone} to Portugal.",
+          "uk": "Лео поїхав до Португалії. (Він ще там.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "We never were in Italy.",
+        "right": "We{'ve never been to} Italy.",
+        "why": "Українською досвід – звичайне минуле: «ми ніколи не були в Італії». Англійською досвід за все життя – це have + третя форма, а після been стоїть to."
+      },
+      "timeline": {
+        "events": [
+          {
+            "kind": "arrow",
+            "at": "past",
+            "to": "now",
+            "en": "We've been to Japan.",
+            "uk": "Ми бували в Японії."
+          }
+        ]
+      },
+      "see": [
+        "perfect-or-past",
+        "just-already-yet",
+        "for-since"
+      ]
+    },
+    {
+      "id": "just-already-yet",
+      "title": "just/already/yet",
+      "uk": "Щойно, уже, ще ні",
+      "search": [
+        "just already yet",
+        "just",
+        "already",
+        "yet",
+        "still",
+        "щойно",
+        "вже",
+        "уже",
+        "ще не",
+        "ще ні",
+        "досі",
+        "did you eat yet",
+        "not yet"
+      ],
+      "short": "{Just} – щойно, {already} – уже, {yet} – «ще» із запереченням і «вже» в питанні. З ними завжди підходить {have} або {has} + третя форма, а в розмові американці часто кажуть і Past Simple.",
+      "table": {
+        "head": [
+          "Слово",
+          "Зміст",
+          "Present Perfect",
+          "Past Simple (США)"
+        ],
+        "rows": [
+          [
+            "{just}",
+            "щойно",
+            "He{'s just left}.",
+            "He {just left}."
+          ],
+          [
+            "{already}",
+            "уже",
+            "We{'ve already paid}.",
+            "We {already paid}."
+          ],
+          [
+            "{yet} у питанні",
+            "вже?",
+            "{Have} you {eaten yet}?",
+            "{Did} you {eat yet}?"
+          ],
+          [
+            "{yet} з not",
+            "ще ні",
+            "I {haven't packed yet}.",
+            "I {didn't pack yet}. (рідше)"
+          ]
+        ]
+      },
+      "hints": [
+        "Just і already стоять між have і третьою формою: We{'ve already} paid. Yet – у самому кінці.",
+        "Вагаєшся – бери have: так правильно і в США, і у Британії.",
+        "Still – «і досі», із ноткою «вже пора»: He {still} hasn't called.",
+        "Є точний час (at noon, an hour ago) – лише Past Simple."
+      ],
+      "compare": [
+        {
+          "en": "Has Emma left {yet}?",
+          "uk": "Емма вже пішла? (Просто питаю.)"
+        },
+        {
+          "en": "Has Emma {already} left?",
+          "uk": "Емма вже пішла? (Так рано? Дивно.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "The package hasn't still arrived.",
+        "right": "The package hasn't arrived {yet}.",
+        "why": "Українське «ще» – це і still, і yet. «Ще не» найпростіше сказати так: not на своєму місці, а yet у кінці."
+      },
+      "timeline": {
+        "events": [
+          {
+            "kind": "arrow",
+            "at": "past",
+            "to": "now",
+            "en": "He's just left.",
+            "uk": "Він щойно пішов."
+          }
+        ]
+      },
+      "see": [
+        "present-perfect",
+        "perfect-or-past"
+      ]
+    },
+    {
+      "id": "perfect-or-past",
+      "title": "Perfect чи Past Simple",
+      "uk": "Що маємо тепер або що сталося тоді",
+      "search": [
+        "present perfect чи past simple",
+        "present perfect vs past simple",
+        "perfect or past",
+        "have done або did",
+        "різниця perfect і past simple",
+        "коли present perfect",
+        "when did you",
+        "минуле"
+      ],
+      "short": "Past Simple – подія в закінченому минулому, відповідь на «коли?»: I {lost} my keys on Friday. Present Perfect – що маємо тепер, без «коли»: I{'ve lost} my keys.",
+      "table": {
+        "head": [
+          "Що кажемо",
+          "Past Simple",
+          "Present Perfect"
+        ],
+        "rows": [
+          [
+            "Зміст",
+            "тоді, час закінчився",
+            "до сьогодні, важливо тепер"
+          ],
+          [
+            "+",
+            "she call{ed}",
+            "she{'s} / she {has} {called}"
+          ],
+          [
+            "−",
+            "she {didn't} / {did not} call",
+            "she {hasn't} / {has not} {called}"
+          ],
+          [
+            "?",
+            "{Did} she call?",
+            "{Has} she {called}?"
+          ]
+        ]
+      },
+      "hints": [
+        "Yesterday, ago, in 2019, When…? – Past Simple; ever, never, so far, since – Perfect.",
+        "Розмову відкриває Present Perfect, подробиці – Past Simple: We{'ve been} there. We {went} in May.",
+        "Today підходить до обох: {Have} you {talked} to him today? і {Did} you {talk} to him today?",
+        "Про свіжу новину американці кажуть і Past Simple: I {lost} my keys!"
+      ],
+      "compare": [
+        {
+          "en": "He {was} never late.",
+          "uk": "Він ніколи не запізнювався. (Тут уже не працює.)"
+        },
+        {
+          "en": "He{'s} never {been} late.",
+          "uk": "Він жодного разу не запізнився. (Працює й досі.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "I have seen him yesterday.",
+        "right": "I {saw} him yesterday.",
+        "why": "Perfect у школі звали «доконаним», тому рука тягнеться до have seen. Але yesterday – закінчений час, з ним лише Past Simple."
+      },
+      "timeline": {
+        "events": [
+          {
+            "kind": "dot",
+            "at": "past",
+            "en": "She called at noon.",
+            "uk": "Вона дзвонила опівдні."
+          },
+          {
+            "kind": "arrow",
+            "at": "past",
+            "to": "now",
+            "en": "She's called twice.",
+            "uk": "Вона дзвонила вже двічі."
+          }
+        ]
+      },
+      "see": [
+        "present-perfect",
+        "past-simple",
+        "just-already-yet"
+      ]
+    },
+    {
+      "id": "for-since",
+      "title": "for/since",
+      "uk": "Триває досі: скільки часу і відколи",
+      "search": [
+        "for since",
+        "for or since",
+        "how long",
+        "скільки часу",
+        "відколи",
+        "з якого часу",
+        "протягом",
+        "вже рік",
+        "з 2020",
+        "since 2020",
+        "for two years"
+      ],
+      "short": "Почалося раніше й триває досі: {have} або {has} + третя форма. {For} каже, скільки часу, {since} – з якого моменту: We{'ve known} each other {for} years, {since} college.",
+      "table": {
+        "head": [
+          "Слово",
+          "Що далі",
+          "Приклад"
+        ],
+        "rows": [
+          [
+            "{for}",
+            "скільки: a week, ten years",
+            "I{'ve had} this bike {for} two years."
+          ],
+          [
+            "{since}",
+            "відколи: May, 2020, college",
+            "She{'s worked} here {since} May."
+          ],
+          [
+            "{since} + подія",
+            "подія в Past Simple",
+            "I{'ve known} her {since} we {were} kids."
+          ],
+          [
+            "Питання",
+            "скільки вже?",
+            "{How long} {have} you {known} Max?"
+          ],
+          [
+            "Заперечення",
+            "скільки цього немає",
+            "We {haven't talked} {since} Monday."
+          ]
+        ]
+      },
+      "hints": [
+        "Перевірка: for + відрізок (three days), since + точка (Tuesday).",
+        "Since майже завжди веде за собою have або has, for – ні: дивись на зміст.",
+        "«Тиждень тому» – a week {ago}, і це Past Simple.",
+        "From не годиться замість since: from – для розкладу, {from} nine to five."
+      ],
+      "compare": [
+        {
+          "en": "Nina {worked} here for five years.",
+          "uk": "Ніна пропрацювала тут п'ять років. (Уже не працює.)"
+        },
+        {
+          "en": "Nina{'s worked} here for five years.",
+          "uk": "Ніна працює тут уже п'ять років."
+        }
+      ],
+      "mistake": {
+        "wrong": "I know him since 2019.",
+        "right": "I{'ve known} him since 2019.",
+        "why": "Українською тут теперішній час: «знаю його з 2019-го». Англійською відрізок від минулого до сьогодні – це have + третя форма."
+      },
+      "timeline": {
+        "events": [
+          {
+            "kind": "span",
+            "at": "past",
+            "to": "now",
+            "en": "I've known Max for years.",
+            "uk": "Знаю Макса багато років."
+          }
+        ]
+      },
+      "see": [
+        "present-perfect",
+        "present-perfect-continuous",
+        "prepositions-time"
+      ]
+    },
+    {
+      "id": "present-perfect-continuous",
+      "title": "Present Perfect Continuous",
+      "uk": "Скільки вже триває дія і що вона лишила по собі",
+      "search": [
+        "present perfect continuous",
+        "present perfect progressive",
+        "have been doing",
+        "have been ing",
+        "has been working",
+        "how long have you been",
+        "теперішній доконано-тривалий",
+        "вже годину",
+        "lately"
+      ],
+      "short": "Дія почалася раніше й триває досі або щойно закінчилася, і видно її слід. Форма: {have} або {has} + {been} + дієслово з {-ing}: I{'ve been} wait{ing} for an hour.",
+      "table": {
+        "head": [
+          "Хто",
+          "+",
+          "−",
+          "?"
+        ],
+        "rows": [
+          [
+            "I, you, we, they",
+            "we{'ve} / we {have} {been} wait{ing}",
+            "we {haven't} / {have not} {been} wait{ing}",
+            "{Have} you {been} wait{ing}?"
+          ],
+          [
+            "he, she, it",
+            "he{'s} / he {has} {been} wait{ing}",
+            "he {hasn't} / {has not} {been} wait{ing}",
+            "{Has} he {been} wait{ing}?"
+          ]
+        ]
+      },
+      "hints": [
+        "How long…?, for, since, all day, lately.",
+        "Бачиш слід – питай про дію: You're all wet. {Have} you {been swimming}?",
+        "Lately – «останнім часом»: I{'ve been sleeping} badly lately.",
+        "Know, be, have (мати), like не мають -ing і тут: I{'ve known} her for years."
+      ],
+      "compare": [
+        {
+          "en": "She{'s crying}.",
+          "uk": "Вона плаче. (Просто зараз.)"
+        },
+        {
+          "en": "She{'s been crying}.",
+          "uk": "Вона плакала. (Очі ще червоні.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "I'm learning English for two years.",
+        "right": "I{'ve been learning} English for two years.",
+        "why": "Українською кажемо «вчу вже два роки», і здається, що досить I'm learning. Але I'm learning бачить лише «зараз», а два роки до сьогодні показує have been."
+      },
+      "timeline": {
+        "events": [
+          {
+            "kind": "span",
+            "at": "past",
+            "to": "now",
+            "en": "I've been waiting for an hour.",
+            "uk": "Чекаю вже годину."
+          }
+        ]
+      },
+      "see": [
+        "perfect-simple-or-continuous",
+        "for-since",
+        "present-continuous"
+      ]
+    },
+    {
+      "id": "perfect-simple-or-continuous",
+      "title": "Perfect Simple чи Continuous",
+      "uk": "Результат і кількість або сам процес",
+      "search": [
+        "present perfect чи present perfect continuous",
+        "present perfect simple vs continuous",
+        "have done або have been doing",
+        "результат чи процес",
+        "how many how long",
+        "ive read ive been reading"
+      ],
+      "short": "Present Perfect показує результат: що готово й скільки. Present Perfect Continuous показує сам процес: чим зайняті й скільки часу.",
+      "table": {
+        "head": [
+          "Що кажемо",
+          "Present Perfect",
+          "Present Perfect Continuous"
+        ],
+        "rows": [
+          [
+            "Зміст",
+            "готово, стільки-то разів",
+            "триває або щойно тривало"
+          ],
+          [
+            "+",
+            "she{'s} / she {has} {painted} it",
+            "she{'s} / she {has} {been} paint{ing} it"
+          ],
+          [
+            "−",
+            "she {hasn't} / {has not} {painted} it",
+            "she {hasn't} / {has not} {been} paint{ing} it"
+          ],
+          [
+            "?",
+            "{Has} she {painted} it?",
+            "{Has} she {been} paint{ing} it?"
+          ],
+          [
+            "Відповідає на",
+            "{How many}? {How much}?",
+            "{How long}?"
+          ]
+        ]
+      },
+      "hints": [
+        "Називаєш кількість (two rooms, five times) – Present Perfect.",
+        "Називаєш, скільки часу робиш, – зазвичай Continuous: We{'ve been driving} for hours.",
+        "Live, work, teach: I{'ve lived} here for years і I{'ve been living} here for years – те саме.",
+        "Know, be, like – без -ing навіть із тривалістю: We{'ve been} friends for years."
+      ],
+      "compare": [
+        {
+          "en": "Dan{'s read} your book.",
+          "uk": "Ден прочитав твою книжку. (До кінця.)"
+        },
+        {
+          "en": "Dan{'s been reading} your book.",
+          "uk": "Ден читає твою книжку. (Ще не до кінця.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "I've been calling you three times today.",
+        "right": "I{'ve called} you three times today.",
+        "why": "«Дзвонити» – і процес, і «тричі за день». Англійською з кількістю разів -ing зникає."
+      },
+      "timeline": {
+        "events": [
+          {
+            "kind": "arrow",
+            "at": "past",
+            "to": "now",
+            "en": "We've painted it.",
+            "uk": "Ми це пофарбували."
+          },
+          {
+            "kind": "span",
+            "at": "past",
+            "to": "now",
+            "en": "We've been painting.",
+            "uk": "Фарбуємо досі."
+          }
+        ]
+      },
+      "see": [
+        "present-perfect",
+        "present-perfect-continuous",
+        "stative-verbs"
+      ]
+    },
+    {
+      "id": "comparatives",
+      "title": "cheaper, the best",
+      "uk": "Дешевший і найдешевший: порівнюємо",
+      "search": [
+        "comparatives",
+        "superlatives",
+        "er est",
+        "more most",
+        "better best",
+        "worse worst",
+        "than",
+        "cheaper",
+        "ступені порівняння",
+        "порівняння",
+        "найвищий ступінь",
+        "ніж",
+        "дешевше",
+        "найкращий",
+        "найбільше"
+      ],
+      "short": "Порівнюєш із чимось іншим – коротке слово з {-er} або довге з {more}, далі {than}: cheap{er} {than} mine. Виділяєш одне з усіх – {the} + {-est} або {most}: {the} cheap{est}.",
+      "table": {
+        "head": [
+          "Слово",
+          "Порівняно з іншим",
+          "Одне з усіх"
+        ],
+        "rows": [
+          [
+            "коротке, один склад: cheap",
+            "cheap{er}",
+            "{the} cheap{est}"
+          ],
+          [
+            "на -y: easy",
+            "eas{ier}",
+            "{the} eas{iest}"
+          ],
+          [
+            "довге: modern, expensive",
+            "{more} expensive",
+            "{the most} expensive"
+          ],
+          [
+            "good",
+            "{better}",
+            "{the best}"
+          ],
+          [
+            "bad",
+            "{worse}",
+            "{the worst}"
+          ],
+          [
+            "far",
+            "{farther} / {further}",
+            "{the farthest} / {the furthest}"
+          ]
+        ]
+      },
+      "hints": [
+        "«Набагато» – {much} або {a lot}, а не very: This one is {much} better.",
+        "Подвоюємо літеру: big – big{ger}, hot – hot{ter}.",
+        "Менше – less: less stressful. Про короткі слова кажуть інакше: not as cheap.",
+        "Після the best місце йде з in: the best pizza {in} town."
+      ],
+      "compare": [
+        {
+          "en": "Which one is {cheaper}?",
+          "uk": "Який дешевший? (Вибираю з двох.)"
+        },
+        {
+          "en": "Which one is {the cheapest}?",
+          "uk": "Який найдешевший? (Вибираю з усіх.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "This hotel is more cheap than ours.",
+        "right": "This hotel is cheap{er} than ours.",
+        "why": "Українською можна і «дешевший», і «більш дешевий». Англійською вибору немає: коротке слово бере -er, довге – more, і ніколи обидва разом."
+      },
+      "see": [
+        "as-as",
+        "too-enough"
+      ]
+    },
+    {
+      "id": "as-as",
+      "title": "as … as",
+      "uk": "Такий самий або не такий, як",
+      "search": [
+        "as as",
+        "as ... as",
+        "not as as",
+        "as good as",
+        "as soon as possible",
+        "asap",
+        "такий самий",
+        "такий як",
+        "не такий як",
+        "однаковий",
+        "the same as",
+        "twice as",
+        "порівняння"
+      ],
+      "short": "{As} … {as} – дві речі однакові, {not as} … {as} – перша поступається другій. Слово всередині не змінюється: as {cheap} as, без -er.",
+      "table": {
+        "head": [
+          "Зміст",
+          "Форма",
+          "Приклад"
+        ],
+        "rows": [
+          [
+            "однаково",
+            "{as} … {as}",
+            "She's {as} tall {as} her dad."
+          ],
+          [
+            "не такий",
+            "{not as} … {as}",
+            "It's {not as} hard {as} it looks."
+          ],
+          [
+            "майже такий",
+            "{almost as} … {as}",
+            "Mine's {almost as} old {as} yours."
+          ],
+          [
+            "удвічі",
+            "{twice as} … {as}",
+            "Gas is {twice as} expensive {as} it was."
+          ],
+          [
+            "стільки, скільки",
+            "{as many} / {as much} … {as}",
+            "Take {as many} {as} you want."
+          ],
+          [
+            "якнайшвидше",
+            "{as soon as possible}",
+            "Call me {as soon as possible}."
+          ]
+        ]
+      },
+      "hints": [
+        "Хто поступається, стоїть першим: My car isn't {as} fast {as} yours – моя повільніша.",
+        "Друга частина може зникнути, коли все й так ясно: The old one wasn't {as} loud.",
+        "Після другого as у розмові – me, him, them: He's as busy as {me}.",
+        "Немає слова-ознаки – {the same as}: My phone is {the same as} yours."
+      ],
+      "compare": [
+        {
+          "en": "The sequel is {as} good {as} the first one.",
+          "uk": "Друга частина така ж гарна, як перша."
+        },
+        {
+          "en": "The sequel {isn't as} good {as} the first one.",
+          "uk": "Друга частина гірша за першу."
+        }
+      ],
+      "mistake": {
+        "wrong": "My room is so big as yours.",
+        "right": "My room is {as} big {as} yours.",
+        "why": "Українське «така велика, як» підказує so. Англійською в такій парі обидва слова однакові: as … as."
+      },
+      "see": [
+        "comparatives",
+        "too-enough"
+      ]
+    },
+    {
+      "id": "too-enough",
+      "title": "too/enough",
+      "uk": "Занадто, достатньо, замало",
+      "search": [
+        "too enough",
+        "too",
+        "enough",
+        "too much",
+        "too many",
+        "not enough",
+        "занадто",
+        "надто",
+        "забагато",
+        "досить",
+        "достатньо",
+        "замало",
+        "good enough"
+      ],
+      "short": "{Too} – більше, ніж треба, і це заважає; {enough} – стільки, скільки треба. Too стоїть перед ознакою, enough – після неї, але перед назвою речі: {too} small, big {enough}, {enough} room.",
+      "table": {
+        "head": [
+          "Форма",
+          "Приклад",
+          "Українською"
+        ],
+        "rows": [
+          [
+            "{too} + ознака",
+            "It's {too} spicy.",
+            "Занадто гостре."
+          ],
+          [
+            "ознака + {enough}",
+            "Is it warm {enough}?",
+            "Досить тепло?"
+          ],
+          [
+            "{too much} / {too many} + річ",
+            "{too much} noise, {too many} people",
+            "забагато шуму, забагато людей"
+          ],
+          [
+            "{enough} + річ",
+            "We don't have {enough} chairs.",
+            "Нам бракує стільців."
+          ],
+          [
+            "… {to} + дієслово",
+            "I'm {too} tired {to} cook.",
+            "Немає сил готувати."
+          ],
+          [
+            "… {for} + хто",
+            "It's {too} big {for} me.",
+            "Для мене завелике."
+          ]
+        ]
+      },
+      "hints": [
+        "Too майже завжди скарга. Хвалиш – кажи very, really або so: The view is {so} good.",
+        "Too в кінці речення – «теж»: I want some, {too}.",
+        "Too small і not big enough – одне й те саме.",
+        "Готові фрази: That's {enough}! – «Досить!», Good {enough}. – «Згодиться»."
+      ],
+      "compare": [
+        {
+          "en": "The coffee is {very} hot.",
+          "uk": "Кава дуже гаряча. (Обережно, але пити можна.)"
+        },
+        {
+          "en": "The coffee is {too} hot.",
+          "uk": "Кава занадто гаряча. (Пити неможливо.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "The box isn't enough big.",
+        "right": "The box isn't big {enough}.",
+        "why": "Українською «достатньо» стоїть перед ознакою: «недостатньо велика». Англійською enough іде після неї."
+      },
+      "see": [
+        "quantity",
+        "comparatives",
+        "as-as"
+      ]
+    },
+    {
+      "id": "can-could",
+      "title": "can/could",
+      "uk": "Можу, вмію, можна: тепер і раніше",
+      "search": [
+        "can could",
+        "cant",
+        "can't",
+        "cannot",
+        "couldnt",
+        "couldn't",
+        "can i",
+        "could you",
+        "be able to",
+        "могти",
+        "можу",
+        "міг могла",
+        "вмію",
+        "можна",
+        "дозвіл",
+        "прохання",
+        "модальні дієслова",
+        "modal verbs"
+      ],
+      "short": "{Can} – умію, можу або можна; {could} – те саме про минуле, а ще ввічливе прохання. Далі дієслово без to і без -s: She {can} drive.",
+      "table": {
+        "head": [
+          "Коли",
+          "+",
+          "−",
+          "?"
+        ],
+        "rows": [
+          [
+            "Тепер",
+            "she {can} drive",
+            "she {can't} / {cannot} drive",
+            "{Can} she drive?"
+          ],
+          [
+            "Раніше",
+            "she {could} read at four",
+            "she {couldn't} / {could not} read",
+            "{Could} she read?"
+          ],
+          [
+            "Дозвіл",
+            "you {can} park here",
+            "you {can't} / {cannot} park here",
+            "{Can} I park here?"
+          ]
+        ]
+      },
+      "hints": [
+        "Прохання: {Can} you help me? Ввічливіше: {Could} you help me?",
+        "Одного разу вдалося – не could, а {managed to} або {was able to}: We {managed to} get tickets.",
+        "Про майбутнє: I {can} come tomorrow (ясно вже зараз), але I{'ll be able to} drive in a month (поки що не вмію).",
+        "Could – ще й «може бути»: He {could} be at work."
+      ],
+      "compare": [
+        {
+          "en": "Sorry, we {can't} come.",
+          "uk": "Вибач, ми не зможемо прийти. (Це ще попереду.)"
+        },
+        {
+          "en": "Sorry, we {couldn't} come.",
+          "uk": "Вибач, що ми не змогли прийти. (Це вже минуло.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "I can to pick you up.",
+        "right": "I {can pick} you up.",
+        "why": "Слово to здається закінченням «-ти»: «можу забрати». Але після can, could, should, must і will його не буває."
+      },
+      "see": [
+        "should",
+        "have-to-must"
+      ]
+    },
+    {
+      "id": "should",
+      "title": "should",
+      "uk": "Порада: варто чи не варто",
+      "search": [
+        "should",
+        "shouldnt",
+        "shouldn't",
+        "should i",
+        "порада",
+        "варто",
+        "слід",
+        "краще",
+        "має бути",
+        "модальні дієслова",
+        "ought to"
+      ],
+      "short": "{Should} – порада або думка, як було б краще: «варто», «слід». Форма однакова для всіх, далі дієслово без to: You {should} rest.",
+      "table": {
+        "head": [
+          "Хто",
+          "+",
+          "−",
+          "?"
+        ],
+        "rows": [
+          [
+            "I, she, they…",
+            "she {should} rest",
+            "she {shouldn't} / {should not} rest",
+            "{Should} she rest?"
+          ],
+          [
+            "з I think",
+            "I think she {should} rest",
+            "I {don't think} she {should} rest",
+            "Do you think she {should} rest?"
+          ]
+        ]
+      },
+      "hints": [
+        "Це не наказ: людина вирішує сама. Вибору немає – have to.",
+        "«Думаю, не варто» – I {don't think} you {should}…, а не I think you shouldn't: так м'якше.",
+        "Просиш поради: What {should} I do? {Should} I call them?",
+        "Ще одне значення – «за планом має»: The package {should} be here by Friday."
+      ],
+      "compare": [
+        {
+          "en": "You {should} see a doctor.",
+          "uk": "Варто піти до лікаря. (Моя порада.)"
+        },
+        {
+          "en": "You {have to} see a doctor.",
+          "uk": "Треба до лікаря. (Без цього ніяк.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "You look tired. You must sleep more.",
+        "right": "You look tired. You {should} sleep more.",
+        "why": "«Ти маєш більше спати» українською – турбота. Англійською must звучить як наказ, тому звичайна порада – should."
+      },
+      "see": [
+        "have-to-must",
+        "can-could",
+        "second-conditional"
+      ]
+    },
+    {
+      "id": "have-to-must",
+      "title": "have to/must",
+      "uk": "Треба, не можна і не обов'язково",
+      "search": [
+        "have to",
+        "has to",
+        "had to",
+        "must",
+        "mustnt",
+        "mustn't",
+        "dont have to",
+        "don't have to",
+        "got to",
+        "gotta",
+        "треба",
+        "мушу",
+        "маю",
+        "повинен",
+        "не можна",
+        "не обов'язково",
+        "модальні дієслова"
+      ],
+      "short": "{Have to}, а з he, she, it {has to}, – звичне «треба» в розмові. {Must} сильніше й живе здебільшого в правилах, а {must not} – це вже заборона.",
+      "table": {
+        "head": [
+          "Хто",
+          "+",
+          "−",
+          "?"
+        ],
+        "rows": [
+          [
+            "I, you, we, they",
+            "I {have to} go",
+            "I {don't} / {do not} {have to} go",
+            "{Do} you {have to} go?"
+          ],
+          [
+            "he, she, it",
+            "she {has to} go",
+            "she {doesn't} / {does not} {have to} go",
+            "{Does} she {have to} go?"
+          ],
+          [
+            "Минуле",
+            "I {had to} go",
+            "I {didn't} / {did not} {have to} go",
+            "{Did} you {have to} go?"
+          ],
+          [
+            "Правила",
+            "you {must} stop",
+            "you {must not} stop",
+            "майже не питають"
+          ]
+        ]
+      },
+      "hints": [
+        "«Не можна» в розмові – {can't}: You {can't} bring a dog in here. Mustn't американці кажуть рідко.",
+        "I{'ve got to} go, на слух {gotta}, – те саме, що I have to go.",
+        "Must у розмові найчастіше здогад: It {must} be late. – «Мабуть, уже пізно».",
+        "Минулого в must немає, кажи {had to}."
+      ],
+      "compare": [
+        {
+          "en": "You {don't have to} use the stairs.",
+          "uk": "Сходами йти не обов'язково. (Є ліфт, вибирай.)"
+        },
+        {
+          "en": "You {must not} use the stairs.",
+          "uk": "Сходами користуватися заборонено. (Оголошення: там ремонт.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "It's a holiday, so I mustn't work tomorrow.",
+        "right": "It's a holiday, so I {don't have to} work tomorrow.",
+        "why": "«Не мушу» українською означає «не обов'язково». А mustn't – це «заборонено», тому для вибору потрібне don't have to."
+      },
+      "see": [
+        "should",
+        "can-could",
+        "have"
+      ]
+    },
+    {
+      "id": "first-conditional",
+      "title": "if + will",
+      "uk": "Якщо це станеться, буде ось що",
+      "search": [
+        "if will",
+        "first conditional",
+        "перший тип умовних",
+        "умовні речення",
+        "умовний спосіб",
+        "якщо",
+        "коли",
+        "if it rains",
+        "unless",
+        "when i get home",
+        "conditionals"
+      ],
+      "short": "Реальна умова: це може статися, і тоді буде результат. Після {if} – Present Simple, хоча мова про майбутнє, а {will} стоїть лише в частині з результатом: If it {rains}, we{'ll} stay home.",
+      "table": {
+        "head": [
+          "Речення",
+          "Умова",
+          "Результат"
+        ],
+        "rows": [
+          [
+            "+",
+            "If she {calls},",
+            "I{'ll} / I {will} tell her."
+          ],
+          [
+            "− в умові",
+            "If we {don't} / {do not} hurry,",
+            "we{'ll} / we {will} be late."
+          ],
+          [
+            "− у результаті",
+            "If it {snows},",
+            "they {won't} / {will not} come."
+          ],
+          [
+            "?",
+            "If he {says} no,",
+            "what {will} you do?"
+          ],
+          [
+            "Прохання, порада",
+            "If you {see} Amy,",
+            "{tell} her I said hi."
+          ]
+        ]
+      },
+      "hints": [
+        "Частини можна міняти місцями, тоді без коми: We{'ll} stay home {if} it {rains}.",
+        "When, until, as soon as – те саме правило: I{'ll} call you {when} I {land}.",
+        "{Unless} – «якщо не»: We{'ll} go {unless} it {rains}.",
+        "Те, що буває щоразу, – без will: If I {drink} coffee at night, I {don't} sleep."
+      ],
+      "compare": [
+        {
+          "en": "{If} he calls, I'll tell him.",
+          "uk": "Якщо він подзвонить, я йому скажу. (Може, й не подзвонить.)"
+        },
+        {
+          "en": "{When} he calls, I'll tell him.",
+          "uk": "Коли він подзвонить, я йому скажу. (Подзвонить точно.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "If it will rain, we'll take a cab.",
+        "right": "If it {rains}, we'll take a cab.",
+        "why": "Українською майбутнє стоїть в обох частинах: «якщо буде дощ, поїдемо на таксі». Англійською will вистачає одного, у частині з результатом."
+      },
+      "see": [
+        "second-conditional",
+        "will"
+      ]
+    },
+    {
+      "id": "second-conditional",
+      "title": "if + would",
+      "uk": "Якби все було інакше: уявна ситуація",
+      "search": [
+        "if would",
+        "second conditional",
+        "другий тип умовних",
+        "умовні речення",
+        "якби",
+        "б би",
+        "would",
+        "if i were you",
+        "на твоєму місці",
+        "conditionals",
+        "уявна ситуація"
+      ],
+      "short": "Уявна ситуація: зараз це не так або майже неможливо. Після {if} – минула форма, у результаті – {would}, але мова про тепер, а не про минуле: If we {had} a yard, we{'d} get a dog.",
+      "table": {
+        "head": [
+          "Речення",
+          "Умова",
+          "Результат"
+        ],
+        "rows": [
+          [
+            "+",
+            "If I {had} a car,",
+            "I{'d} / I {would} drive."
+          ],
+          [
+            "− в умові",
+            "If she {didn't} / {did not} work,",
+            "she{'d} / she {would} travel."
+          ],
+          [
+            "− у результаті",
+            "If the rent {were} lower,",
+            "we {wouldn't} / {would not} move."
+          ],
+          [
+            "?",
+            "If you {won} a million,",
+            "what {would} you do?"
+          ],
+          [
+            "«зміг би»",
+            "If they {lived} closer,",
+            "we {could} meet more often."
+          ]
+        ]
+      },
+      "hints": [
+        "Чуєш у думках «якби … б» – це саме ця форма.",
+        "Порада: {If I were you}, I{'d} take the job. – «На твоєму місці варто погодитись».",
+        "Were тут підходить для всіх: if I were, if it were. У розмові кажуть і was.",
+        "'d + звичайна форма – це would: I{'d love} to come."
+      ],
+      "compare": [
+        {
+          "en": "If they {offer} her the job, she{'ll} take it.",
+          "uk": "Якщо їй запропонують цю роботу, вона погодиться. (Цілком можливо.)"
+        },
+        {
+          "en": "If they {offered} her the job, she{'d} take it.",
+          "uk": "Якби їй запропонували цю роботу, вона б погодилася. (Але навряд.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "If I would have more time, I'd read more.",
+        "right": "If I {had} more time, I'd read more.",
+        "why": "У слові «якби» вже чути «би», тому would проситься одразу після if. Але would стоїть лише там, де результат."
+      },
+      "see": [
+        "first-conditional",
+        "i-wish",
+        "should"
+      ]
+    },
+    {
+      "id": "i-wish",
+      "title": "I wish",
+      "uk": "Шкода, що все не так",
+      "search": [
+        "i wish",
+        "wish",
+        "if only",
+        "шкода",
+        "жаль",
+        "якби ж",
+        "хотілося б",
+        "бажання",
+        "i wish i had",
+        "i wish i were",
+        "i hope"
+      ],
+      "short": "{I wish} – «шкода, що це не так»: хочеться, щоб зараз усе було інакше. Далі минула форма, хоча мова про тепер: I wish I {had} more time.",
+      "table": {
+        "head": [
+          "Насправді",
+          "Бажання",
+          "Українською"
+        ],
+        "rows": [
+          [
+            "I don't know.",
+            "I wish I {knew}.",
+            "Якби ж знати!"
+          ],
+          [
+            "It's so cold.",
+            "I wish it {weren't} so cold.",
+            "Шкода, що так холодно."
+          ],
+          [
+            "She can't stay.",
+            "I wish she {could} stay.",
+            "Шкода, що вона не може лишитися."
+          ],
+          [
+            "He keeps calling.",
+            "I wish he {would} stop.",
+            "Хай би він уже перестав."
+          ],
+          [
+            "We sold the car.",
+            "I wish we {hadn't sold} it.",
+            "Шкода, що ми її продали."
+          ]
+        ]
+      },
+      "hints": [
+        "Форма протилежна правді: дощ іде, а ти кажеш I wish it {weren't} raining.",
+        "Were підходить для всіх: I wish it {were} Friday. У розмові кажуть і was.",
+        "Про минуле – {had} + третя форма: I wish we {had stayed}.",
+        "Would – про інших, коли їхня поведінка дратує. Про себе – could."
+      ],
+      "compare": [
+        {
+          "en": "I {hope} you {can} come.",
+          "uk": "Сподіваюся, ти зможеш прийти. (Це ще можливо.)"
+        },
+        {
+          "en": "I {wish} you {could} come.",
+          "uk": "Шкода, що ти не зможеш прийти. (Уже ясно, що ні.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "I wish you will feel better soon.",
+        "right": "I {hope} you {feel} better soon.",
+        "why": "Wish у словнику – «бажати», тому «бажаю, щоб» перекладають через нього. Але I wish + речення – це жаль, а добре побажання – I hope."
+      },
+      "see": [
+        "second-conditional",
+        "past-perfect"
+      ]
+    },
+    {
+      "id": "to-or-ing",
+      "title": "to чи -ing",
+      "uk": "Want to go, але enjoy going",
+      "search": [
+        "to or ing",
+        "to чи ing",
+        "infinitive gerund",
+        "інфінітив",
+        "герундій",
+        "want to",
+        "enjoy doing",
+        "stop doing",
+        "want you to",
+        "хочу щоб",
+        "verb patterns"
+      ],
+      "short": "Коли поруч два дієслова, перше вирішує, яким буде друге: want {to} go, але enjoy go{ing}. Після прийменника завжди {-ing}: good at cook{ing}.",
+      "table": {
+        "head": [
+          "Форма",
+          "Після яких слів",
+          "Приклад"
+        ],
+        "rows": [
+          [
+            "{to} + дієслово",
+            "want, need, decide, plan, hope",
+            "We decided {to stay}."
+          ],
+          [
+            "{-ing}",
+            "enjoy, finish, avoid, keep, mind",
+            "Keep {trying}."
+          ],
+          [
+            "обидві, зміст той самий",
+            "like, love, hate, start, begin",
+            "It started {to snow} / {snowing}."
+          ],
+          [
+            "обидві, зміст різний",
+            "stop, remember, forget, try",
+            "Remember {to lock} the door."
+          ],
+          [
+            "{-ing} після прийменника",
+            "about, for, of, at, without",
+            "Thanks for {helping}."
+          ],
+          [
+            "без {to}",
+            "can, should, will, let, make",
+            "Let me {think}."
+          ]
+        ]
+      },
+      "hints": [
+        "Навіщо? «Щоб…» – це to: I called {to say} thanks. А не for say.",
+        "Remember to lock – не забудь замкнути; remember locking – пам'ятаю, що двері замкнено.",
+        "Look forward to – виняток: тут to прийменник, тому I look forward to {seeing} you.",
+        "Заняття на початку речення – з -ing: {Cooking} relaxes me."
+      ],
+      "compare": [
+        {
+          "en": "He stopped {to smoke}.",
+          "uk": "Він зупинився, щоб покурити."
+        },
+        {
+          "en": "He stopped {smoking}.",
+          "uk": "Він кинув курити."
+        }
+      ],
+      "mistake": {
+        "wrong": "I want that you call the landlord.",
+        "right": "I want {you to call} the landlord.",
+        "why": "Українською після «хочу» йде ціле речення зі «щоб», і that здається його перекладом. Англійською після want одразу людина, а далі to: want you to."
+      },
+      "see": [
+        "verb-preposition",
+        "used-to",
+        "can-could"
+      ]
+    },
+    {
+      "id": "verb-preposition",
+      "title": "Дієслова з прийменниками",
+      "uk": "Слухати, чекати, залежати: який прийменник далі",
+      "search": [
+        "verb preposition",
+        "verbs with prepositions",
+        "дієслова з прийменниками",
+        "listen to",
+        "wait for",
+        "depend on",
+        "look for",
+        "look at",
+        "слухати",
+        "чекати",
+        "залежати від",
+        "шукати"
+      ],
+      "short": "У багатьох дієслів є «свій» прийменник, і він часто не збігається з українським: listen {to}, wait {for}, depend {on}. Вчи їх разом, як одне слово.",
+      "table": {
+        "head": [
+          "Українською",
+          "Англійською",
+          "Приклад"
+        ],
+        "rows": [
+          [
+            "слухати щось",
+            "listen {to}",
+            "Listen {to} this song."
+          ],
+          [
+            "чекати на",
+            "wait {for}",
+            "We're waiting {for} a cab."
+          ],
+          [
+            "залежати від",
+            "depend {on}",
+            "It depends {on} the price."
+          ],
+          [
+            "платити за",
+            "pay {for}",
+            "Who paid {for} dinner?"
+          ],
+          [
+            "думати про",
+            "think {about}",
+            "Think {about} it."
+          ],
+          [
+            "належати комусь",
+            "belong {to}",
+            "It belongs {to} my aunt."
+          ]
+        ]
+      },
+      "hints": [
+        "У питанні прийменник лишається в кінці: Who are you waiting {for}?",
+        "Буває й навпаки, прийменник є лише українською: answer the question (на питання), enter the room (у кімнату), play tennis (у теніс).",
+        "Далі йде дієслово – воно з -ing: We're thinking about {moving}.",
+        "Більше таких пар – у розділі «Прийменники»."
+      ],
+      "compare": [
+        {
+          "en": "She's looking {at} her phone.",
+          "uk": "Вона дивиться в телефон."
+        },
+        {
+          "en": "She's looking {for} her phone.",
+          "uk": "Вона шукає телефон."
+        }
+      ],
+      "mistake": {
+        "wrong": "It depends from the weather.",
+        "right": "It depends {on} the weather.",
+        "why": "«Залежить від» перекладається слово за словом: «від» – from. Але в depend інша пара: depend on."
+      },
+      "see": [
+        "phrasal-verbs",
+        "to-or-ing",
+        "prepositions-movement"
+      ]
+    },
+    {
+      "id": "phrasal-verbs",
+      "title": "Фразові дієслова",
+      "uk": "Дієслово + маленьке слово = новий зміст",
+      "search": [
+        "phrasal verbs",
+        "фразові дієслова",
+        "фразове дієслово",
+        "turn on turn off",
+        "find out",
+        "give up",
+        "run out of",
+        "break down",
+        "pick up",
+        "get over",
+        "увімкнути вимкнути"
+      ],
+      "short": "Маленьке слово після дієслова змінює зміст: {give} – «дати», {give up} – «здатися». Вчи їх цілими й пам'ятай порядок з it, them, me: turn {it} off.",
+      "table": {
+        "head": [
+          "Вираз",
+          "Зміст",
+          "Приклад"
+        ],
+        "rows": [
+          [
+            "{turn on} / {turn off}",
+            "увімкнути / вимкнути",
+            "{Turn off} the lights."
+          ],
+          [
+            "{find out}",
+            "дізнатися",
+            "We {found out} yesterday."
+          ],
+          [
+            "{run out of}",
+            "лишитися без чогось",
+            "We{'ve run out of} milk."
+          ],
+          [
+            "{break down}",
+            "зламатися (про техніку)",
+            "The car {broke down}."
+          ],
+          [
+            "{pick up}",
+            "забрати, підібрати",
+            "I'll {pick} you {up} at six."
+          ],
+          [
+            "{give up}",
+            "здатися, кинути",
+            "Don't {give up}."
+          ]
+        ]
+      },
+      "hints": [
+        "Назва речі може стояти і там, і там: turn the TV off, turn off the TV.",
+        "Деякі не розділяються ніколи: run out of {it}, get over {it} (пережити, забути).",
+        "Час змінює лише дієслово: {broke} down, is {breaking} down.",
+        "У розмові їх більше, ніж «книжних» слів: find out, а не discover; put off, а не postpone."
+      ],
+      "compare": [
+        {
+          "en": "Can you turn {up} the music?",
+          "uk": "Можеш зробити музику гучнішою?"
+        },
+        {
+          "en": "Can you turn {down} the music?",
+          "uk": "Можеш зробити музику тихішою?"
+        }
+      ],
+      "mistake": {
+        "wrong": "The TV is too loud. Turn off it, please.",
+        "right": "The TV is too loud. Turn {it} off, please.",
+        "why": "Українською «ви-» приросло до дієслова: «вимкни його». Англійською off – окреме слово, і it стає перед ним."
+      },
+      "see": [
+        "verb-preposition",
+        "prepositions-movement"
+      ]
+    },
+    {
+      "id": "passive",
+      "title": "Пасив",
+      "uk": "Важливо, що зроблено, а не хто це зробив",
+      "search": [
+        "passive",
+        "passive voice",
+        "пасив",
+        "пасивний стан",
+        "is made",
+        "was made",
+        "been done",
+        "by",
+        "зроблено",
+        "вкрали",
+        "get stolen"
+      ],
+      "short": "На першому місці річ і те, що з нею сталося, а хто це зробив – невідомо або неважливо. Форма: {be} у потрібному часі + третя форма: It {was made} in Italy.",
+      "table": {
+        "head": [
+          "Час",
+          "Хто робить",
+          "Пасив"
+        ],
+        "rows": [
+          [
+            "Present Simple",
+            "They {clean} it daily.",
+            "It{'s} / It {is} {cleaned} daily."
+          ],
+          [
+            "Present Continuous",
+            "They{'re fixing} it.",
+            "It{'s} / It {is} {being fixed}."
+          ],
+          [
+            "Past Simple",
+            "They {stole} it.",
+            "It {was stolen}."
+          ],
+          [
+            "Present Perfect",
+            "They{'ve sold} it.",
+            "It{'s} / It {has} {been sold}."
+          ],
+          [
+            "will",
+            "They{'ll deliver} it.",
+            "It{'ll} / It {will} {be delivered}."
+          ],
+          [
+            "can",
+            "They {can fix} it.",
+            "It {can be fixed}."
+          ]
+        ]
+      },
+      "hints": [
+        "Кажеш українською без імені, «вкрали», «продали», «збудовано», – пасив підійде.",
+        "Хто саме зробив – через {by}: The song was written {by} a teenager. Додавай, лише коли це важливо.",
+        "У розмові часто вистачає they: {They} fixed my phone.",
+        "Замість be кажуть і get, коли щось сталося: My bike {got stolen}.",
+        "Заперечення й питання – як із be: It {wasn't} / {was not} paid. {Was} it paid?"
+      ],
+      "compare": [
+        {
+          "en": "Anna {has paid}.",
+          "uk": "Анна заплатила."
+        },
+        {
+          "en": "Anna {has been paid}.",
+          "uk": "Анні заплатили. (Вона отримала гроші.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "This app created in 2021.",
+        "right": "This app {was created} in 2021.",
+        "why": "Українське «створено» – одне слово, і «було» поруч не потрібне. Англійською без was виходить, що застосунок сам щось створив."
+      },
+      "see": [
+        "past-simple",
+        "present-perfect",
+        "was-were"
+      ]
+    },
+    {
+      "id": "relative-clauses",
+      "title": "who/which/that",
+      "uk": "Який саме: уточнюємо людину чи річ",
+      "search": [
+        "who which that",
+        "relative clauses",
+        "whose",
+        "where",
+        "який",
+        "яка",
+        "що",
+        "котрий",
+        "чий",
+        "підрядне речення",
+        "відносні займенники",
+        "що чи which"
+      ],
+      "short": "{Who} – про людину, {which} – про річ, {that} – про обох: the guy {who} lives next door. Українською все це «який» або «що», але what тут не підходить.",
+      "table": {
+        "head": [
+          "Про що",
+          "Слово",
+          "Приклад"
+        ],
+        "rows": [
+          [
+            "людина",
+            "{who} / {that}",
+            "the woman {who} called"
+          ],
+          [
+            "річ",
+            "{that} / {which}",
+            "the app {that} crashed"
+          ],
+          [
+            "чий",
+            "{whose}",
+            "the guy {whose} dog barks"
+          ],
+          [
+            "місце",
+            "{where}",
+            "the café {where} we met"
+          ],
+          [
+            "річ, а далі – хто діє",
+            "{that} або нічого",
+            "the app (that) I use"
+          ]
+        ]
+      },
+      "hints": [
+        "Слово можна пропустити, якщо далі є, хто діє: the movie (that) {we} saw. Але the app {that} crashed – не можна.",
+        "Коми немає, коли без уточнення неясно, про кого мова: The guy who called is my cousin.",
+        "Просто додаєш подробицю – кома і which: We took the train, {which} was a mistake.",
+        "Прийменник іде в кінець: the people I work {with}."
+      ],
+      "compare": [
+        {
+          "en": "That's the guy {she likes}.",
+          "uk": "Це хлопець, який їй подобається."
+        },
+        {
+          "en": "That's the guy {who likes her}.",
+          "uk": "Це хлопець, якому вона подобається."
+        }
+      ],
+      "mistake": {
+        "wrong": "That's everything what I need.",
+        "right": "That's everything {that} I need.",
+        "why": "Українське «усе, що мені треба» підказує what. Після everything, something, all потрібне that, або слово можна зовсім пропустити."
+      },
+      "see": [
+        "indirect-questions",
+        "linking-words"
+      ]
+    },
+    {
+      "id": "linking-words",
+      "title": "because, although, so",
+      "uk": "Бо, хоча, тому: як поєднати дві думки",
+      "search": [
+        "because although so",
+        "because of",
+        "though",
+        "even though",
+        "but",
+        "however",
+        "linking words",
+        "сполучники",
+        "бо",
+        "тому що",
+        "тому",
+        "хоча",
+        "але",
+        "через"
+      ],
+      "short": "{Because} називає причину, {so} – наслідок, {although} – те, що мало б завадити, але не завадило. На дві частини вистачає одного такого слова.",
+      "table": {
+        "head": [
+          "Слово",
+          "Зміст",
+          "Приклад"
+        ],
+        "rows": [
+          [
+            "{because}",
+            "бо, тому що",
+            "We left {because} it was late."
+          ],
+          [
+            "{because of} + річ",
+            "через щось",
+            "We left {because of} the noise."
+          ],
+          [
+            "{so}",
+            "тому",
+            "It was late, {so} we left."
+          ],
+          [
+            "{although} / {even though}",
+            "хоча",
+            "{Although} it was late, we stayed."
+          ],
+          [
+            "{but}",
+            "але",
+            "It was late, {but} we stayed."
+          ],
+          [
+            "{so} (that)",
+            "щоб",
+            "Write it down {so} you don't forget."
+          ]
+        ]
+      },
+      "hints": [
+        "Після because – хто й що робить, після because of – лише назва: because of traffic.",
+        "У розмові частіше even though або though, ніж although.",
+        "Though у кінці – «але ж», «щоправда»: It was expensive. Fun, {though}.",
+        "However – те саме «але», тільки для листів і звітів."
+      ],
+      "compare": [
+        {
+          "en": "He moved out {because} they argued.",
+          "uk": "Він з'їхав, бо вони посварилися."
+        },
+        {
+          "en": "He moved out, {so} they argued.",
+          "uk": "Він з'їхав, тому вони посварилися."
+        }
+      ],
+      "mistake": {
+        "wrong": "Although he was sick, but he came to work.",
+        "right": "{Although} he was sick, he came to work.",
+        "why": "Українською «хоча …, але» в одному реченні звучить звично. Англійською обери щось одне: або although, або but."
+      },
+      "see": [
+        "relative-clauses",
+        "first-conditional"
+      ]
+    },
+    {
+      "id": "past-perfect",
+      "title": "Past Perfect",
+      "uk": "Що сталося ще раніше за інше минуле",
+      "search": [
+        "past perfect",
+        "минулий доконаний",
+        "давноминулий",
+        "перфект у минулому",
+        "had done",
+        "had left",
+        "had been",
+        "hadnt",
+        "hadn't",
+        "by the time",
+        "до того як",
+        "на той час"
+      ],
+      "short": "Ти вже розповідаєш про минуле, і треба сказати, що сталося ще до того. Форма однакова для всіх, {had} + третя форма: The train {had left}.",
+      "table": {
+        "head": [
+          "Хто",
+          "+",
+          "−",
+          "?"
+        ],
+        "rows": [
+          [
+            "I, she, they…",
+            "they{'d} / they {had} {left}",
+            "they {hadn't} / {had not} {left}",
+            "{Had} they {left}?"
+          ],
+          [
+            "be",
+            "she{'d} / she {had} {been} there",
+            "she {hadn't} / {had not} {been} there",
+            "{Had} she {been} there?"
+          ]
+        ]
+      },
+      "hints": [
+        "By the time, already, never … before. Поруч зазвичай є інша подія в минулому.",
+        "Події по порядку – вистачить Past Simple: We {got} there and {sat} down.",
+        "З before і after порядок ясний і так, тому часто кажуть Past Simple: They {left} before we {came}.",
+        "'d + третя форма – had: he{'d left}. 'd + звичайна форма – would: he{'d leave}."
+      ],
+      "compare": [
+        {
+          "en": "When we got there, the movie {started}.",
+          "uk": "Коли ми прийшли, почався фільм. (Ми встигли.)"
+        },
+        {
+          "en": "When we got there, the movie {had started}.",
+          "uk": "Коли ми прийшли, фільм уже почався. (Початок ми пропустили.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "She recognized me because we met before.",
+        "right": "She recognized me because we{'d met} before.",
+        "why": "Українською обидві дії в тому самому минулому: «впізнала, бо ми зустрічалися». Англійською та, що була раніше, отримує had."
+      },
+      "timeline": {
+        "events": [
+          {
+            "kind": "dot",
+            "at": "past",
+            "en": "The movie had started.",
+            "uk": "Спершу почався фільм."
+          },
+          {
+            "kind": "dot",
+            "at": "past",
+            "en": "We got there.",
+            "uk": "Потім прийшли ми."
+          }
+        ]
+      },
+      "see": [
+        "past-simple",
+        "present-perfect",
+        "past-simple-or-continuous"
+      ]
+    },
+    {
+      "id": "reported-speech",
+      "title": "he said that…",
+      "uk": "Переказуємо чужі слова",
+      "search": [
+        "reported speech",
+        "indirect speech",
+        "he said that",
+        "she said",
+        "say tell",
+        "said told",
+        "told me",
+        "asked if",
+        "непряма мова",
+        "переказ",
+        "сказав",
+        "сказала",
+        "узгодження часів"
+      ],
+      "short": "Переказуючи чужі слова, зазвичай зсуваємо час на крок у минуле: am – {was}, will – {would}. {Say} – просто «сказати», {tell} – «сказати комусь», і людина йде одразу: told {me}.",
+      "table": {
+        "head": [
+          "Людина каже",
+          "Ми переказуємо"
+        ],
+        "rows": [
+          [
+            "\"I{'m} cooking.\"",
+            "She said she {was} cooking."
+          ],
+          [
+            "\"I {work} late.\"",
+            "He said he {worked} late."
+          ],
+          [
+            "\"I {lost} it.\"",
+            "She said she{'d} / she {had lost} it."
+          ],
+          [
+            "\"I{'ll} call.\"",
+            "He said he{'d} / he {would} call."
+          ],
+          [
+            "\"I {can} help.\"",
+            "She said she {could} help."
+          ],
+          [
+            "\"{Are} you home?\"",
+            "He asked {if} I {was} home."
+          ]
+        ]
+      },
+      "hints": [
+        "Це правда й досі – час можна не змінювати: She said she {lives} nearby. У розмові так роблять часто.",
+        "That можна пропустити: He said (that) he was tired.",
+        "Прохання – з to: She asked me {to wait}. He told me {not to worry}.",
+        "Переказуєш іншого дня – зміни й слова часу: tomorrow – {the next day}."
+      ],
+      "compare": [
+        {
+          "en": "Tom said he {was} sick.",
+          "uk": "Том сказав, що хворіє. (Саме тоді, коли казав.)"
+        },
+        {
+          "en": "Tom said he{'d been} sick.",
+          "uk": "Том сказав, що хворів. (Раніше, до розмови.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "He said me that he was busy.",
+        "right": "He {told} me that he was busy.",
+        "why": "«Сказав мені» перекладається як said me, але say не бере людину одразу. Є кому – кажи told me."
+      },
+      "see": [
+        "indirect-questions",
+        "past-perfect"
+      ]
+    },
+    {
+      "id": "indirect-questions",
+      "title": "Could you tell me where…",
+      "uk": "Питання всередині іншої фрази",
+      "search": [
+        "indirect questions",
+        "could you tell me",
+        "do you know where",
+        "i wonder",
+        "embedded questions",
+        "непрямі питання",
+        "ввічливі питання",
+        "порядок слів",
+        "чи",
+        "if whether",
+        "як ввічливо спитати"
+      ],
+      "short": "Коли питання сховане у фразі (Do you know…, Could you tell me…), порядок знову звичайний: спершу хто, потім дієслово. Слів do, does, did там немає: Do you know where he {lives}?",
+      "table": {
+        "head": [
+          "Пряме питання",
+          "Усередині фрази"
+        ],
+        "rows": [
+          [
+            "Where {is} my order?",
+            "Could you tell me where my order {is}?"
+          ],
+          [
+            "What time {does} it {open}?",
+            "Do you know what time it {opens}?"
+          ],
+          [
+            "Where {did} she {go}?",
+            "I wonder where she {went}."
+          ],
+          [
+            "What {can} we do?",
+            "I don't know what we {can} do."
+          ],
+          [
+            "{Do} they {deliver}?",
+            "Do you know {if} they {deliver}?"
+          ]
+        ]
+      },
+      "hints": [
+        "Відповідь «так» або «ні» – додай {if}: I wonder {if} he knows.",
+        "З незнайомими, у готелі, у листах так звучить м'якше. А Do you know…? кажуть і вдома: Do you know where my keys {are}?",
+        "Корисні початки: Can you tell me…, Do you remember…, I'm not sure…, I have no idea…",
+        "Наприкінці is не скорочуємо: I don't know where it {is}. А не where it's."
+      ],
+      "compare": [
+        {
+          "en": "Where{'s} the restroom?",
+          "uk": "Де туалет? (Так питають друга.)"
+        },
+        {
+          "en": "Could you tell me where the restroom {is}?",
+          "uk": "Не підкажете, де туалет? (Так питають незнайому людину.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "I don't know where does she work.",
+        "right": "I don't know where she {works}.",
+        "why": "«Де вона працює» українською однакове і як питання, і всередині фрази. Англійською does потрібне лише прямому питанню, а тут -s повертається до дієслова."
+      },
+      "see": [
+        "present-simple-questions",
+        "past-simple-questions",
+        "reported-speech"
+      ]
+    }
+  ],
+  "irregular": [
+    {
+      "base": "be",
+      "past": "was",
+      "third": "been",
+      "uk": "бути (з I, he, she, it)"
+    },
+    {
+      "base": "be",
+      "past": "were",
+      "third": "been",
+      "uk": "бути (з we, you, they)"
+    },
+    {
+      "base": "become",
+      "past": "became",
+      "third": "become",
+      "uk": "ставати"
+    },
+    {
+      "base": "begin",
+      "past": "began",
+      "third": "begun",
+      "uk": "починати"
+    },
+    {
+      "base": "break",
+      "past": "broke",
+      "third": "broken",
+      "uk": "ламати, розбивати"
+    },
+    {
+      "base": "bring",
+      "past": "brought",
+      "third": "brought",
+      "uk": "приносити"
+    },
+    {
+      "base": "build",
+      "past": "built",
+      "third": "built",
+      "uk": "будувати"
+    },
+    {
+      "base": "buy",
+      "past": "bought",
+      "third": "bought",
+      "uk": "купувати"
+    },
+    {
+      "base": "catch",
+      "past": "caught",
+      "third": "caught",
+      "uk": "ловити, встигати на"
+    },
+    {
+      "base": "choose",
+      "past": "chose",
+      "third": "chosen",
+      "uk": "вибирати"
+    },
+    {
+      "base": "come",
+      "past": "came",
+      "third": "come",
+      "uk": "приходити"
+    },
+    {
+      "base": "cost",
+      "past": "cost",
+      "third": "cost",
+      "uk": "коштувати"
+    },
+    {
+      "base": "cut",
+      "past": "cut",
+      "third": "cut",
+      "uk": "різати"
+    },
+    {
+      "base": "do",
+      "past": "did",
+      "third": "done",
+      "uk": "робити"
+    },
+    {
+      "base": "drink",
+      "past": "drank",
+      "third": "drunk",
+      "uk": "пити"
+    },
+    {
+      "base": "drive",
+      "past": "drove",
+      "third": "driven",
+      "uk": "їхати за кермом"
+    },
+    {
+      "base": "eat",
+      "past": "ate",
+      "third": "eaten",
+      "uk": "їсти"
+    },
+    {
+      "base": "fall",
+      "past": "fell",
+      "third": "fallen",
+      "uk": "падати"
+    },
+    {
+      "base": "feel",
+      "past": "felt",
+      "third": "felt",
+      "uk": "відчувати"
+    },
+    {
+      "base": "fight",
+      "past": "fought",
+      "third": "fought",
+      "uk": "битися, сваритися"
+    },
+    {
+      "base": "find",
+      "past": "found",
+      "third": "found",
+      "uk": "знаходити"
+    },
+    {
+      "base": "fly",
+      "past": "flew",
+      "third": "flown",
+      "uk": "літати"
+    },
+    {
+      "base": "forget",
+      "past": "forgot",
+      "third": "forgotten",
+      "uk": "забувати"
+    },
+    {
+      "base": "get",
+      "past": "got",
+      "third": "gotten",
+      "uk": "отримувати, ставати (але I've got = «у мене є»)"
+    },
+    {
+      "base": "give",
+      "past": "gave",
+      "third": "given",
+      "uk": "давати"
+    },
+    {
+      "base": "go",
+      "past": "went",
+      "third": "gone",
+      "uk": "іти, їхати"
+    },
+    {
+      "base": "grow",
+      "past": "grew",
+      "third": "grown",
+      "uk": "рости"
+    },
+    {
+      "base": "hang",
+      "past": "hung",
+      "third": "hung",
+      "uk": "вішати, висіти"
+    },
+    {
+      "base": "have",
+      "past": "had",
+      "third": "had",
+      "uk": "мати"
+    },
+    {
+      "base": "hear",
+      "past": "heard",
+      "third": "heard",
+      "uk": "чути"
+    },
+    {
+      "base": "hide",
+      "past": "hid",
+      "third": "hidden",
+      "uk": "ховати"
+    },
+    {
+      "base": "hit",
+      "past": "hit",
+      "third": "hit",
+      "uk": "ударяти"
+    },
+    {
+      "base": "hold",
+      "past": "held",
+      "third": "held",
+      "uk": "тримати"
+    },
+    {
+      "base": "hurt",
+      "past": "hurt",
+      "third": "hurt",
+      "uk": "боліти, завдавати болю"
+    },
+    {
+      "base": "keep",
+      "past": "kept",
+      "third": "kept",
+      "uk": "зберігати, продовжувати"
+    },
+    {
+      "base": "know",
+      "past": "knew",
+      "third": "known",
+      "uk": "знати"
+    },
+    {
+      "base": "lead",
+      "past": "led",
+      "third": "led",
+      "uk": "вести"
+    },
+    {
+      "base": "leave",
+      "past": "left",
+      "third": "left",
+      "uk": "залишати, іти геть"
+    },
+    {
+      "base": "lend",
+      "past": "lent",
+      "third": "lent",
+      "uk": "позичати комусь"
+    },
+    {
+      "base": "let",
+      "past": "let",
+      "third": "let",
+      "uk": "дозволяти"
+    },
+    {
+      "base": "lose",
+      "past": "lost",
+      "third": "lost",
+      "uk": "губити, програвати"
+    },
+    {
+      "base": "make",
+      "past": "made",
+      "third": "made",
+      "uk": "робити, створювати"
+    },
+    {
+      "base": "mean",
+      "past": "meant",
+      "third": "meant",
+      "uk": "означати, мати на увазі"
+    },
+    {
+      "base": "meet",
+      "past": "met",
+      "third": "met",
+      "uk": "зустрічати, знайомитися"
+    },
+    {
+      "base": "pay",
+      "past": "paid",
+      "third": "paid",
+      "uk": "платити"
+    },
+    {
+      "base": "put",
+      "past": "put",
+      "third": "put",
+      "uk": "класти"
+    },
+    {
+      "base": "quit",
+      "past": "quit",
+      "third": "quit",
+      "uk": "кидати, звільнятися"
+    },
+    {
+      "base": "read",
+      "past": "read",
+      "third": "read",
+      "uk": "читати (минула й третя звучать як red)"
+    },
+    {
+      "base": "ride",
+      "past": "rode",
+      "third": "ridden",
+      "uk": "їздити (на велосипеді, верхи)"
+    },
+    {
+      "base": "ring",
+      "past": "rang",
+      "third": "rung",
+      "uk": "дзвеніти"
+    },
+    {
+      "base": "run",
+      "past": "ran",
+      "third": "run",
+      "uk": "бігти, керувати (справою)"
+    },
+    {
+      "base": "say",
+      "past": "said",
+      "third": "said",
+      "uk": "казати"
+    },
+    {
+      "base": "see",
+      "past": "saw",
+      "third": "seen",
+      "uk": "бачити"
+    },
+    {
+      "base": "sell",
+      "past": "sold",
+      "third": "sold",
+      "uk": "продавати"
+    },
+    {
+      "base": "send",
+      "past": "sent",
+      "third": "sent",
+      "uk": "надсилати"
+    },
+    {
+      "base": "set",
+      "past": "set",
+      "third": "set",
+      "uk": "ставити, налаштовувати"
+    },
+    {
+      "base": "shake",
+      "past": "shook",
+      "third": "shaken",
+      "uk": "трясти"
+    },
+    {
+      "base": "show",
+      "past": "showed",
+      "third": "shown",
+      "uk": "показувати"
+    },
+    {
+      "base": "shut",
+      "past": "shut",
+      "third": "shut",
+      "uk": "зачиняти"
+    },
+    {
+      "base": "sing",
+      "past": "sang",
+      "third": "sung",
+      "uk": "співати"
+    },
+    {
+      "base": "sit",
+      "past": "sat",
+      "third": "sat",
+      "uk": "сидіти"
+    },
+    {
+      "base": "sleep",
+      "past": "slept",
+      "third": "slept",
+      "uk": "спати"
+    },
+    {
+      "base": "speak",
+      "past": "spoke",
+      "third": "spoken",
+      "uk": "говорити"
+    },
+    {
+      "base": "spend",
+      "past": "spent",
+      "third": "spent",
+      "uk": "витрачати, проводити (час)"
+    },
+    {
+      "base": "stand",
+      "past": "stood",
+      "third": "stood",
+      "uk": "стояти"
+    },
+    {
+      "base": "steal",
+      "past": "stole",
+      "third": "stolen",
+      "uk": "красти"
+    },
+    {
+      "base": "swim",
+      "past": "swam",
+      "third": "swum",
+      "uk": "плавати"
+    },
+    {
+      "base": "take",
+      "past": "took",
+      "third": "taken",
+      "uk": "брати"
+    },
+    {
+      "base": "teach",
+      "past": "taught",
+      "third": "taught",
+      "uk": "навчати"
+    },
+    {
+      "base": "tell",
+      "past": "told",
+      "third": "told",
+      "uk": "розповідати, казати комусь"
+    },
+    {
+      "base": "think",
+      "past": "thought",
+      "third": "thought",
+      "uk": "думати"
+    },
+    {
+      "base": "throw",
+      "past": "threw",
+      "third": "thrown",
+      "uk": "кидати (м'яч)"
+    },
+    {
+      "base": "understand",
+      "past": "understood",
+      "third": "understood",
+      "uk": "розуміти"
+    },
+    {
+      "base": "wake",
+      "past": "woke",
+      "third": "woken",
+      "uk": "прокидатися, будити"
+    },
+    {
+      "base": "wear",
+      "past": "wore",
+      "third": "worn",
+      "uk": "носити (одяг)"
+    },
+    {
+      "base": "win",
+      "past": "won",
+      "third": "won",
+      "uk": "вигравати"
+    },
+    {
+      "base": "write",
+      "past": "wrote",
+      "third": "written",
+      "uk": "писати"
+    }
+  ],
+  "prepositions": [
+    {
+      "group": "Де: місце",
+      "rows": [
+        {
+          "use": "in – усередині",
+          "en": "Your jacket is in the closet.",
+          "uk": "Твоя куртка в шафі."
+        },
+        {
+          "use": "on – на поверхні",
+          "en": "The remote is on the couch.",
+          "uk": "Пульт на дивані."
+        },
+        {
+          "use": "at – у точці, на події",
+          "en": "I'm at the checkout.",
+          "uk": "Я біля каси."
+        },
+        {
+          "use": "under – під",
+          "en": "The cat's hiding under the bed.",
+          "uk": "Кіт ховається під ліжком."
+        },
+        {
+          "use": "above / over – над",
+          "en": "They live above a bakery.",
+          "uk": "Вони живуть над пекарнею."
+        },
+        {
+          "use": "next to – поруч із",
+          "en": "Come sit next to me.",
+          "uk": "Сідай поруч зі мною."
+        },
+        {
+          "use": "between – між двома",
+          "en": "Our place is between the bank and the gym.",
+          "uk": "Наш будинок між банком і спортзалом."
+        },
+        {
+          "use": "behind – за, позаду",
+          "en": "Parking is behind the building.",
+          "uk": "Парковка за будинком."
+        },
+        {
+          "use": "in front of – перед",
+          "en": "There's a bus stop in front of the hotel.",
+          "uk": "Перед готелем є зупинка."
+        },
+        {
+          "use": "across from – навпроти",
+          "en": "The café is across from the station.",
+          "uk": "Кав'ярня навпроти вокзалу."
+        },
+        {
+          "use": "near – недалеко від",
+          "en": "Is there an ATM near here?",
+          "uk": "Тут поблизу є банкомат?"
+        }
+      ]
+    },
+    {
+      "group": "Коли: час",
+      "rows": [
+        {
+          "use": "in – місяць, рік, частина дня",
+          "en": "We met in August.",
+          "uk": "Ми познайомилися в серпні."
+        },
+        {
+          "use": "on – день, дата",
+          "en": "Rent is due on the first.",
+          "uk": "За оренду платимо першого числа."
+        },
+        {
+          "use": "at – година, момент",
+          "en": "The gym opens at six.",
+          "uk": "Спортзал відчиняється о шостій."
+        },
+        {
+          "use": "in – через",
+          "en": "I'll be there in five minutes.",
+          "uk": "Буду через п'ять хвилин."
+        },
+        {
+          "use": "ago – тому (стоїть після часу)",
+          "en": "They moved out a month ago.",
+          "uk": "Вони з'їхали місяць тому."
+        },
+        {
+          "use": "before / after – до / після",
+          "en": "Let's grab lunch after the meeting.",
+          "uk": "Ходімо на обід після наради."
+        },
+        {
+          "use": "during – під час чогось",
+          "en": "No phones during the show.",
+          "uk": "Жодних телефонів під час вистави."
+        },
+        {
+          "use": "for – протягом",
+          "en": "We stayed for three nights.",
+          "uk": "Ми лишилися на три ночі."
+        },
+        {
+          "use": "since – відтоді",
+          "en": "It's been raining since this morning.",
+          "uk": "Дощ іде з самого ранку."
+        },
+        {
+          "use": "until – аж до",
+          "en": "The sale runs until Sunday.",
+          "uk": "Розпродаж триває до неділі."
+        },
+        {
+          "use": "by – не пізніше ніж",
+          "en": "I need the files by noon.",
+          "uk": "Файли потрібні мені до полудня."
+        },
+        {
+          "use": "from … to – від … до",
+          "en": "She works from ten to six.",
+          "uk": "Вона працює з десятої до шостої."
+        }
+      ]
+    },
+    {
+      "group": "Куди й звідки: рух",
+      "rows": [
+        {
+          "use": "to – до місця",
+          "en": "I'm going to the store.",
+          "uk": "Іду до магазину."
+        },
+        {
+          "use": "from – від місця",
+          "en": "How far is it from the airport?",
+          "uk": "Як далеко це від аеропорту?"
+        },
+        {
+          "use": "into – усередину",
+          "en": "She got into the car and left.",
+          "uk": "Вона сіла в машину й поїхала."
+        },
+        {
+          "use": "out of – зсередини",
+          "en": "Get your hands out of my popcorn!",
+          "uk": "Прибери руки від мого попкорну!"
+        },
+        {
+          "use": "onto – на поверхню",
+          "en": "The cat jumped onto the counter.",
+          "uk": "Кіт стрибнув на стільницю."
+        },
+        {
+          "use": "off – геть із поверхні",
+          "en": "My phone fell off the table.",
+          "uk": "Телефон упав зі столу."
+        },
+        {
+          "use": "through – крізь",
+          "en": "We walked through the old town.",
+          "uk": "Ми пройшлися старим містом."
+        },
+        {
+          "use": "across – на той бік",
+          "en": "They swam across the lake.",
+          "uk": "Вони перепливли озеро."
+        },
+        {
+          "use": "along – уздовж",
+          "en": "Let's walk along the beach.",
+          "uk": "Прогуляймося вздовж пляжу."
+        },
+        {
+          "use": "past – повз",
+          "en": "Go past the pharmacy and turn left.",
+          "uk": "Пройди повз аптеку й поверни ліворуч."
+        },
+        {
+          "use": "toward – у напрямку",
+          "en": "He was walking toward the exit.",
+          "uk": "Він ішов у бік виходу."
+        }
+      ]
+    },
+    {
+      "group": "Дієслово + прийменник",
+      "rows": [
+        {
+          "use": "agree with – погоджуватися з",
+          "en": "I agree with Maya.",
+          "uk": "Я погоджуюся з Маєю."
+        },
+        {
+          "use": "apologize for – вибачатися за",
+          "en": "They apologized for the delay.",
+          "uk": "Вони вибачилися за затримку."
+        },
+        {
+          "use": "apply for – подаватися на",
+          "en": "She applied for a visa.",
+          "uk": "Вона подалася на візу."
+        },
+        {
+          "use": "ask for – просити щось",
+          "en": "Let's ask for the check.",
+          "uk": "Попросімо рахунок."
+        },
+        {
+          "use": "believe in – вірити в",
+          "en": "Do you believe in luck?",
+          "uk": "Ти віриш в удачу?"
+        },
+        {
+          "use": "belong to – належати комусь",
+          "en": "Who does this bag belong to?",
+          "uk": "Кому належить ця сумка?"
+        },
+        {
+          "use": "care about – дбати про, перейматися",
+          "en": "He cares about his team.",
+          "uk": "Він дбає про свою команду."
+        },
+        {
+          "use": "depend on – залежати від",
+          "en": "It depends on traffic.",
+          "uk": "Залежить від заторів."
+        },
+        {
+          "use": "dream about – мріяти про, бачити уві сні",
+          "en": "We dream about a house by the ocean.",
+          "uk": "Ми мріємо про будинок біля океану."
+        },
+        {
+          "use": "laugh at – сміятися з",
+          "en": "Nobody laughed at his joke.",
+          "uk": "Ніхто не засміявся з його жарту."
+        },
+        {
+          "use": "listen to – слухати",
+          "en": "I listen to podcasts in the car.",
+          "uk": "Я слухаю подкасти в машині."
+        },
+        {
+          "use": "look at – дивитися на",
+          "en": "Look at this photo!",
+          "uk": "Глянь на це фото!"
+        },
+        {
+          "use": "look for – шукати",
+          "en": "We're looking for an apartment.",
+          "uk": "Ми шукаємо квартиру."
+        },
+        {
+          "use": "pay for – платити за",
+          "en": "Can I pay for this with a card?",
+          "uk": "Можна заплатити за це карткою?"
+        },
+        {
+          "use": "talk to – говорити з",
+          "en": "I need to talk to my manager.",
+          "uk": "Мені треба поговорити з керівником."
+        },
+        {
+          "use": "think about – думати про",
+          "en": "What are you thinking about?",
+          "uk": "Про що думаєш?"
+        },
+        {
+          "use": "wait for – чекати на",
+          "en": "Wait for me downstairs.",
+          "uk": "Почекай на мене внизу."
+        },
+        {
+          "use": "worry about – хвилюватися через",
+          "en": "Don't worry about the dishes.",
+          "uk": "Не переймайся посудом."
+        }
+      ]
+    },
+    {
+      "group": "Ознака + прийменник",
+      "rows": [
+        {
+          "use": "afraid of – боятися",
+          "en": "My son is afraid of spiders.",
+          "uk": "Мій син боїться павуків."
+        },
+        {
+          "use": "mad at / angry at – злий на когось",
+          "en": "Are you mad at me?",
+          "uk": "Ти злишся на мене?"
+        },
+        {
+          "use": "bad at – не вміти",
+          "en": "I'm bad at names.",
+          "uk": "Я погано запам'ятовую імена."
+        },
+        {
+          "use": "different from – не такий, як",
+          "en": "It's different from the picture.",
+          "uk": "Це не таке, як на фото."
+        },
+        {
+          "use": "excited about – радісно чекати на",
+          "en": "The kids are excited about the trip.",
+          "uk": "Діти не можуть дочекатися поїздки."
+        },
+        {
+          "use": "famous for – відомий чимось",
+          "en": "The town is famous for its cheese.",
+          "uk": "Містечко відоме своїм сиром."
+        },
+        {
+          "use": "good at – добре вміти",
+          "en": "She's good at fixing things.",
+          "uk": "Вона добре лагодить речі."
+        },
+        {
+          "use": "interested in – цікавитися",
+          "en": "They're interested in the apartment.",
+          "uk": "Їх цікавить ця квартира."
+        },
+        {
+          "use": "married to – одружений з",
+          "en": "He's married to a lawyer.",
+          "uk": "Він одружений з адвокаткою."
+        },
+        {
+          "use": "proud of – пишатися",
+          "en": "We're so proud of you.",
+          "uk": "Ми так тобою пишаємося."
+        },
+        {
+          "use": "ready for – готовий до",
+          "en": "Is everyone ready for dessert?",
+          "uk": "Усі готові до десерту?"
+        },
+        {
+          "use": "tired of – набридло (а не «втома»)",
+          "en": "We're tired of fast food.",
+          "uk": "Нам набрид фастфуд."
+        },
+        {
+          "use": "worried about – стурбований через",
+          "en": "She's worried about the exam.",
+          "uk": "Вона хвилюється через іспит."
+        }
+      ]
+    }
+  ]
+}
