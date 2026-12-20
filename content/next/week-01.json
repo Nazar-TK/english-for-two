@@ -1,0 +1,2831 @@
+{
+  "week": 1,
+  "title": "Знайомство",
+  "voices": {
+    "Nick": "m",
+    "Grace": "f",
+    "Rachel": "f",
+    "Sam": "m"
+  },
+  "claude": "Я вчу англійську: правила впізнаю, а говорю з помилками. Будь моїм співрозмовником на 10 хвилин.\n\n1. Спитай англійською: \"Tell me about yourself. Where do you live, and how long have you lived there? How did you get into your job? And what have you been up to lately?\" Я розповідатиму 1–2 хвилини. Не перебивай і не виправляй.\n2. Постав мені два питання про те, що тобі справді цікаво в моїй розповіді. Говори простою розмовною англійською, по одному питанню за раз, і чекай на відповідь.\n3. Потім перейди на українську й назви не більше трьох помилок, найважливіших для розуміння. Насамперед дивись на for і since, Present Perfect і Past Simple, have been + -ing. Кожну так: «як сказано → як краще → чому», одним реченням.\n4. Попроси мене сказати ще раз ті речення, де були помилки.\n5. Наприкінці дай виправлені фрази списком, кожну окремим рядком: «українською – англійською». Я додам їх у повторення.\n\nЯкщо помилок менше ніж три, не вигадуй їх, а підкажи одну фразу, яку американець сказав би природніше.",
+  "lessons": [
+    {
+      "lesson": 1,
+      "topic": "for-since",
+      "title": "for/since",
+      "check": [
+        {
+          "id": "n1-c1-1",
+          "type": "translate",
+          "topic": "for-since",
+          "uk": "Ми сусіди вже чотири роки.",
+          "answers": [
+            "We have been neighbors for four years.",
+            "We have been neighbors for four years now.",
+            "We have been neighbors four years.",
+            "We have been neighbors four years now.",
+            "We have already been neighbors for four years.",
+            "We have been neighbors for four years already.",
+            "We have been neighbors for 4 years.",
+            "We have been neighbors for 4 years now.",
+            "We have been neighbors 4 years.",
+            "We have been neighbors 4 years now.",
+            "We have already been neighbors for 4 years.",
+            "We have been neighbors for 4 years already."
+          ],
+          "why": "Сусідами ви є й тепер, тож потрібне have been. «Вже» можна не перекладати, а можна сказати already.",
+          "wrong": {
+            "We are neighbors for four years": "Українською теперішній час, а в англійській are бачить лише «зараз». Чотири роки до сьогодні – це have been.",
+            "We are neighbors four years": "Українською теперішній час, а в англійській are бачить лише «зараз». Чотири роки до сьогодні – це have been.",
+            "We are neighbors for 4 years": "Українською теперішній час, а в англійській are бачить лише «зараз». Чотири роки до сьогодні – це have been.",
+            "We are neighbors 4 years": "Українською теперішній час, а в англійській are бачить лише «зараз». Чотири роки до сьогодні – це have been.",
+            "We were neighbors for four years": "Were каже, що ви вже не сусіди. Ви сусіди й досі: have been.",
+            "We were neighbors four years": "Were каже, що ви вже не сусіди. Ви сусіди й досі: have been.",
+            "We were neighbors for 4 years": "Were каже, що ви вже не сусіди. Ви сусіди й досі: have been.",
+            "We were neighbors 4 years": "Were каже, що ви вже не сусіди. Ви сусіди й досі: have been."
+          }
+        },
+        {
+          "id": "n1-c1-2",
+          "type": "translate",
+          "topic": "for-since",
+          "uk": "Скільки ти вже знаєш Рейчел?",
+          "answers": [
+            "How long have you known Rachel?"
+          ],
+          "why": "Питаємо про відрізок до сьогодні: how long + have you known.",
+          "wrong": {
+            "How long do you know Rachel": "Do you know – лише про «зараз». Відрізок, який триває, – have you known.",
+            "How long have you been knowing Rachel": "Час правильний, але know у часах не вживають з -ing: have you known.",
+            "How long are you knowing Rachel": "Know у часах не вживають з -ing, а відрізок до сьогодні – це have you known.",
+            "How much time do you know Rachel": "Про тривалість питаємо how long, а час тут – have you known."
+          }
+        },
+        {
+          "id": "n1-c1-3",
+          "type": "translate",
+          "topic": "for-since",
+          "uk": "Ми не бачили її з березня.",
+          "answers": [
+            "We have not seen her since March."
+          ],
+          "why": "Відтоді й до сьогодні – have not seen. Березень – точка, звідки рахуємо: since.",
+          "wrong": {
+            "We did not see her since March": "Since тягне час до сьогодні, а did not see лишається в минулому. Потрібне have not seen.",
+            "We have not seen her from March": "Час правильний. Але «відколи» – це since, а from – для розкладу: from nine to five.",
+            "We do not see her since March": "Do not see – про звичку. Від березня до сьогодні – have not seen."
+          }
+        }
+      ],
+      "rule": [
+        {
+          "title": "Навіщо: почалося раніше й досі триває",
+          "text": [
+            "Українською досить теперішнього часу: «працюю тут п'ять років». Англійське I {work} here бачить лише «тепер». Щоб з'єднати «тоді» й «тепер», потрібне {have} + третя форма: I{'ve worked} here for five years.",
+            "Past Simple з тим самим відрізком каже протилежне: I {worked} here for five years. Працював раніше, тепер уже ні."
+          ],
+          "examples": [
+            {
+              "en": "Rachel{'s had} her car for six years.",
+              "uk": "Рейчел їздить своєю машиною шість років. (і досі)"
+            },
+            {
+              "en": "Rachel {had} a car for six years.",
+              "uk": "Рейчел мала машину шість років. (тепер машини немає)"
+            }
+          ],
+          "timeline": {
+            "events": [
+              {
+                "kind": "span",
+                "at": "past",
+                "to": "now",
+                "en": "Rachel's had her car for six years.",
+                "uk": "Машина в неї шість років, і досі."
+              }
+            ]
+          },
+          "question": {
+            "id": "n1-r1-1",
+            "type": "choose",
+            "topic": "for-since",
+            "ask": "Що ми дізналися про Дена?",
+            "text": "Dan lived in Chicago for four years.",
+            "options": [
+              "Він і досі живе в Чикаго.",
+              "Він жив там раніше, тепер ні.",
+              "Він їде туди на чотири роки."
+            ],
+            "answers": [
+              "Він жив там раніше, тепер ні."
+            ],
+            "why": "Lived – Past Simple: відрізок закінчився. Якби Ден жив там і досі, було б has lived.",
+            "wrong": {
+              "Він і досі живе в Чикаго.": "For four years є в обох випадках, вирішує дієслово. «І досі» – це has lived.",
+              "Він їде туди на чотири роки.": "Lived – минулий час, про плани він не каже."
+            }
+          }
+        },
+        {
+          "title": "Відрізок чи точка: for або since",
+          "text": [
+            "{For} каже, скільки: {for} two weeks, {for} ages. {Since} каже, відколи: {since} Monday, {since} 2021. Із «не» так само: «не дзвонив із понеділка» – {hasn't called} since Monday.",
+            "Після since може стояти ціле речення. Якщо воно про те, що було тоді, у ньому Past Simple: I{'ve known} her {since} we {were} kids."
+          ],
+          "examples": [
+            {
+              "en": "We{'ve had} our dog {since} March.",
+              "uk": "Собака в нас із березня."
+            },
+            {
+              "en": "We{'ve had} our dog {for} ages.",
+              "uk": "Собака в нас уже цілу вічність."
+            },
+            {
+              "en": "Dan{'s been} happy {since} he {moved}.",
+              "uk": "Ден щасливий, відколи переїхав."
+            }
+          ],
+          "question": {
+            "id": "n1-r1-2",
+            "type": "choose",
+            "topic": "for-since",
+            "text": "My sister has worked here since she ___ college.",
+            "options": [
+              "has finished",
+              "finished",
+              "finishes"
+            ],
+            "answers": [
+              "finished"
+            ],
+            "why": "Коледж вона закінчила один раз, тоді. Це точка, від якої рахуємо, тож Past Simple.",
+            "wrong": {
+              "has finished": "Have вже стоїть у першій частині: has worked. Після since – подія, яка сталася: finished.",
+              "finishes": "Коледж уже позаду, тож потрібен минулий час: finished."
+            }
+          }
+        },
+        {
+          "title": "Схоже, але інше: for two years і two years ago",
+          "text": [
+            "«Два роки» буває відрізком до сьогодні: I{'ve had} this bike {for} two years. А «два роки тому» – точка в минулому: I {bought} it two years {ago}.",
+            "Так само з питаннями. {How long have} you {known} him? – скільки вже. {When did} you {meet} him? – коли це сталося."
+          ],
+          "examples": [
+            {
+              "en": "We{'ve been} married {for} ten years.",
+              "uk": "Ми одружені десять років."
+            },
+            {
+              "en": "We {got} married ten years {ago}.",
+              "uk": "Ми одружилися десять років тому."
+            }
+          ],
+          "question": {
+            "id": "n1-r1-3",
+            "type": "choose",
+            "topic": "for-since",
+            "text": "– How long ___ your boss? – Since college.",
+            "options": [
+              "do you know",
+              "have you known",
+              "did you know"
+            ],
+            "answers": [
+              "have you known"
+            ],
+            "why": "Since college – від коледжу й до сьогодні, тож have you known.",
+            "wrong": {
+              "do you know": "Українською «скільки ти знаєш», але do you know бачить лише «тепер». Відрізок до сьогодні – have you known.",
+              "did you know": "Did – про те, що закінчилося. А вони знайомі й досі: since college."
+            }
+          }
+        }
+      ],
+      "practice": [
+        {
+          "id": "n1-p1-1",
+          "type": "choose",
+          "topic": "for-since",
+          "ask": "Чи грає Рейчел у команді тепер?",
+          "text": "Rachel was on our team for three years.",
+          "options": [
+            "Так, уже три роки.",
+            "Ні, уже не грає.",
+            "З речення не зрозуміло."
+          ],
+          "answers": [
+            "Ні, уже не грає."
+          ],
+          "why": "Was – відрізок закінчився. Якби вона грала й досі, було б has been.",
+          "wrong": {
+            "Так, уже три роки.": "For three years саме по собі не каже «досі». Глянь на дієслово: was, а не has been.",
+            "З речення не зрозуміло.": "Підказує дієслово: was – це «було й закінчилося»."
+          }
+        },
+        {
+          "id": "n1-p1-2",
+          "type": "choose",
+          "topic": "for-since",
+          "ask": "Що ми дізналися про Ніка й Грейс?",
+          "text": "Nick and Grace have worked together since May.",
+          "options": [
+            "Вони працюють разом і тепер.",
+            "Вони працювали разом лише в травні.",
+            "Вони вже не працюють разом."
+          ],
+          "answers": [
+            "Вони працюють разом і тепер."
+          ],
+          "why": "Have worked since May – почали в травні й не зупинилися.",
+          "wrong": {
+            "Вони працювали разом лише в травні.": "Це було б worked together in May. Since каже: від травня й до сьогодні.",
+            "Вони вже не працюють разом.": "Для цього потрібне worked. Have worked доходить до сьогодні."
+          }
+        },
+        {
+          "id": "n1-p1-3",
+          "type": "fill",
+          "topic": "for-since",
+          "text": "I ___ my phone for five years, and I don't need a new one.",
+          "hint": "have",
+          "answers": [
+            "have had"
+          ],
+          "why": "Телефон у тебе й тепер, тож have + третя форма від have: have had.",
+          "wrong": {
+            "have": "Have – лише «маю тепер». П'ять років до сьогодні – have had.",
+            "had": "Had означало б, що телефону вже немає. А він є: have had.",
+            "have have": "Друге have має бути третьою формою: have had.",
+            "am having": "Have у значенні «мати» не буває з -ing. Потрібне have had.",
+            "have been having": "Have у значенні «мати» не буває з -ing. Потрібне have had."
+          }
+        },
+        {
+          "id": "n1-p1-4",
+          "type": "fix",
+          "topic": "for-since",
+          "text": "We don't have a car since January.",
+          "answers": [
+            "We have not had a car since January."
+          ],
+          "why": "Без машини від січня й до сьогодні: have not had.",
+          "wrong": {
+            "We did not have a car since January": "Since доводить час до сьогодні, а did лишає його в минулому: have not had.",
+            "We have not a car since January": "Бракує третьої форми: have not had.",
+            "We have not have a car since January": "Після have not потрібна третя форма: had."
+          }
+        },
+        {
+          "id": "n1-p1-5",
+          "type": "build",
+          "topic": "for-since",
+          "parts": [
+            "known",
+            "we were",
+            "has",
+            "Dan",
+            "ten.",
+            "me",
+            "since"
+          ],
+          "answers": [
+            "Dan has known me since we were ten.",
+            "Since we were ten, Dan has known me."
+          ],
+          "why": "Знає й досі – has known. Після since – подія в минулому: we were ten.",
+          "wrong": {
+            "Dan has known me we were ten since": "Since стоїть перед подією, від якої рахуємо: since we were ten.",
+            "Dan has known me we were 10 since": "Since стоїть перед подією, від якої рахуємо: since we were ten."
+          }
+        },
+        {
+          "id": "n1-p1-6",
+          "type": "translate",
+          "topic": "for-since",
+          "uk": "Цей ноутбук у мене сім років.",
+          "answers": [
+            "I have had this laptop for seven years.",
+            "I have had this laptop for seven years now.",
+            "I have had this laptop seven years.",
+            "I have had this laptop seven years now.",
+            "I have owned this laptop for seven years.",
+            "I have owned this laptop for seven years now.",
+            "I have owned this laptop seven years.",
+            "I have owned this laptop seven years now.",
+            "I have had this laptop for 7 years.",
+            "I have had this laptop for 7 years now.",
+            "I have had this laptop 7 years.",
+            "I have had this laptop 7 years now.",
+            "I have owned this laptop for 7 years.",
+            "I have owned this laptop for 7 years now.",
+            "I have owned this laptop 7 years.",
+            "I have owned this laptop 7 years now."
+          ],
+          "why": "У тебе він і тепер: have had. Порівняй дієслово: саме have тут замало.",
+          "wrong": {
+            "I have this laptop for seven years": "I have – «маю тепер». Сім років до сьогодні – have had.",
+            "I have this laptop seven years": "I have – «маю тепер». Сім років до сьогодні – have had.",
+            "I have this laptop for 7 years": "I have – «маю тепер». Сім років до сьогодні – have had.",
+            "I have this laptop 7 years": "I have – «маю тепер». Сім років до сьогодні – have had.",
+            "I had this laptop for seven years": "Had каже, що ноутбука вже немає. Він досі в тебе: have had.",
+            "I had this laptop seven years": "Had каже, що ноутбука вже немає. Він досі в тебе: have had.",
+            "I had this laptop for 7 years": "Had каже, що ноутбука вже немає. Він досі в тебе: have had.",
+            "I had this laptop 7 years": "Had каже, що ноутбука вже немає. Він досі в тебе: have had.",
+            "I have had this laptop since seven years": "Сім років – це «скільки», тож for. Since – лише для точки: since 2019.",
+            "I have had this laptop since 7 years": "Сім років – це «скільки», тож for. Since – лише для точки: since 2019."
+          }
+        },
+        {
+          "id": "n1-p1-7",
+          "type": "translate",
+          "topic": "for-since",
+          "uk": "Скільки ви вже одружені?",
+          "answers": [
+            "How long have you been married?",
+            "How long have you two been married?",
+            "How long have you guys been married?",
+            "How long have you 2 been married?"
+          ],
+          "why": "Одружені ви й тепер, тож have you been. Порівняй: how long, have you been, married.",
+          "wrong": {
+            "How long are you married": "Українською «є одружені», але відрізок до сьогодні – have you been married.",
+            "How long were you married": "Так питають про шлюб, який закінчився. Про теперішній – have you been married.",
+            "How long did you marry": "Це про подію, а не про відрізок. Потрібне have you been married."
+          }
+        },
+        {
+          "id": "n1-p1-8",
+          "type": "translate",
+          "topic": "for-since",
+          "uk": "Вона хворіє з понеділка.",
+          "answers": [
+            "She has been sick since Monday.",
+            "She has been ill since Monday.",
+            "She has been unwell since Monday."
+          ],
+          "why": "Хворіє – це «є хвора», від понеділка й досі: has been sick.",
+          "wrong": {
+            "She is sick since Monday": "Is – лише «тепер». Від понеділка й досі – has been sick.",
+            "She is ill since Monday": "Is – лише «тепер». Від понеділка й досі – has been sick.",
+            "She was sick since Monday": "Was каже, що все минулося. А вона хворіє й досі: has been.",
+            "She was ill since Monday": "Was каже, що все минулося. А вона хворіє й досі: has been.",
+            "She has been sick from Monday": "Час правильний. «Відколи» – since Monday.",
+            "She has been ill from Monday": "Час правильний. «Відколи» – since Monday.",
+            "She has been sick for Monday": "Понеділок – точка, а не відрізок: since Monday.",
+            "She has been ill for Monday": "Понеділок – точка, а не відрізок: since Monday."
+          }
+        },
+        {
+          "id": "n1-p1-9",
+          "type": "translate",
+          "topic": "past-simple",
+          "uk": "Ми познайомилися чотири роки тому.",
+          "answers": [
+            "We met four years ago.",
+            "We met each other four years ago.",
+            "Four years ago we met.",
+            "We first met four years ago.",
+            "We got to know each other four years ago.",
+            "We met 4 years ago.",
+            "We met each other 4 years ago.",
+            "4 years ago we met.",
+            "We first met 4 years ago.",
+            "We got to know each other 4 years ago."
+          ],
+          "why": "Чотири роки тому – точка в минулому, тож Past Simple: met.",
+          "wrong": {
+            "We have met four years ago": "Ago називає момент, який минув. З ним лише Past Simple: met.",
+            "We have met 4 years ago": "Ago називає момент, який минув. З ним лише Past Simple: met.",
+            "We met four years before": "«Тому» від сьогодні – це ago: four years ago.",
+            "We met 4 years before": "«Тому» від сьогодні – це ago: four years ago.",
+            "We met for four years ago": "For – про відрізок. Для «тому» досить ago: four years ago.",
+            "We met for 4 years ago": "For – про відрізок. Для «тому» досить ago: four years ago.",
+            "We met since four years": "Since – «відколи». «Чотири роки тому» – four years ago.",
+            "We met since 4 years": "Since – «відколи». «Чотири роки тому» – four years ago."
+          }
+        },
+        {
+          "id": "n1-p1-10",
+          "type": "translate",
+          "topic": "for-since",
+          "uk": "Ден у Чикаго з неділі, але ще не подзвонив.",
+          "answers": [
+            "Dan has been in Chicago since Sunday, but he has not called yet.",
+            "Dan has been in Chicago since Sunday, but he still has not called.",
+            "Dan has been in Chicago since Sunday, but he has still not called.",
+            "Dan has been in Chicago since Sunday, but he still has not called me.",
+            "Dan has been in Chicago since Sunday, but he still has not called us.",
+            "Dan has been in Chicago since Sunday, but he has not called me yet.",
+            "Dan has been in Chicago since Sunday, but he has not called us yet.",
+            "Dan has been in Chicago since Sunday, but has not called yet.",
+            "Dan has been in Chicago since Sunday, but still has not called.",
+            "Dan has been in Chicago since Sunday, but has still not called.",
+            "Dan has been in Chicago since Sunday, but still has not called me.",
+            "Dan has been in Chicago since Sunday, but still has not called us.",
+            "Dan has been in Chicago since Sunday, but has not called me yet.",
+            "Dan has been in Chicago since Sunday, but has not called us yet."
+          ],
+          "why": "Обидві частини тягнуться до сьогодні: has been і has not called.",
+          "wrong": {
+            "Dan is in Chicago since Sunday, but he has not called yet": "Друга частина правильна. У першій is – лише «тепер», а від неділі й досі – has been.",
+            "Dan is in Chicago since Sunday, but he still has not called": "Друга частина правильна. У першій is – лише «тепер», а від неділі й досі – has been.",
+            "Dan was in Chicago since Sunday, but he has not called yet": "Was каже, що він уже поїхав. Ден там і досі: has been.",
+            "Dan was in Chicago since Sunday, but he still has not called": "Was каже, що він уже поїхав. Ден там і досі: has been.",
+            "Dan is in Chicago since Sunday, but he did not call yet": "Від неділі й досі – has been, а не is."
+          }
+        },
+        {
+          "id": "n1-p1-11",
+          "type": "translate",
+          "topic": "present-simple",
+          "uk": "Ми добре знаємо це місто: ми тут виросли.",
+          "answers": [
+            "We know this city well: we grew up here.",
+            "We know this city well because we grew up here.",
+            "We know this city well since we grew up here.",
+            "We know this city very well: we grew up here.",
+            "We know this city very well because we grew up here.",
+            "We know this city very well since we grew up here.",
+            "We know this city really well: we grew up here.",
+            "We know this city really well because we grew up here.",
+            "We know this city really well since we grew up here.",
+            "We know this town well: we grew up here.",
+            "We know this town well because we grew up here.",
+            "We know this town well since we grew up here.",
+            "We know this town very well: we grew up here.",
+            "We know this town very well because we grew up here.",
+            "We know this town very well since we grew up here.",
+            "We know this town really well: we grew up here.",
+            "We know this town really well because we grew up here.",
+            "We know this town really well since we grew up here."
+          ],
+          "why": "Про відрізок тут нічого немає, просто «знаємо тепер»: know. А grew up – подія в минулому.",
+          "wrong": {
+            "We have known this city well: we grew up here": "Have known потрібне, коли кажеш, скільки або відколи. Тут просто «знаємо»: know.",
+            "We have known this city well because we grew up here": "Have known потрібне, коли кажеш, скільки або відколи. Тут просто «знаємо»: know.",
+            "We have known this town well: we grew up here": "Have known потрібне, коли кажеш, скільки або відколи. Тут просто «знаємо»: know.",
+            "We have known this town well because we grew up here": "Have known потрібне, коли кажеш, скільки або відколи. Тут просто «знаємо»: know.",
+            "We know this city well: we have grown up here": "Дитинство закінчилося, тож Past Simple: grew up.",
+            "We know this city well because we have grown up here": "Дитинство закінчилося, тож Past Simple: grew up.",
+            "We know this town well: we have grown up here": "Дитинство закінчилося, тож Past Simple: grew up.",
+            "We know this town well because we have grown up here": "Дитинство закінчилося, тож Past Simple: grew up.",
+            "We know well this city: we grew up here": "Часи правильні. Well стоїть після того, що знаєш: know this city well.",
+            "We know well this city because we grew up here": "Часи правильні. Well стоїть після того, що знаєш: know this city well.",
+            "We know well this town: we grew up here": "Часи правильні. Well стоїть після того, що знаєш: know this city well.",
+            "We know well this town because we grew up here": "Часи правильні. Well стоїть після того, що знаєш: know this city well.",
+            "We know good this city: we grew up here": "Як знаємо? Well, а не good: know this city well.",
+            "We know good this city because we grew up here": "Як знаємо? Well, а не good: know this city well.",
+            "We know good this town: we grew up here": "Як знаємо? Well, а не good: know this city well.",
+            "We know good this town because we grew up here": "Як знаємо? Well, а не good: know this city well."
+          }
+        },
+        {
+          "id": "n1-p1-12",
+          "type": "translate",
+          "topic": "for-since",
+          "uk": "Скільки ви живете в Бостоні й чому сюди переїхали?",
+          "answers": [
+            "How long have you lived in Boston, and why did you move here?",
+            "How long have you lived in Boston, and why did you move there?",
+            "How long have you been living in Boston, and why did you move here?",
+            "How long have you been living in Boston, and why did you move there?",
+            "How long have you been in Boston, and why did you move here?",
+            "How long have you been in Boston, and why did you move there?"
+          ],
+          "why": "Живете й досі – have you lived. Переїхали один раз, тоді – did you move.",
+          "wrong": {
+            "How long do you live in Boston, and why did you move here": "Друга частина правильна. У першій відрізок до сьогодні: have you lived.",
+            "How long are you living in Boston, and why did you move here": "Друга частина правильна. У першій are бачить лише «тепер»: have you lived або have you been living.",
+            "How long have you lived in Boston, and why have you moved here": "Перша частина правильна. Переїзд – подія, яка вже позаду: why did you move.",
+            "How long have you been living in Boston, and why have you moved here": "Перша частина правильна. Переїзд – подія, яка вже позаду: why did you move."
+          }
+        }
+      ],
+      "hard": [
+        {
+          "id": "n1-h1-1",
+          "type": "choose",
+          "topic": "for-since",
+          "ask": "У кого човен є й тепер?",
+          "text": "Dan had a boat for two summers. Rachel has had hers for ten years.",
+          "options": [
+            "Лише в Дена.",
+            "Лише в Рейчел.",
+            "В обох."
+          ],
+          "answers": [
+            "Лише в Рейчел."
+          ],
+          "why": "Has had – має й досі. Had – мав, а тепер ні.",
+          "wrong": {
+            "Лише в Дена.": "Навпаки: had – про те, що закінчилося, has had – про те, що триває.",
+            "В обох.": "For є в обох реченнях, але дієслова різні: had каже, що човна вже немає."
+          }
+        },
+        {
+          "id": "n1-h1-2",
+          "type": "fill",
+          "topic": "for-since",
+          "text": "Sam ___ our client since last fall.",
+          "hint": "be",
+          "answers": [
+            "has been"
+          ],
+          "why": "Клієнт від минулої осені й досі: has been.",
+          "wrong": {
+            "is": "Is – лише «тепер». Since last fall веде за собою has been.",
+            "was": "Was каже, що він уже не клієнт, а since доводить до сьогодні: has been.",
+            "have been": "Сем один: has been.",
+            "has being": "Третя форма від be – been: has been."
+          }
+        },
+        {
+          "id": "n1-h1-3",
+          "type": "fill",
+          "topic": "for-since",
+          "text": "They've lived next door since their son ___ born.",
+          "hint": "be",
+          "answers": [
+            "was"
+          ],
+          "why": "Народження – точка, від якої рахуємо, тож Past Simple: was born.",
+          "wrong": {
+            "has been": "Have вже є в першій частині. Народження сталося один раз, тоді: was born.",
+            "is": "Син уже народився, тож минулий час: was born.",
+            "were": "Син один: was born."
+          }
+        },
+        {
+          "id": "n1-h1-4",
+          "type": "fix",
+          "topic": "for-since",
+          "text": "How long do you have your driver's license?",
+          "answers": [
+            "How long have you had your driver's license?",
+            "How long have you had a driver's license?"
+          ],
+          "why": "Права в тебе й тепер, від якогось дня: have you had.",
+          "wrong": {
+            "How long have you your driver's license": "Бракує третьої форми: have you had.",
+            "How long have you have your driver's license": "Після have you потрібна третя форма: had.",
+            "How long did you have your driver's license": "Did означало б, що прав уже немає: have you had."
+          }
+        },
+        {
+          "id": "n1-h1-5",
+          "type": "fix",
+          "topic": "for-since",
+          "text": "I'm a vegetarian since 2015.",
+          "answers": [
+            "I have been a vegetarian since 2015.",
+            "I have been vegetarian since 2015.",
+            "I became a vegetarian in 2015.",
+            "I became vegetarian in 2015."
+          ],
+          "why": "Від 2015-го й досі: have been.",
+          "wrong": {
+            "I was a vegetarian since 2015": "Was каже, що це минулося. Since 2015 доходить до сьогодні: have been.",
+            "I was vegetarian since 2015": "Was каже, що це минулося. Since 2015 доходить до сьогодні: have been.",
+            "I am being a vegetarian since 2015": "Відрізок до сьогодні – have been, без being.",
+            "I am being vegetarian since 2015": "Відрізок до сьогодні – have been, без being."
+          }
+        },
+        {
+          "id": "n1-h1-6",
+          "type": "build",
+          "topic": "for-since",
+          "parts": [
+            "three jobs",
+            "he moved",
+            "has had",
+            "here.",
+            "Dan",
+            "since"
+          ],
+          "answers": [
+            "Dan has had three jobs since he moved here.",
+            "Since he moved here, Dan has had three jobs."
+          ],
+          "why": "Від переїзду й до сьогодні – has had. Сам переїзд – подія: he moved.",
+          "wrong": {
+            "He moved here since Dan has had three jobs": "Since стоїть перед точкою, від якої рахуємо, а це переїзд: since he moved here.",
+            "He moved here since Dan has had 3 jobs": "Since стоїть перед точкою, від якої рахуємо, а це переїзд: since he moved here."
+          }
+        },
+        {
+          "id": "n1-h1-7",
+          "type": "translate",
+          "topic": "for-since",
+          "uk": "Я не їм м'яса вже п'ять років.",
+          "answers": [
+            "I have not eaten meat for five years.",
+            "I have not eaten meat in five years.",
+            "I have not eaten any meat for five years.",
+            "I have not eaten any meat in five years.",
+            "I have not had meat for five years.",
+            "I have not had meat in five years.",
+            "I have not had any meat for five years.",
+            "I have not had any meat in five years.",
+            "I have not eaten meat for five years now.",
+            "I have not eaten any meat for five years now.",
+            "I have not been eating meat for five years.",
+            "I have not eaten meat for 5 years.",
+            "I have not eaten meat in 5 years.",
+            "I have not eaten any meat for 5 years.",
+            "I have not eaten any meat in 5 years.",
+            "I have not had meat for 5 years.",
+            "I have not had meat in 5 years.",
+            "I have not had any meat for 5 years.",
+            "I have not had any meat in 5 years.",
+            "I have not eaten meat for 5 years now.",
+            "I have not eaten any meat for 5 years now.",
+            "I have not been eating meat for 5 years."
+          ],
+          "why": "Від якогось дня й до сьогодні: have not eaten. У запереченні американці часто кажуть in five years, for теж правильно.",
+          "wrong": {
+            "I do not eat meat for five years": "Do not eat – про звичку взагалі. П'ять років до сьогодні – have not eaten.",
+            "I do not eat meat for 5 years": "Do not eat – про звичку взагалі. П'ять років до сьогодні – have not eaten.",
+            "I did not eat meat for five years": "Так кажуть, якщо тепер м'ясо знову в меню. А ти не їси його й досі: have not eaten.",
+            "I did not eat meat for 5 years": "Так кажуть, якщо тепер м'ясо знову в меню. А ти не їси його й досі: have not eaten.",
+            "I have not eaten meat since five years": "П'ять років – це «скільки»: for five years.",
+            "I have not eaten meat since 5 years": "П'ять років – це «скільки»: for five years."
+          }
+        },
+        {
+          "id": "n1-h1-8",
+          "type": "translate",
+          "topic": "for-since",
+          "uk": "Ми знаємо про це з п'ятниці.",
+          "answers": [
+            "We have known about this since Friday.",
+            "We have known about it since Friday.",
+            "We have known about that since Friday.",
+            "We have known this since Friday."
+          ],
+          "why": "Знаємо й досі, від п'ятниці: have known + since.",
+          "wrong": {
+            "We know about this since Friday": "Know – лише «тепер». Від п'ятниці й досі – have known.",
+            "We know about it since Friday": "Know – лише «тепер». Від п'ятниці й досі – have known.",
+            "We know about that since Friday": "Know – лише «тепер». Від п'ятниці й досі – have known.",
+            "We have known about this from Friday": "Час правильний, але «відколи» – since.",
+            "We have known about it from Friday": "Час правильний, але «відколи» – since.",
+            "We have known about that from Friday": "Час правильний, але «відколи» – since.",
+            "We have been knowing about this since Friday": "Know у часах не вживають з -ing: have known.",
+            "We have been knowing about it since Friday": "Know у часах не вживають з -ing: have known.",
+            "We have been knowing about that since Friday": "Know у часах не вживають з -ing: have known.",
+            "We knew about this since Friday": "Since доходить до сьогодні, тож have known.",
+            "We knew about it since Friday": "Since доходить до сьогодні, тож have known.",
+            "We knew about that since Friday": "Since доходить до сьогодні, тож have known."
+          }
+        },
+        {
+          "id": "n1-h1-9",
+          "type": "translate",
+          "topic": "for-since",
+          "uk": "Вона не дзвонила, відколи повернулася з Канади.",
+          "answers": [
+            "She has not called since she came back from Canada.",
+            "She has not called since she got back from Canada.",
+            "She has not called since she returned from Canada.",
+            "She has not called me since she came back from Canada.",
+            "She has not called me since she got back from Canada.",
+            "She has not called me since she returned from Canada.",
+            "She has not called us since she came back from Canada.",
+            "She has not called us since she got back from Canada.",
+            "She has not called us since she returned from Canada."
+          ],
+          "why": "Не дзвонила дотепер – has not called. Повернулася тоді – came back.",
+          "wrong": {
+            "She did not call since she came back from Canada": "Since доводить час до сьогодні: has not called.",
+            "She did not call since she got back from Canada": "Since доводить час до сьогодні: has not called.",
+            "She did not call since she returned from Canada": "Since доводить час до сьогодні: has not called.",
+            "She does not call since she came back from Canada": "Does not call – про звичку. Від повернення й досі – has not called.",
+            "She does not call since she got back from Canada": "Does not call – про звичку. Від повернення й досі – has not called.",
+            "She does not call since she returned from Canada": "Does not call – про звичку. Від повернення й досі – has not called."
+          }
+        },
+        {
+          "id": "n1-h1-10",
+          "type": "translate",
+          "topic": "for-since",
+          "uk": "Мої батьки разом тридцять років, а познайомилися вони в потязі.",
+          "answers": [
+            "My parents have been together for thirty years, and they met on a train.",
+            "My parents have been together for thirty years, and they met on the train.",
+            "My parents have been together for thirty years, but they met on a train.",
+            "My parents have been together for thirty years, but they met on the train.",
+            "My parents have been together thirty years, and they met on a train.",
+            "My parents have been together thirty years, and they met on the train.",
+            "My parents have been together thirty years, but they met on a train.",
+            "My parents have been together thirty years, but they met on the train.",
+            "My parents have been together for thirty years. They met on a train.",
+            "My parents have been together thirty years. They met on a train.",
+            "My parents have been together for 30 years, and they met on a train.",
+            "My parents have been together for 30 years, and they met on the train.",
+            "My parents have been together for 30 years, but they met on a train.",
+            "My parents have been together for 30 years, but they met on the train.",
+            "My parents have been together 30 years, and they met on a train.",
+            "My parents have been together 30 years, and they met on the train.",
+            "My parents have been together 30 years, but they met on a train.",
+            "My parents have been together 30 years, but they met on the train.",
+            "My parents have been together for 30 years. They met on a train.",
+            "My parents have been together 30 years. They met on a train."
+          ],
+          "why": "Разом і досі – have been. Познайомилися один раз – met. Потяг згадано вперше й не важливо який, тому a train.",
+          "wrong": {
+            "My parents are together for thirty years, and they met on a train": "Друга частина правильна. У першій тридцять років до сьогодні: have been together.",
+            "My parents are together for thirty years, but they met on a train": "Друга частина правильна. У першій тридцять років до сьогодні: have been together.",
+            "My parents are together thirty years, and they met on a train": "Друга частина правильна. У першій тридцять років до сьогодні: have been together.",
+            "My parents are together thirty years, but they met on a train": "Друга частина правильна. У першій тридцять років до сьогодні: have been together.",
+            "My parents are together for 30 years, and they met on a train": "Друга частина правильна. У першій тридцять років до сьогодні: have been together.",
+            "My parents are together for 30 years, but they met on a train": "Друга частина правильна. У першій тридцять років до сьогодні: have been together.",
+            "My parents are together 30 years, and they met on a train": "Друга частина правильна. У першій тридцять років до сьогодні: have been together.",
+            "My parents are together 30 years, but they met on a train": "Друга частина правильна. У першій тридцять років до сьогодні: have been together.",
+            "My parents have been together for thirty years, and they have met on a train": "Перша частина правильна. Знайомство – подія в минулому: met.",
+            "My parents have been together for thirty years, but they have met on a train": "Перша частина правильна. Знайомство – подія в минулому: met.",
+            "My parents have been together thirty years, and they have met on a train": "Перша частина правильна. Знайомство – подія в минулому: met.",
+            "My parents have been together thirty years, but they have met on a train": "Перша частина правильна. Знайомство – подія в минулому: met.",
+            "My parents have been together for 30 years, and they have met on a train": "Перша частина правильна. Знайомство – подія в минулому: met.",
+            "My parents have been together for 30 years, but they have met on a train": "Перша частина правильна. Знайомство – подія в минулому: met.",
+            "My parents have been together 30 years, and they have met on a train": "Перша частина правильна. Знайомство – подія в минулому: met.",
+            "My parents have been together 30 years, but they have met on a train": "Перша частина правильна. Знайомство – подія в минулому: met.",
+            "My parents have been together for thirty years, and they met in train": "Часи правильні. У потязі – on a train: для транспорту, у якому можна ходити, беремо on, і потрібен артикль.",
+            "My parents have been together for thirty years, but they met in train": "Часи правильні. У потязі – on a train: для транспорту, у якому можна ходити, беремо on, і потрібен артикль.",
+            "My parents have been together thirty years, and they met in train": "Часи правильні. У потязі – on a train: для транспорту, у якому можна ходити, беремо on, і потрібен артикль.",
+            "My parents have been together thirty years, but they met in train": "Часи правильні. У потязі – on a train: для транспорту, у якому можна ходити, беремо on, і потрібен артикль.",
+            "My parents have been together for 30 years, and they met in train": "Часи правильні. У потязі – on a train: для транспорту, у якому можна ходити, беремо on, і потрібен артикль.",
+            "My parents have been together for 30 years, but they met in train": "Часи правильні. У потязі – on a train: для транспорту, у якому можна ходити, беремо on, і потрібен артикль.",
+            "My parents have been together 30 years, and they met in train": "Часи правильні. У потязі – on a train: для транспорту, у якому можна ходити, беремо on, і потрібен артикль.",
+            "My parents have been together 30 years, but they met in train": "Часи правильні. У потязі – on a train: для транспорту, у якому можна ходити, беремо on, і потрібен артикль.",
+            "My parents have been together for thirty years, and they met on train": "Часи правильні, бракує лише артикля: on a train.",
+            "My parents have been together for thirty years, but they met on train": "Часи правильні, бракує лише артикля: on a train.",
+            "My parents have been together thirty years, and they met on train": "Часи правильні, бракує лише артикля: on a train.",
+            "My parents have been together thirty years, but they met on train": "Часи правильні, бракує лише артикля: on a train.",
+            "My parents have been together for 30 years, and they met on train": "Часи правильні, бракує лише артикля: on a train.",
+            "My parents have been together for 30 years, but they met on train": "Часи правильні, бракує лише артикля: on a train.",
+            "My parents have been together 30 years, and they met on train": "Часи правильні, бракує лише артикля: on a train.",
+            "My parents have been together 30 years, but they met on train": "Часи правильні, бракує лише артикля: on a train."
+          }
+        }
+      ],
+      "words": [
+        {
+          "id": "n1-l1-01",
+          "en": "grow up",
+          "uk": "вирости, провести дитинство",
+          "gap": "I [grew up] in a small town.",
+          "gapUk": "Моє дитинство минуло в маленькому містечку."
+        },
+        {
+          "id": "n1-l1-02",
+          "en": "settle in",
+          "uk": "обжитися, звикнути до нового місця",
+          "gap": "It took us a month to [settle in].",
+          "gapUk": "Щоб обжитися, нам знадобився місяць."
+        },
+        {
+          "id": "n1-l1-03",
+          "en": "feel at home",
+          "uk": "почуватися як удома",
+          "gap": "Rachel makes everyone [feel at home].",
+          "gapUk": "У Рейчел усі почуваються як удома."
+        },
+        {
+          "id": "n1-l1-04",
+          "en": "go way back",
+          "uk": "знатися з давніх-давен",
+          "gap": "Nick and I [go way back].",
+          "gapUk": "Ми з Ніком знаємося з давніх-давен."
+        },
+        {
+          "id": "n1-l1-05",
+          "en": "hit it off",
+          "uk": "одразу знайти спільну мову",
+          "gap": "We met at work and [hit it off] right away.",
+          "gapUk": "Ми познайомилися на роботі й одразу знайшли спільну мову."
+        },
+        {
+          "id": "n1-l1-06",
+          "en": "get to know",
+          "uk": "ближче познайомитися з кимось або чимось",
+          "gap": "It takes time to [get to know] a new city.",
+          "gapUk": "Щоб познайомитися з новим містом, потрібен час."
+        },
+        {
+          "id": "n1-l1-07",
+          "en": "a people person",
+          "uk": "людина, якій легко з людьми",
+          "gap": "I'm not really [a people person]. I like quiet.",
+          "gapUk": "Мені не дуже легко з людьми. Я люблю тишу."
+        },
+        {
+          "id": "n1-l1-08",
+          "en": "Thanks for taking the time.",
+          "uk": "Дякую, що знайшли час. (на початку дзвінка чи зустрічі)",
+          "gap": "[Thanks for taking the time] to talk to me.",
+          "gapUk": "Дякую, що знайшли час поговорити зі мною.",
+          "accept": [
+            "Thank you for taking the time"
+          ]
+        },
+        {
+          "id": "n1-l1-09",
+          "en": "Let me introduce myself.",
+          "uk": "Дозвольте представитися.",
+          "gap": "[Let me introduce myself]. I'm Grace, and this is my team.",
+          "gapUk": "Дозвольте представитися. Я Грейс, а це моя команда."
+        },
+        {
+          "id": "n1-l1-10",
+          "en": "my background is in…",
+          "uk": "за фахом я…, мій попередній досвід – у…",
+          "gap": "[My background is in] design, but I write code too.",
+          "gapUk": "За фахом я дизайнер, але код теж пишу."
+        }
+      ],
+      "dialogue": {
+        "title": "Перший дзвінок із клієнткою",
+        "lines": [
+          {
+            "who": "Grace",
+            "en": "Hi, Nick! Thanks for taking the time today.",
+            "uk": "Привіт, Ніку! Дякую, що знайшли сьогодні час."
+          },
+          {
+            "who": "Nick",
+            "en": "Of course! Let me introduce myself. I'm a web designer, and I've worked for myself since 2019.",
+            "uk": "Звісно! Дозвольте представитися. Я вебдизайнер і працюю на себе з 2019 року."
+          },
+          {
+            "who": "Grace",
+            "en": "And what did you do before that?",
+            "uk": "А що ви робили до того?"
+          },
+          {
+            "who": "Nick",
+            "en": "My background is in architecture. I designed houses for ten years. Websites are easier to fix.",
+            "uk": "За фахом я архітектор. Десять років проєктував будинки. Сайти легше виправляти."
+          },
+          {
+            "who": "Grace",
+            "en": "Ha! And how long have you been in Boston?",
+            "uk": "Ха! А скільки ви вже в Бостоні?"
+          },
+          {
+            "who": "Nick",
+            "en": "For two years. I feel at home here now, but I grew up in a tiny town, so it took me a while to settle in.",
+            "uk": "Два роки. Тепер я тут як удома, але виріс у крихітному містечку, тож обживався довго."
+          },
+          {
+            "who": "Grace",
+            "en": "Same here. I'm not a people person, so it takes me forever to get to know anyone.",
+            "uk": "У мене так само. Мені не дуже легко з людьми, тож знайомлюся я цілу вічність."
+          },
+          {
+            "who": "Nick",
+            "en": "Really? Then how do you know Rachel?",
+            "uk": "Справді? А звідки ж ви знаєте Рейчел?"
+          },
+          {
+            "who": "Grace",
+            "en": "We met at a wedding and hit it off. She told me all about you. She says you two go way back.",
+            "uk": "Ми познайомилися на весіллі й одразу знайшли спільну мову. Вона розповіла про вас усе. Каже, ви знаєтеся з давніх-давен."
+          },
+          {
+            "who": "Nick",
+            "en": "I've known her since first grade. Please don't believe her stories.",
+            "uk": "Я знаю її з першого класу. Будь ласка, не вірте її історіям."
+          }
+        ]
+      },
+      "speak": [
+        {
+          "q": "How long have you lived in your city? Did you grow up there or move there? What do you like about it?",
+          "sample": "I've lived in my city for about two years. I moved here because I wanted to be near the sea. I like the weather and the food, and I finally feel at home here.",
+          "self": [
+            "Чи є have lived, а не просто live, коли кажеш, скільки ти тут?",
+            "Чи сказано moved або grew up, коли йдеться про минуле?"
+          ]
+        },
+        {
+          "q": "Who's your oldest friend? How did you meet, and how long have you known each other?",
+          "sample": "My oldest friend is Dan. We met at summer camp when we were eleven, and we hit it off right away. I've known him for almost twenty years. He's always late, but he always comes.",
+          "self": [
+            "Чи є have known, а не know?",
+            "Чи стоїть met у Past Simple?"
+          ]
+        },
+        {
+          "q": "Tell me about yourself, like on a first call with a new client.",
+          "sample": "Let me introduce myself. I'm Nick, and I'm a web designer. I grew up in a tiny town, but I've lived in Boston for two years. My background is in architecture: I designed houses for ten years. Then I got tired of waiting for buildings, and I made my first website. I've worked for myself since 2019. I work with small companies, mostly cafés and shops. Outside of work, I love hiking. My best friend Rachel comes with me. I've known her since first grade, so she knows all my terrible stories. I'm not always a people person, but I like my clients, and some of them have been with me since the first year.",
+          "self": [
+            "Чи стоїть have там, де «скільки» або «відколи» доходить до сьогодні?",
+            "Чи for стоїть перед відрізком, а since – перед точкою?"
+          ],
+          "points": [
+            "Хто ти й звідки родом.",
+            "Де живеш тепер і скільки вже.",
+            "Що робиш на роботі й відколи.",
+            "Чим займаєшся поза роботою і з ким."
+          ]
+        }
+      ]
+    },
+    {
+      "lesson": 2,
+      "topic": "perfect-or-past",
+      "title": "Perfect чи Past Simple",
+      "check": [
+        {
+          "id": "n1-c2-1",
+          "type": "translate",
+          "topic": "perfect-or-past",
+          "uk": "Минулого літа ми їздили до Італії.",
+          "answers": [
+            "We went to Italy last summer.",
+            "We traveled to Italy last summer.",
+            "Last summer we went to Italy.",
+            "Last summer we traveled to Italy."
+          ],
+          "why": "Last summer – час, який закінчився, тож Past Simple: went.",
+          "wrong": {
+            "We have been to Italy last summer": "Have been – про досвід без «коли». Тут час названо, last summer: went.",
+            "We have been in Italy last summer": "Have been – про досвід без «коли». Тут час названо, last summer: went.",
+            "We have gone to Italy last summer": "Last summer уже минуло, тож без have: went.",
+            "Last summer we have been to Italy": "Last summer уже минуло, тож без have: went.",
+            "Last summer we have gone to Italy": "Last summer уже минуло, тож без have: went.",
+            "We were in Italy at last summer": "Час правильний, але last summer стоїть без at чи in. А поїхали куди – went to Italy."
+          }
+        },
+        {
+          "id": "n1-c2-2",
+          "type": "translate",
+          "topic": "perfect-or-past",
+          "uk": "Ви колись жили за кордоном?",
+          "answers": [
+            "Have you ever lived abroad?",
+            "Have you ever lived in another country?",
+            "Did you ever live abroad?"
+          ],
+          "why": "Питаємо про досвід за все життя: have you ever lived. Did you ever live в Америці теж кажуть.",
+          "wrong": {
+            "Have you ever live abroad": "Після have потрібна третя форма: lived.",
+            "Did you ever lived abroad": "Після did – початкова форма: live. А найзвичніше тут have you ever lived.",
+            "Do you ever live abroad": "Do – про звичку. Досвід за життя – have you ever lived.",
+            "Were you ever live abroad": "Live – дієслово, were до нього не пасує: have you ever lived."
+          }
+        },
+        {
+          "id": "n1-c2-3",
+          "type": "translate",
+          "topic": "perfect-or-past",
+          "uk": "Учора ми не снідали.",
+          "answers": [
+            "We did not have breakfast yesterday.",
+            "We did not have any breakfast yesterday.",
+            "We did not eat breakfast yesterday.",
+            "We did not eat any breakfast yesterday.",
+            "Yesterday we did not have breakfast.",
+            "Yesterday we did not have any breakfast.",
+            "Yesterday we did not eat breakfast.",
+            "Yesterday we did not eat any breakfast.",
+            "We skipped breakfast yesterday."
+          ],
+          "why": "Yesterday – час закінчився, тож did not have.",
+          "wrong": {
+            "We have not had breakfast yesterday": "Yesterday уже минуло, а have not доходить до сьогодні. Потрібне did not have.",
+            "We have not eaten breakfast yesterday": "Yesterday уже минуло, а have not доходить до сьогодні. Потрібне did not have.",
+            "Yesterday we have not had breakfast": "Yesterday уже минуло, а have not доходить до сьогодні. Потрібне did not have.",
+            "Yesterday we have not eaten breakfast": "Yesterday уже минуло, а have not доходить до сьогодні. Потрібне did not have.",
+            "We did not had breakfast yesterday": "Минуле вже показує did, далі початкова форма: have або eat.",
+            "We did not ate breakfast yesterday": "Минуле вже показує did, далі початкова форма: have або eat.",
+            "We have not breakfast yesterday": "Для вчора потрібне did not have."
+          }
+        }
+      ],
+      "rule": [
+        {
+          "title": "Навіщо: що є тепер або як було тоді",
+          "text": [
+            "Present Perfect – про {тепер}: результат, новина, досвід. Past Simple – про {тоді}: час закінчився, і ми розповідаємо, як було.",
+            "Українською обидва однакові: «загубив», «поїхала», «бували». Тож спитай себе: я кажу, що маємо зараз, чи розповідаю історію?",
+            "В Америці про свіжу новину кажуть і Past Simple: I {lost} my keys! Сама новина з have теж правильна, а от розповідь далі – лише Past Simple."
+          ],
+          "examples": [
+            {
+              "en": "Dan{'s lost} his keys.",
+              "uk": "Ден загубив ключі. (і досі стоїть під дверима)"
+            },
+            {
+              "en": "Dan {lost} his keys at the beach.",
+              "uk": "Ден загубив ключі на пляжі. (розповідь, де це сталося)"
+            }
+          ],
+          "question": {
+            "id": "n1-r2-1",
+            "type": "choose",
+            "topic": "perfect-or-past",
+            "ask": "Що з рукою Рейчел тепер?",
+            "text": "Rachel has broken her arm.",
+            "options": [
+              "Вона ще зламана.",
+              "Вона давно зажила.",
+              "З речення не зрозуміло."
+            ],
+            "answers": [
+              "Вона ще зламана."
+            ],
+            "why": "Has broken – результат, який є тепер. Якби рука зажила, розповідали б Past Simple: She broke her arm in school.",
+            "wrong": {
+              "Вона давно зажила.": "Стару історію розповідають Past Simple: broke. Has broken – про те, що є тепер.",
+              "З речення не зрозуміло.": "Підказує дієслово: has broken – про результат, який є тепер."
+            }
+          }
+        },
+        {
+          "title": "Час закінчився – лише Past Simple",
+          "text": [
+            "Yesterday, last week, in May, two days {ago}, when I was ten: момент названо, і він минув. Have тут не можна: She {called} yesterday.",
+            "Час може й не звучати. Якщо обоє знають, про який випадок мова, він теж закінчився: The food {was} great, but we {didn't stay} long."
+          ],
+          "examples": [
+            {
+              "en": "I {met} Grace in May.",
+              "uk": "Я познайомився з Грейс у травні."
+            },
+            {
+              "en": "{Did} you {like} the party?",
+              "uk": "Тобі сподобалася вечірка? (та, що вчора)"
+            }
+          ],
+          "timeline": {
+            "events": [
+              {
+                "kind": "dot",
+                "at": "past",
+                "en": "She called yesterday.",
+                "uk": "Вона дзвонила вчора."
+              }
+            ]
+          },
+          "question": {
+            "id": "n1-r2-2",
+            "type": "choose",
+            "topic": "perfect-or-past",
+            "text": "The party was fun, but we ___ anyone we knew.",
+            "options": [
+              "haven't seen",
+              "didn't see",
+              "don't see"
+            ],
+            "answers": [
+              "didn't see"
+            ],
+            "why": "Вечірка закінчилася, і все, що там було чи не було, – Past Simple: didn't see.",
+            "wrong": {
+              "haven't seen": "Haven't seen – «дотепер не бачили». А мова про ту вечірку, і вона вже минула: didn't see.",
+              "don't see": "Вечірка була, was. Тож і далі минулий час: didn't see."
+            }
+          }
+        },
+        {
+          "title": "Perfect починає розмову, Past Simple розповідає",
+          "text": [
+            "Спершу – чи було таке взагалі: {Have} you ever {worked} abroad? Далі вже конкретний раз, тож Past Simple: Where {did} you {work}? {Was} it hard?",
+            "Якщо час іще йде, лишається Perfect: {this week}, {today}, {so far}, {in my life}. Але {when} і {what time} питають про точку, тож із ними Past Simple навіть сьогодні: What time {did} you {call}?",
+            "Про поїздки: {been} to – були й повернулися, {gone} to – поїхали й ще там."
+          ],
+          "examples": [
+            {
+              "en": "– {Have} you ever {lived} alone? – Yes, I {lived} alone in college.",
+              "uk": "– Тобі доводилося жити самому? – Так, у коледжі я жив сам."
+            },
+            {
+              "en": "We{'ve had} three calls this week.",
+              "uk": "Цього тижня в нас було три дзвінки. (тиждень іще йде)"
+            }
+          ],
+          "question": {
+            "id": "n1-r2-3",
+            "type": "choose",
+            "topic": "perfect-or-past",
+            "text": "– Have you ever been to Japan? – Yes, I ___ there in 2019.",
+            "options": [
+              "have been",
+              "went",
+              "have gone"
+            ],
+            "answers": [
+              "went"
+            ],
+            "why": "Відповідь уже про конкретну поїздку, in 2019: went.",
+            "wrong": {
+              "have been": "У питанні have, бо воно про все життя. У відповіді є in 2019, а це закінчений час: went.",
+              "have gone": "In 2019 – закінчений час, тож без have: went."
+            }
+          }
+        }
+      ],
+      "practice": [
+        {
+          "id": "n1-p2-1",
+          "type": "choose",
+          "topic": "perfect-or-past",
+          "ask": "Де Грейс тепер?",
+          "text": "Grace has gone to lunch.",
+          "options": [
+            "Ще на обіді.",
+            "Уже повернулася з обіду.",
+            "Ще не пішла на обід."
+          ],
+          "answers": [
+            "Ще на обіді."
+          ],
+          "why": "Has gone – пішла, і результат є тепер: її немає на місці.",
+          "wrong": {
+            "Уже повернулася з обіду.": "Тоді б розповідали про закінчене: She went to lunch at noon. Has gone – її немає тепер.",
+            "Ще не пішла на обід.": "Has gone – уже пішла. «Ще не пішла» – hasn't gone yet."
+          }
+        },
+        {
+          "id": "n1-p2-2",
+          "type": "choose",
+          "topic": "perfect-or-past",
+          "ask": "Що можна сказати про дідуся?",
+          "text": "My grandfather has written five books.",
+          "options": [
+            "Він може написати й шосту.",
+            "Його вже немає.",
+            "Він пише п'ять книжок одночасно."
+          ],
+          "answers": [
+            "Він може написати й шосту."
+          ],
+          "why": "Has written – п'ять на сьогодні, і рахунок відкритий. Про людину, якої вже немає, сказали б wrote.",
+          "wrong": {
+            "Його вже немає.": "Тоді життя закінчилося б, і про книжки сказали б wrote. Has written доходить до сьогодні.",
+            "Він пише п'ять книжок одночасно.": "Has written – уже написав. «Пише» було б is writing."
+          }
+        },
+        {
+          "id": "n1-p2-3",
+          "type": "fill",
+          "topic": "perfect-or-past",
+          "text": "You live in Boston now? When ___ there?",
+          "hint": "you / move",
+          "answers": [
+            "did you move"
+          ],
+          "why": "When питає про момент у минулому, тож did you move.",
+          "wrong": {
+            "have you moved": "When питає, коли саме, а have з моментом не дружить: did you move.",
+            "you moved": "У питанні перед you потрібне did: did you move.",
+            "did you moved": "Минуле вже показує did, далі початкова форма: move.",
+            "do you move": "Do – про звичку. Переїзд уже був: did you move."
+          }
+        },
+        {
+          "id": "n1-p2-4",
+          "type": "fix",
+          "topic": "perfect-or-past",
+          "text": "I've finished college in 2018.",
+          "answers": [
+            "I finished college in 2018.",
+            "In 2018 I finished college.",
+            "I graduated from college in 2018.",
+            "In 2018 I graduated from college."
+          ],
+          "why": "In 2018 – закінчений час, тож без have.",
+          "wrong": {
+            "I have finish college in 2018": "Зайве саме have: in 2018 уже минуло. Потрібне finished.",
+            "I had finished college in 2018": "Досить простого минулого: I finished.",
+            "I did finished college in 2018": "Did тут зайве: I finished."
+          }
+        },
+        {
+          "id": "n1-p2-5",
+          "type": "fix",
+          "topic": "perfect-or-past",
+          "text": "Did you ever been to New York?",
+          "answers": [
+            "Have you ever been to New York?",
+            "Did you ever go to New York?"
+          ],
+          "why": "Been – третя форма, їй потрібне have. Питання про досвід: have you ever been.",
+          "wrong": {
+            "Did you ever be to New York": "Досвід поїздок – have you ever been to.",
+            "Were you ever been to New York": "Перед been стоїть have, а не were: have you ever been.",
+            "Have you ever be to New York": "Have на місці, а далі третя форма: been."
+          }
+        },
+        {
+          "id": "n1-p2-6",
+          "type": "translate",
+          "topic": "perfect-or-past",
+          "uk": "Ми ніколи не були в Канаді.",
+          "answers": [
+            "We have never been to Canada."
+          ],
+          "why": "Досвід за все життя: have never been. Куди їздили – been to.",
+          "wrong": {
+            "We have not never been to Canada": "Never уже має в собі «ні», not зайве: have never been.",
+            "We have never gone in Canada": "Про досвід поїздок кажуть been to: have never been to Canada."
+          }
+        },
+        {
+          "id": "n1-p2-7",
+          "type": "translate",
+          "topic": "perfect-or-past",
+          "uk": "Рейчел купила цю куртку в Лондоні.",
+          "answers": [
+            "Rachel bought this jacket in London.",
+            "Rachel bought this coat in London.",
+            "Rachel got this jacket in London.",
+            "Rachel got this coat in London."
+          ],
+          "why": "In London повертає нас у ту поїздку, вона закінчилася: bought.",
+          "wrong": {
+            "Rachel has bought this jacket in London": "Куртка є тепер, тож тягне на has bought. Але in London – про конкретний випадок у минулому: bought.",
+            "Rachel has bought this coat in London": "Куртка є тепер, тож тягне на has bought. Але in London – про конкретний випадок у минулому: bought.",
+            "Rachel has gotten this jacket in London": "Куртка є тепер, тож тягне на has bought. Але in London – про конкретний випадок у минулому: bought.",
+            "Rachel has gotten this coat in London": "Куртка є тепер, тож тягне на has bought. Але in London – про конкретний випадок у минулому: bought.",
+            "Rachel buyed this jacket in London": "Час правильний, але buy – неправильне дієслово: bought.",
+            "Rachel buyed this coat in London": "Час правильний, але buy – неправильне дієслово: bought."
+          }
+        },
+        {
+          "id": "n1-p2-8",
+          "type": "translate",
+          "topic": "perfect-or-past",
+          "uk": "Ви вже бачили цей фільм? Він вам сподобався?",
+          "answers": [
+            "Have you seen this movie? Did you like it?",
+            "Have you seen this movie yet? Did you like it?",
+            "Have you seen this movie already? Did you like it?",
+            "Have you seen this film? Did you like it?",
+            "Have you seen this film yet? Did you like it?",
+            "Have you seen this film already? Did you like it?",
+            "Have you already seen this movie? Did you like it?",
+            "Have you already seen this film? Did you like it?",
+            "Did you see this movie? Did you like it?",
+            "Did you see this movie yet? Did you like it?",
+            "Did you see this movie already? Did you like it?",
+            "Did you see this film? Did you like it?",
+            "Did you see this film yet? Did you like it?",
+            "Did you see this film already? Did you like it?",
+            "Did you already see this movie? Did you like it?",
+            "Did you already see this film? Did you like it?",
+            "Have you watched this movie? Did you like it?",
+            "Have you watched this film? Did you like it?",
+            "Have you already watched this movie? Did you like it?",
+            "Have you already watched this film? Did you like it?"
+          ],
+          "why": "Спершу досвід – have you seen. Далі про той самий перегляд, він закінчився: did you like.",
+          "wrong": {
+            "Have you seen this movie? Have you liked it": "Перше питання правильне. Друге – уже про той перегляд, він минув: did you like it.",
+            "Have you seen this movie yet? Have you liked it": "Перше питання правильне. Друге – уже про той перегляд, він минув: did you like it.",
+            "Have you seen this film? Have you liked it": "Перше питання правильне. Друге – уже про той перегляд, він минув: did you like it.",
+            "Have you seen this film yet? Have you liked it": "Перше питання правильне. Друге – уже про той перегляд, він минув: did you like it.",
+            "Have you already seen this movie? Have you liked it": "Перше питання правильне. Друге – уже про той перегляд, він минув: did you like it.",
+            "Have you already seen this movie yet? Have you liked it": "Перше питання правильне. Друге – уже про той перегляд, він минув: did you like it.",
+            "Have you already seen this film? Have you liked it": "Перше питання правильне. Друге – уже про той перегляд, він минув: did you like it.",
+            "Have you already seen this film yet? Have you liked it": "Перше питання правильне. Друге – уже про той перегляд, він минув: did you like it.",
+            "Have you seen this movie? Do you like it": "Перше питання правильне. «Сподобався» – минулий час: did you like it.",
+            "Have you seen this movie yet? Do you like it": "Перше питання правильне. «Сподобався» – минулий час: did you like it.",
+            "Have you seen this film? Do you like it": "Перше питання правильне. «Сподобався» – минулий час: did you like it.",
+            "Have you seen this film yet? Do you like it": "Перше питання правильне. «Сподобався» – минулий час: did you like it.",
+            "Have you already seen this movie? Do you like it": "Перше питання правильне. «Сподобався» – минулий час: did you like it.",
+            "Have you already seen this movie yet? Do you like it": "Перше питання правильне. «Сподобався» – минулий час: did you like it.",
+            "Have you already seen this film? Do you like it": "Перше питання правильне. «Сподобався» – минулий час: did you like it.",
+            "Have you already seen this film yet? Do you like it": "Перше питання правильне. «Сподобався» – минулий час: did you like it.",
+            "Have you seen this movie? Did you liked it": "Майже. Після did – початкова форма: did you like it.",
+            "Have you seen this movie yet? Did you liked it": "Майже. Після did – початкова форма: did you like it.",
+            "Have you seen this film? Did you liked it": "Майже. Після did – початкова форма: did you like it.",
+            "Have you seen this film yet? Did you liked it": "Майже. Після did – початкова форма: did you like it.",
+            "Have you already seen this movie? Did you liked it": "Майже. Після did – початкова форма: did you like it.",
+            "Have you already seen this movie yet? Did you liked it": "Майже. Після did – початкова форма: did you like it.",
+            "Have you already seen this film? Did you liked it": "Майже. Після did – початкова форма: did you like it.",
+            "Have you already seen this film yet? Did you liked it": "Майже. Після did – початкова форма: did you like it."
+          }
+        },
+        {
+          "id": "n1-p2-9",
+          "type": "translate",
+          "topic": "for-since",
+          "uk": "Мій брат працює на Сема з травня, а познайомилися вони ще в коледжі.",
+          "answers": [
+            "My brother has worked for Sam since May, but they met in college.",
+            "My brother has worked for Sam since May, but they met back in college.",
+            "My brother has worked for Sam since May, and they met in college.",
+            "My brother has worked for Sam since May, and they met back in college.",
+            "My brother has been working for Sam since May, but they met in college.",
+            "My brother has been working for Sam since May, but they met back in college.",
+            "My brother has been working for Sam since May, and they met in college.",
+            "My brother has been working for Sam since May, and they met back in college."
+          ],
+          "why": "Працює й досі – has worked. Познайомилися тоді – met. In college – без артикля.",
+          "wrong": {
+            "My brother works for Sam since May, but they met in college": "Друга частина правильна. У першій від травня й досі: has worked.",
+            "My brother works for Sam since May, and they met in college": "Друга частина правильна. У першій від травня й досі: has worked.",
+            "My brother has worked for Sam since May, but they have met in college": "Перша частина правильна. Знайомство було в коледжі, він закінчився: met.",
+            "My brother has worked for Sam since May, and they have met in college": "Перша частина правильна. Знайомство було в коледжі, він закінчився: met.",
+            "My brother worked for Sam since May, but they met in college": "Worked каже, що вже не працює. Since May доходить до сьогодні: has worked.",
+            "My brother worked for Sam since May, and they met in college": "Worked каже, що вже не працює. Since May доходить до сьогодні: has worked."
+          }
+        },
+        {
+          "id": "n1-p2-10",
+          "type": "translate",
+          "topic": "perfect-or-past",
+          "uk": "Минулих вихідних ми нікуди не ходили.",
+          "answers": [
+            "We did not go anywhere last weekend.",
+            "We did not go out last weekend.",
+            "Last weekend we did not go anywhere.",
+            "Last weekend we did not go out."
+          ],
+          "why": "Last weekend минув, тож did not go. Після not – anywhere.",
+          "wrong": {
+            "We have not gone anywhere last weekend": "Last weekend уже закінчився, тож без have: did not go.",
+            "We have not been anywhere last weekend": "Last weekend уже закінчився, тож без have: did not go.",
+            "Last weekend we have not gone anywhere": "Last weekend уже закінчився, тож без have: did not go.",
+            "Last weekend we have not been anywhere": "Last weekend уже закінчився, тож без have: did not go.",
+            "We did not go nowhere last weekend": "Час правильний. Двох «ні» в одному реченні немає: did not go anywhere.",
+            "We did not went anywhere last weekend": "Минуле вже показує did, далі початкова форма: go."
+          }
+        },
+        {
+          "id": "n1-p2-11",
+          "type": "translate",
+          "topic": "for-since",
+          "uk": "Ми не бачили Дена, відколи він змінив роботу.",
+          "answers": [
+            "We have not seen Dan since he changed jobs.",
+            "We have not seen Dan since he switched jobs.",
+            "We have not seen Dan since he changed his job.",
+            "We have not seen Dan since he got a new job."
+          ],
+          "why": "Не бачили дотепер – have not seen. Змінив тоді – changed. Змінити роботу – change jobs, у множині й без артикля.",
+          "wrong": {
+            "We did not see Dan since he changed jobs": "Since доходить до сьогодні: have not seen.",
+            "We did not see Dan since he changed his job": "Since доходить до сьогодні: have not seen."
+          }
+        },
+        {
+          "id": "n1-p2-12",
+          "type": "translate",
+          "topic": "perfect-or-past",
+          "uk": "Ми бували в Японії. Їздили туди торік.",
+          "answers": [
+            "We have been to Japan. We went there last year.",
+            "We have been to Japan. We went last year.",
+            "We have been to Japan. We were there last year."
+          ],
+          "why": "Спершу досвід – have been to. Далі конкретна поїздка – went.",
+          "wrong": {
+            "We have been to Japan. We have gone there last year": "Перше речення правильне. У другому є last year, а це закінчений час: went.",
+            "We have been to Japan. We have been there last year": "Перше речення правильне. У другому є last year, а це закінчений час: went.",
+            "We have been in Japan. We have gone there last year": "Про поїздки – been to, а з last year – went.",
+            "We have been in Japan. We have been there last year": "Про поїздки – been to, а з last year – went.",
+            "We have gone to Japan. We went there last year": "Друге речення правильне. Have gone – поїхали й ще там. Були й повернулися – have been to."
+          }
+        }
+      ],
+      "hard": [
+        {
+          "id": "n1-h2-1",
+          "type": "choose",
+          "topic": "perfect-or-past",
+          "ask": "Коли таке питають?",
+          "text": "Have you had coffee this morning?",
+          "options": [
+            "Поки ще ранок.",
+            "Увечері того самого дня.",
+            "Наступного дня."
+          ],
+          "answers": [
+            "Поки ще ранок."
+          ],
+          "why": "Have you had доходить до «тепер», тож ранок іще не закінчився.",
+          "wrong": {
+            "Увечері того самого дня.": "Увечері ранок уже позаду, тож спитали б Did you have coffee this morning?",
+            "Наступного дня.": "Наступного дня це вже yesterday morning і Did you have…?"
+          }
+        },
+        {
+          "id": "n1-h2-2",
+          "type": "fill",
+          "topic": "perfect-or-past",
+          "text": "Sorry I'm late. I ___ the bus, so I walked.",
+          "hint": "miss",
+          "answers": [
+            "missed"
+          ],
+          "why": "Це історія, крок за кроком: missed, then walked.",
+          "wrong": {
+            "have missed": "Далі walked, тож це розповідь про те, що вже закінчилося: missed.",
+            "miss": "Це вже сталося: missed.",
+            "was missing": "На автобус запізнилися один раз: missed."
+          }
+        },
+        {
+          "id": "n1-h2-3",
+          "type": "fill",
+          "topic": "perfect-or-past",
+          "text": "This is the best pizza I ___!",
+          "hint": "ever / eat",
+          "answers": [
+            "have ever eaten",
+            "ever ate",
+            "have ever had",
+            "ever had"
+          ],
+          "why": "Найкраща за все життя дотепер: have ever eaten. Дехто в Америці каже й ever ate.",
+          "wrong": {
+            "ever eat": "Це про досвід за все життя: have ever eaten.",
+            "have ever ate": "Після have третя форма: eaten.",
+            "have never eaten": "З найвищим ступенем, the best, стоїть ever: have ever eaten."
+          }
+        },
+        {
+          "id": "n1-h2-4",
+          "type": "fix",
+          "topic": "perfect-or-past",
+          "text": "What time have you gotten up today?",
+          "answers": [
+            "What time did you get up today?",
+            "What time did you wake up today?",
+            "When did you get up today?",
+            "When did you wake up today?"
+          ],
+          "why": "What time питає про момент, і він минув: did you get up.",
+          "wrong": {
+            "What time did you got up today": "Минуле вже показує did, далі початкова форма: get.",
+            "What time you got up today": "У питанні перед you потрібне did: did you get up.",
+            "What time do you get up today": "Ти вже не в ліжку, тож минулий час: did you get up."
+          }
+        },
+        {
+          "id": "n1-h2-5",
+          "type": "fix",
+          "topic": "perfect-or-past",
+          "text": "We've seen Rachel at the airport last night.",
+          "answers": [
+            "We saw Rachel at the airport last night.",
+            "Last night we saw Rachel at the airport."
+          ],
+          "why": "Last night уже закінчився, тож saw.",
+          "wrong": {
+            "We have saw Rachel at the airport last night": "Зайве саме have: last night уже минув. Лишається saw.",
+            "We seen Rachel at the airport last night": "Seen саме не стоїть. Минулий час від see – saw.",
+            "We did saw Rachel at the airport last night": "Did тут зайве: we saw."
+          }
+        },
+        {
+          "id": "n1-h2-6",
+          "type": "build",
+          "topic": "perfect-or-past",
+          "parts": [
+            "did he",
+            "but when",
+            "Dan",
+            "find the time?",
+            "has written a book,"
+          ],
+          "answers": [
+            "Dan has written a book, but when did he find the time?"
+          ],
+          "why": "Новина – has written. Питання про момент – when did.",
+          "wrong": {
+            "Dan has written a book, but did he find the time when": "When стоїть на початку питання: when did he find the time."
+          }
+        },
+        {
+          "id": "n1-h2-7",
+          "type": "translate",
+          "topic": "perfect-or-past",
+          "uk": "Скільки кави ви сьогодні вже випили?",
+          "answers": [
+            "How much coffee have you had today?",
+            "How much coffee have you had so far today?",
+            "How much coffee have you had already today?",
+            "How much coffee have you drunk today?",
+            "How much coffee have you drunk so far today?",
+            "How much coffee have you drunk already today?",
+            "How much coffee have you already had today?",
+            "How much coffee have you already drunk today?",
+            "How much coffee did you drink today?",
+            "How much coffee did you have today?"
+          ],
+          "why": "Сьогодні ще триває, тож have you had. Якщо день уже майже минув, годиться й did you drink.",
+          "wrong": {
+            "How many coffee have you had today": "Каву саму по собі не рахують: how much coffee.",
+            "How many coffee have you drunk today": "Каву саму по собі не рахують: how much coffee.",
+            "How much coffee have you drank today": "Після have третя форма: drunk.",
+            "How much coffee have you already drank today": "Після have третя форма: drunk.",
+            "How much coffee do you drink today": "Do – про звичку. Про сьогодні дотепер – have you had."
+          }
+        },
+        {
+          "id": "n1-h2-8",
+          "type": "translate",
+          "topic": "perfect-or-past",
+          "uk": "Хто подарував тобі цей годинник?",
+          "answers": [
+            "Who gave you this watch?",
+            "Who gave you this clock?",
+            "Who got you this watch?",
+            "Who got you this clock?",
+            "Who gave this watch to you?",
+            "Who gave this clock to you?"
+          ],
+          "why": "Подарунок був один раз, тоді: gave. Who – той, хто дарував, тому did не потрібне. На руці – watch, на стіні – clock.",
+          "wrong": {
+            "Who has given you this watch": "Годинник є тепер, але питаєш про момент, коли його подарували: gave.",
+            "Who did give you this watch": "Who тут сам діє, тож did зайве: who gave.",
+            "Who did you give this watch": "Так виходить, що дарував ти. Who gave you this watch?"
+          }
+        },
+        {
+          "id": "n1-h2-9",
+          "type": "translate",
+          "topic": "perfect-or-past",
+          "uk": "Рейчел ніколи не вчила японської, але три роки жила в Токіо.",
+          "answers": [
+            "Rachel has never studied Japanese, but she lived in Tokyo for three years.",
+            "Rachel has never studied Japanese, but lived in Tokyo for three years.",
+            "Rachel has never learned Japanese, but she lived in Tokyo for three years.",
+            "Rachel has never learned Japanese, but lived in Tokyo for three years.",
+            "Rachel never studied Japanese, but she lived in Tokyo for three years.",
+            "Rachel never studied Japanese, but lived in Tokyo for three years.",
+            "Rachel never learned Japanese, but she lived in Tokyo for three years.",
+            "Rachel never learned Japanese, but lived in Tokyo for three years.",
+            "Rachel has never studied Japanese, but she lived in Tokyo for 3 years.",
+            "Rachel has never studied Japanese, but lived in Tokyo for 3 years.",
+            "Rachel has never learned Japanese, but she lived in Tokyo for 3 years.",
+            "Rachel has never learned Japanese, but lived in Tokyo for 3 years.",
+            "Rachel never studied Japanese, but she lived in Tokyo for 3 years.",
+            "Rachel never studied Japanese, but lived in Tokyo for 3 years.",
+            "Rachel never learned Japanese, but she lived in Tokyo for 3 years.",
+            "Rachel never learned Japanese, but lived in Tokyo for 3 years."
+          ],
+          "why": "Жила й уже не живе: lived. «Ніколи не вчила» дотепер – has never studied.",
+          "wrong": {
+            "Rachel has never studied Japanese, but she has lived in Tokyo for three years": "Перша частина правильна. Has lived for three years – живе й досі, а вона жила: lived.",
+            "Rachel has never learned Japanese, but she has lived in Tokyo for three years": "Перша частина правильна. Has lived for three years – живе й досі, а вона жила: lived.",
+            "Rachel has never studied Japanese, but she has lived in Tokyo for 3 years": "Перша частина правильна. Has lived for three years – живе й досі, а вона жила: lived.",
+            "Rachel has never learned Japanese, but she has lived in Tokyo for 3 years": "Перша частина правильна. Has lived for three years – живе й досі, а вона жила: lived.",
+            "Rachel did never study Japanese, but she lived in Tokyo for three years": "Did поруч із never зайве: never studied або has never studied.",
+            "Rachel did never learn Japanese, but she lived in Tokyo for three years": "Did поруч із never зайве: never studied або has never studied.",
+            "Rachel did never study Japanese, but she lived in Tokyo for 3 years": "Did поруч із never зайве: never studied або has never studied.",
+            "Rachel did never learn Japanese, but she lived in Tokyo for 3 years": "Did поруч із never зайве: never studied або has never studied.",
+            "Rachel has never studied Japanese, but she was living in Tokyo three years": "Перша частина правильна. Друга – закінчений відрізок: lived in Tokyo for three years.",
+            "Rachel has never learned Japanese, but she was living in Tokyo three years": "Перша частина правильна. Друга – закінчений відрізок: lived in Tokyo for three years.",
+            "Rachel has never studied Japanese, but she was living in Tokyo 3 years": "Перша частина правильна. Друга – закінчений відрізок: lived in Tokyo for three years.",
+            "Rachel has never learned Japanese, but she was living in Tokyo 3 years": "Перша частина правильна. Друга – закінчений відрізок: lived in Tokyo for three years."
+          }
+        },
+        {
+          "id": "n1-h2-10",
+          "type": "translate",
+          "topic": "perfect-or-past",
+          "uk": "Учора ми чекали на вас до десятої. Що сталося?",
+          "answers": [
+            "We waited for you until ten yesterday. What happened?",
+            "We waited for you until ten o'clock yesterday. What happened?",
+            "We waited for you till ten yesterday. What happened?",
+            "We waited for you till ten o'clock yesterday. What happened?",
+            "We were waiting for you until ten yesterday. What happened?",
+            "We were waiting for you until ten o'clock yesterday. What happened?",
+            "We were waiting for you till ten yesterday. What happened?",
+            "We were waiting for you till ten o'clock yesterday. What happened?",
+            "We waited for you yesterday until ten. What happened?",
+            "We waited for you yesterday until ten o'clock. What happened?",
+            "We waited for you yesterday till ten. What happened?",
+            "We waited for you yesterday till ten o'clock. What happened?",
+            "We were waiting for you yesterday until ten. What happened?",
+            "We were waiting for you yesterday until ten o'clock. What happened?",
+            "We were waiting for you yesterday till ten. What happened?",
+            "We were waiting for you yesterday till ten o'clock. What happened?",
+            "We waited for you until ten last night. What happened?",
+            "We waited for you till ten last night. What happened?",
+            "Yesterday we waited for you until ten. What happened?",
+            "Yesterday we waited for you until ten o'clock. What happened?",
+            "Yesterday we waited for you till ten. What happened?",
+            "Yesterday we waited for you till ten o'clock. What happened?",
+            "Yesterday we were waiting for you until ten. What happened?",
+            "Yesterday we were waiting for you until ten o'clock. What happened?",
+            "Yesterday we were waiting for you till ten. What happened?",
+            "Yesterday we were waiting for you till ten o'clock. What happened?",
+            "We waited for you until 10 yesterday. What happened?",
+            "We waited for you until 10 o'clock yesterday. What happened?",
+            "We waited for you till 10 yesterday. What happened?",
+            "We waited for you till 10 o'clock yesterday. What happened?",
+            "We were waiting for you until 10 yesterday. What happened?",
+            "We were waiting for you until 10 o'clock yesterday. What happened?",
+            "We were waiting for you till 10 yesterday. What happened?",
+            "We were waiting for you till 10 o'clock yesterday. What happened?",
+            "We waited for you yesterday until 10. What happened?",
+            "We waited for you yesterday until 10 o'clock. What happened?",
+            "We waited for you yesterday till 10. What happened?",
+            "We waited for you yesterday till 10 o'clock. What happened?",
+            "We were waiting for you yesterday until 10. What happened?",
+            "We were waiting for you yesterday until 10 o'clock. What happened?",
+            "We were waiting for you yesterday till 10. What happened?",
+            "We were waiting for you yesterday till 10 o'clock. What happened?",
+            "We waited for you until 10 last night. What happened?",
+            "We waited for you till 10 last night. What happened?",
+            "Yesterday we waited for you until 10. What happened?",
+            "Yesterday we waited for you until 10 o'clock. What happened?",
+            "Yesterday we waited for you till 10. What happened?",
+            "Yesterday we waited for you till 10 o'clock. What happened?",
+            "Yesterday we were waiting for you until 10. What happened?",
+            "Yesterday we were waiting for you until 10 o'clock. What happened?",
+            "Yesterday we were waiting for you till 10. What happened?",
+            "Yesterday we were waiting for you till 10 o'clock. What happened?"
+          ],
+          "why": "Учора закінчилося: waited. Що сталося тоді – what happened.",
+          "wrong": {
+            "Yesterday we have waited for you until ten. What happened": "Yesterday уже минуло, тож без have: waited.",
+            "Yesterday we have waited for you until ten. What has happened": "Yesterday уже минуло, тож без have: waited.",
+            "Yesterday we have waited for you till ten. What happened": "Yesterday уже минуло, тож без have: waited.",
+            "Yesterday we have waited for you till ten. What has happened": "Yesterday уже минуло, тож без have: waited.",
+            "Yesterday we have waited for you until 10. What happened": "Yesterday уже минуло, тож без have: waited.",
+            "Yesterday we have waited for you until 10. What has happened": "Yesterday уже минуло, тож без have: waited.",
+            "Yesterday we have waited for you till 10. What happened": "Yesterday уже минуло, тож без have: waited.",
+            "Yesterday we have waited for you till 10. What has happened": "Yesterday уже минуло, тож без have: waited.",
+            "We have waited for you until ten yesterday. What happened": "Yesterday уже минуло, тож без have: waited.",
+            "We have waited for you until ten yesterday. What has happened": "Yesterday уже минуло, тож без have: waited.",
+            "We have waited for you till ten yesterday. What happened": "Yesterday уже минуло, тож без have: waited.",
+            "We have waited for you till ten yesterday. What has happened": "Yesterday уже минуло, тож без have: waited.",
+            "We have waited for you until 10 yesterday. What happened": "Yesterday уже минуло, тож без have: waited.",
+            "We have waited for you until 10 yesterday. What has happened": "Yesterday уже минуло, тож без have: waited.",
+            "We have waited for you till 10 yesterday. What happened": "Yesterday уже минуло, тож без have: waited.",
+            "We have waited for you till 10 yesterday. What has happened": "Yesterday уже минуло, тож без have: waited.",
+            "Yesterday we waited for you until ten. What did happen": "What тут сам діє, тож did зайве: what happened.",
+            "Yesterday we waited for you till ten. What did happen": "What тут сам діє, тож did зайве: what happened.",
+            "Yesterday we waited for you until 10. What did happen": "What тут сам діє, тож did зайве: what happened.",
+            "Yesterday we waited for you till 10. What did happen": "What тут сам діє, тож did зайве: what happened.",
+            "Yesterday we waited you until ten. What happened": "Часи правильні. Після wait потрібне for: waited for you.",
+            "Yesterday we waited you till ten. What happened": "Часи правильні. Після wait потрібне for: waited for you.",
+            "Yesterday we waited you until 10. What happened": "Часи правильні. Після wait потрібне for: waited for you.",
+            "Yesterday we waited you till 10. What happened": "Часи правильні. Після wait потрібне for: waited for you."
+          }
+        }
+      ],
+      "words": [
+        {
+          "id": "n1-l2-01",
+          "en": "lose touch with",
+          "uk": "втратити зв'язок із кимось",
+          "gap": "I [lost touch with] Dan after college.",
+          "gapUk": "Після коледжу ми з Деном втратили зв'язок."
+        },
+        {
+          "id": "n1-l2-02",
+          "en": "end up",
+          "uk": "зрештою опинитися десь або зробити щось",
+          "gap": "We missed the train and [ended up] in a taxi.",
+          "gapUk": "Ми спізнилися на потяг і зрештою опинилися в таксі."
+        },
+        {
+          "id": "n1-l2-03",
+          "en": "change careers",
+          "uk": "змінити професію",
+          "gap": "Rachel [changed careers] at thirty.",
+          "gapUk": "Рейчел змінила професію в тридцять."
+        },
+        {
+          "id": "n1-l2-04",
+          "en": "make friends",
+          "uk": "подружитися, знайти друзів",
+          "gap": "It's not easy to [make friends] in a big city.",
+          "gapUk": "У великому місті нелегко знайти друзів."
+        },
+        {
+          "id": "n1-l2-05",
+          "en": "a fresh start",
+          "uk": "новий початок, життя з чистого аркуша",
+          "gap": "The move was [a fresh start] for us.",
+          "gapUk": "Переїзд став для нас новим початком."
+        },
+        {
+          "id": "n1-l2-06",
+          "en": "give it a try",
+          "uk": "спробувати",
+          "gap": "We've never danced, but we'll [give it a try].",
+          "gapUk": "Ми ніколи не танцювали, але спробуємо."
+        },
+        {
+          "id": "n1-l2-07",
+          "en": "be worth it",
+          "uk": "бути того вартим",
+          "gap": "The trip was long, but it [was worth it].",
+          "gapUk": "Дорога була довга, але воно було того варте."
+        },
+        {
+          "id": "n1-l2-08",
+          "en": "have experience with",
+          "uk": "мати досвід із чимось",
+          "gap": "Do you [have experience with] online stores?",
+          "gapUk": "У вас є досвід з онлайн-магазинами?",
+          "accept": [
+            "have any experience with"
+          ]
+        },
+        {
+          "id": "n1-l2-09",
+          "en": "turn down",
+          "uk": "відмовитися від пропозиції",
+          "gap": "Nick [turned down] the offer.",
+          "gapUk": "Нік відмовився від пропозиції."
+        },
+        {
+          "id": "n1-l2-10",
+          "en": "start from scratch",
+          "uk": "починати з нуля",
+          "gap": "The old site was awful, so we [started from scratch].",
+          "gapUk": "Старий сайт був жахливий, тож ми почали з нуля."
+        }
+      ],
+      "dialogue": {
+        "title": "Розмова про роботу",
+        "lines": [
+          {
+            "who": "Sam",
+            "en": "So, Rachel, have you ever worked abroad?",
+            "uk": "Отже, Рейчел, ви колись працювали за кордоном?"
+          },
+          {
+            "who": "Rachel",
+            "en": "Yes, I have. I wanted a fresh start, so I changed careers and ended up teaching English in Tokyo.",
+            "uk": "Так. Мені хотілося почати з чистого аркуша, тож я змінила професію й зрештою викладала англійську в Токіо."
+          },
+          {
+            "who": "Sam",
+            "en": "Wow! Did you have experience with kids?",
+            "uk": "Ого! У вас був досвід роботи з дітьми?"
+          },
+          {
+            "who": "Rachel",
+            "en": "No, I started from scratch. My first class laughed at me for an hour.",
+            "uk": "Ні, я починала з нуля. Мій перший клас сміявся з мене цілу годину."
+          },
+          {
+            "who": "Sam",
+            "en": "And was it worth it?",
+            "uk": "І воно було того варте?"
+          },
+          {
+            "who": "Rachel",
+            "en": "Absolutely! I stayed for three years and made great friends. I've lost touch with some of them, but I still miss that school.",
+            "uk": "Ще б пак! Я пробула там три роки й знайшла чудових друзів. З декким зв'язок утрачено, але за тією школою я досі сумую."
+          },
+          {
+            "who": "Sam",
+            "en": "Then why did you leave?",
+            "uk": "То чому ж ви поїхали?"
+          },
+          {
+            "who": "Rachel",
+            "en": "My mom got sick, and I came home. The school offered me more money, but I turned it down.",
+            "uk": "Мама захворіла, і я повернулася додому. Школа пропонувала більше грошей, але я відмовилася."
+          },
+          {
+            "who": "Sam",
+            "en": "I see. Well, we've never hired a teacher before, but let's give it a try.",
+            "uk": "Розумію. Що ж, учителів ми ще ніколи не наймали, але спробуймо."
+          },
+          {
+            "who": "Rachel",
+            "en": "Great! So, what does your company make?",
+            "uk": "Чудово! То що виробляє ваша компанія?"
+          }
+        ]
+      },
+      "speak": [
+        {
+          "q": "What's the best trip you've ever taken? When was it, and what happened there?",
+          "sample": "The best trip I've ever taken was to Iceland. I went there with two friends three years ago. It rained every day, and we got lost twice, but we saw the northern lights on the last night. It was worth it!",
+          "self": [
+            "Чи після the best trip I've ever taken усе інше в Past Simple?",
+            "Чи не стоїть have поруч із ago або in + рік?"
+          ]
+        },
+        {
+          "q": "What's something you've never done but want to try? Why haven't you done it yet?",
+          "sample": "I've never gone skiing. My friends go every winter, and they've invited me many times. I haven't tried it yet because I'm scared of falling. Last year I almost said yes. Maybe this winter I'll give it a try.",
+          "self": [
+            "Чи є have never + третя форма там, де мова про все життя?",
+            "Якщо згадано випадок із минулого, чи він у Past Simple?"
+          ]
+        },
+        {
+          "q": "Tell me the story of your work: how you started, what you've done, and what you do now.",
+          "sample": "I've had three jobs in my life. My first job was in a bakery. I was nineteen, and I got up at four every morning. I hated the hours, but I loved the bread. After college I worked in a bank for two years. The money was good, but I was bored. Then a friend asked me to take photos at his wedding. I said yes, and I ended up changing careers. I started from scratch: I bought an old camera and watched hundreds of videos. That was five years ago. Since then I've photographed more than sixty weddings. I've dropped one camera in a lake, and I've cried at almost every ceremony. Now I also take photos for small companies. It hasn't always been easy, but it was worth it.",
+          "self": [
+            "Чи є have там, де підсумок до сьогодні, і Past Simple там, де історія?",
+            "Чи не вийшло have поруч із when I was…, ago, last year?"
+          ],
+          "points": [
+            "Яка робота була першою.",
+            "Що пішло не так або здивувало.",
+            "Що вже вдалося дотепер.",
+            "Чим займаєшся зараз."
+          ]
+        }
+      ]
+    },
+    {
+      "lesson": 3,
+      "topic": "present-perfect-continuous",
+      "title": "Present Perfect Continuous",
+      "check": [
+        {
+          "id": "n1-c3-1",
+          "type": "translate",
+          "topic": "present-perfect-continuous",
+          "uk": "Ми чекаємо вже сорок хвилин.",
+          "answers": [
+            "We have been waiting for forty minutes.",
+            "We have been waiting for forty minutes now.",
+            "We have been waiting forty minutes.",
+            "We have been waiting forty minutes now.",
+            "We have waited for forty minutes.",
+            "We have waited forty minutes.",
+            "We have already been waiting for forty minutes.",
+            "We have been waiting for forty minutes already.",
+            "We have been waiting for 40 minutes.",
+            "We have been waiting for 40 minutes now.",
+            "We have been waiting 40 minutes.",
+            "We have been waiting 40 minutes now.",
+            "We have waited for 40 minutes.",
+            "We have waited 40 minutes.",
+            "We have already been waiting for 40 minutes.",
+            "We have been waiting for 40 minutes already."
+          ],
+          "why": "Чекаєте від якогось моменту й досі: have been waiting.",
+          "wrong": {
+            "We are waiting for forty minutes": "Are waiting – лише «тепер». Сорок хвилин до цієї миті – have been waiting.",
+            "We are waiting forty minutes": "Are waiting – лише «тепер». Сорок хвилин до цієї миті – have been waiting.",
+            "We are waiting for 40 minutes": "Are waiting – лише «тепер». Сорок хвилин до цієї миті – have been waiting.",
+            "We are waiting 40 minutes": "Are waiting – лише «тепер». Сорок хвилин до цієї миті – have been waiting.",
+            "We wait for forty minutes": "Wait – про звичку. Сорок хвилин і досі – have been waiting.",
+            "We wait forty minutes": "Wait – про звичку. Сорок хвилин і досі – have been waiting.",
+            "We wait for 40 minutes": "Wait – про звичку. Сорок хвилин і досі – have been waiting.",
+            "We wait 40 minutes": "Wait – про звичку. Сорок хвилин і досі – have been waiting.",
+            "We have been waiting since forty minutes": "Час правильний. Сорок хвилин – «скільки», тож for.",
+            "We have been waiting since 40 minutes": "Час правильний. Сорок хвилин – «скільки», тож for.",
+            "We have been wait for forty minutes": "Після been дієслово з -ing: waiting.",
+            "We have been wait forty minutes": "Після been дієслово з -ing: waiting.",
+            "We have been wait for 40 minutes": "Після been дієслово з -ing: waiting.",
+            "We have been wait 40 minutes": "Після been дієслово з -ing: waiting."
+          }
+        },
+        {
+          "id": "n1-c3-2",
+          "type": "translate",
+          "topic": "present-perfect-continuous",
+          "uk": "Скільки ти вже вчиш англійську?",
+          "answers": [
+            "How long have you been learning English?",
+            "How long have you been studying English?",
+            "How long have you studied English?"
+          ],
+          "why": "Дія триває від якогось часу: how long have you been learning.",
+          "wrong": {
+            "How long are you learning English": "Are you learning бачить лише «тепер». Відрізок до сьогодні – have you been learning.",
+            "How long are you studying English": "Are you learning бачить лише «тепер». Відрізок до сьогодні – have you been learning.",
+            "How long do you learn English": "Do – про звичку. Відрізок до сьогодні – have you been learning.",
+            "How long do you study English": "Do – про звичку. Відрізок до сьогодні – have you been learning.",
+            "How long you have been learning English": "Час правильний. У питанні have стоїть перед you: how long have you been.",
+            "How long you have been studying English": "Час правильний. У питанні have стоїть перед you: how long have you been.",
+            "How long have you been learn English": "Після been дієслово з -ing: learning."
+          }
+        },
+        {
+          "id": "n1-c3-3",
+          "type": "translate",
+          "topic": "present-perfect-continuous",
+          "uk": "Дощ іде з самого ранку.",
+          "answers": [
+            "It has been raining since this morning.",
+            "It has been raining since morning.",
+            "It has been raining since the morning.",
+            "It has been raining since early morning.",
+            "It has been raining since early this morning.",
+            "It has been raining all morning."
+          ],
+          "why": "Почався зранку й досі йде: has been raining.",
+          "wrong": {
+            "It is raining since morning": "Is raining – лише «тепер». Від ранку й досі – has been raining.",
+            "It is raining since this morning": "Is raining – лише «тепер». Від ранку й досі – has been raining.",
+            "It rains since morning": "Rains – про звичку. Від ранку й досі – has been raining.",
+            "It rains since this morning": "Rains – про звичку. Від ранку й досі – has been raining.",
+            "The rain is going since morning": "Українською дощ іде, англійською – it rains: it has been raining.",
+            "The rain is going since this morning": "Українською дощ іде, англійською – it rains: it has been raining.",
+            "It has been raining from morning": "Час правильний, але «відколи» – since.",
+            "It has been raining from this morning": "Час правильний, але «відколи» – since."
+          }
+        }
+      ],
+      "rule": [
+        {
+          "title": "Навіщо: дія триває вже якийсь час",
+          "text": [
+            "I{'m working} бачить лише цю хвилину. Коли додаєш, скільки це триває або відколи, потрібне {have been} + дієслово з {-ing}: I{'ve been working} since seven.",
+            "Українською обидва однакові: «працюю» і «працюю з сьомої». Тому рука тягнеться до I'm working since seven, а так не кажуть."
+          ],
+          "examples": [
+            {
+              "en": "Rachel{'s talking} to a client.",
+              "uk": "Рейчел розмовляє з клієнтом. (просто зараз)"
+            },
+            {
+              "en": "Rachel{'s been talking} to a client all morning.",
+              "uk": "Рейчел розмовляє з клієнтом цілий ранок. (і досі)"
+            }
+          ],
+          "timeline": {
+            "events": [
+              {
+                "kind": "span",
+                "at": "past",
+                "to": "now",
+                "en": "Rachel's been talking all morning.",
+                "uk": "Почала зранку й досі говорить."
+              }
+            ]
+          },
+          "question": {
+            "id": "n1-r3-1",
+            "type": "choose",
+            "topic": "present-perfect-continuous",
+            "ask": "Що з дитиною тепер?",
+            "text": "The baby has been crying for an hour.",
+            "options": [
+              "Плаче вже годину.",
+              "Щойно почала плакати.",
+              "Плакала годину вчора."
+            ],
+            "answers": [
+              "Плаче вже годину."
+            ],
+            "why": "Has been crying for an hour – почала годину тому й досі плаче.",
+            "wrong": {
+              "Щойно почала плакати.": "Це було б is crying. For an hour каже, що плаче вона вже довго.",
+              "Плакала годину вчора.": "Для вчора потрібне cried. Has been доходить до цієї хвилини."
+            }
+          }
+        },
+        {
+          "title": "Дія чи стан: waiting, але known",
+          "text": [
+            "Дія має -ing: work, wait, learn, play. Стан не має: {know}, {be}, {have} («мати»), {like}. Тож I{'ve been waiting} for years, але I{'ve known} him for years.",
+            "З {live} і {work} можна обидва варіанти, різниці майже немає: I{'ve lived} here for years. I{'ve been living} here for years. {Lately}, «останнім часом», теж веде за собою цю форму: I{'ve been sleeping} badly lately."
+          ],
+          "examples": [
+            {
+              "en": "We{'ve been playing} chess since lunch.",
+              "uk": "Ми граємо в шахи від обіду."
+            },
+            {
+              "en": "We{'ve had} this old chess set for years.",
+              "uk": "Ці старі шахи в нас уже багато років."
+            }
+          ],
+          "question": {
+            "id": "n1-r3-2",
+            "type": "choose",
+            "topic": "present-perfect-continuous",
+            "text": "We ___ each other for ten years.",
+            "options": [
+              "have been knowing",
+              "have known",
+              "know"
+            ],
+            "answers": [
+              "have known"
+            ],
+            "why": "Know – стан, тож без -ing, а десять років до сьогодні вимагають have: have known.",
+            "wrong": {
+              "have been knowing": "Know у часах не вживають з -ing. Стан до сьогодні – have known.",
+              "know": "Know – лише «тепер». Є for ten years, тож have known."
+            }
+          }
+        },
+        {
+          "title": "Схоже, але інше: що робив і що зробив",
+          "text": [
+            "Have been + -ing показує, {чим} людина була зайнята. Дія могла щойно закінчитися, але видно слід: Your hands are blue. {Have} you {been painting}?",
+            "Have + третя форма показує, {що готово} і скільки: I{'ve been writing} emails all morning. I{'ve written} twenty."
+          ],
+          "examples": [
+            {
+              "en": "Nick{'s been fixing} my bike.",
+              "uk": "Нік ремонтував мій велосипед. (руки в мастилі, а чи готово – не знаємо)"
+            },
+            {
+              "en": "Nick{'s fixed} my bike.",
+              "uk": "Нік полагодив мій велосипед. (можна їхати)"
+            }
+          ],
+          "question": {
+            "id": "n1-r3-3",
+            "type": "choose",
+            "topic": "present-perfect-continuous",
+            "ask": "Чи можна вже сідати за стіл?",
+            "text": "Dan has been cooking.",
+            "options": [
+              "Так, вечеря готова.",
+              "Невідомо: знаємо лише, що він готував.",
+              "Ні, Ден ще не починав."
+            ],
+            "answers": [
+              "Невідомо: знаємо лише, що він готував."
+            ],
+            "why": "Has been cooking – про заняття, а не про результат. «Готово» було б Dan has cooked dinner.",
+            "wrong": {
+              "Так, вечеря готова.": "Результат показує інша форма: Dan has cooked dinner. Has been cooking – лише про те, чим він був зайнятий.",
+              "Ні, Ден ще не починав.": "Has been cooking – він уже готував або ще готує."
+            }
+          }
+        }
+      ],
+      "practice": [
+        {
+          "id": "n1-p3-1",
+          "type": "choose",
+          "topic": "present-perfect-continuous",
+          "ask": "Чи Нік іще фарбує?",
+          "text": "Nick's hands are green. He's been painting.",
+          "options": [
+            "Так, просто зараз.",
+            "Можливо, вже й ні, але слід видно.",
+            "Ні, він лише збирається."
+          ],
+          "answers": [
+            "Можливо, вже й ні, але слід видно."
+          ],
+          "why": "Has been painting пояснює слід. Дія могла щойно закінчитися.",
+          "wrong": {
+            "Так, просто зараз.": "Це було б he's painting. He's been painting – чим він був зайнятий дотепер.",
+            "Ні, він лише збирається.": "Руки вже зелені. Has been painting – фарбував."
+          }
+        },
+        {
+          "id": "n1-p3-2",
+          "type": "choose",
+          "topic": "present-perfect-continuous",
+          "ask": "Що з книжкою?",
+          "text": "I've been reading your book.",
+          "options": [
+            "Невідомо, чи дочитано.",
+            "Її вже прочитано.",
+            "Її прочитають пізніше."
+          ],
+          "answers": [
+            "Невідомо, чи дочитано."
+          ],
+          "why": "I've been reading – заняття. Чи дочитано, речення не каже. Дочитана книжка – I've read your book.",
+          "wrong": {
+            "Її вже прочитано.": "Результат – I've read your book. Been reading каже лише про заняття.",
+            "Її прочитають пізніше.": "Have been – почалося раніше й дійшло до сьогодні. Про майбутнє ця форма не каже."
+          }
+        },
+        {
+          "id": "n1-p3-3",
+          "type": "fill",
+          "topic": "present-perfect-continuous",
+          "text": "Rachel ___ Spanish since January, and she already understands movies.",
+          "hint": "study",
+          "answers": [
+            "has been studying",
+            "has studied"
+          ],
+          "why": "Від січня й досі: has been studying. Has studied теж правильно.",
+          "wrong": {
+            "is studying": "Is studying – лише «тепер». Since January веде за собою has been studying.",
+            "studies": "Studies – про звичку. Since January доходить до сьогодні: has been studying.",
+            "studied": "Studied каже, що вона вже кинула. Since January: has been studying.",
+            "was studying": "Was лишається в минулому, а since доходить до сьогодні: has been studying.",
+            "have been studying": "Рейчел одна: has been studying."
+          }
+        },
+        {
+          "id": "n1-p3-4",
+          "type": "fix",
+          "topic": "present-perfect-continuous",
+          "text": "I'm looking for my glasses since breakfast. Where are they?",
+          "answers": [
+            "I have been looking for my glasses since breakfast. Where are they?"
+          ],
+          "why": "Шукаєш від сніданку й досі: have been looking.",
+          "wrong": {
+            "I was looking for my glasses since breakfast. Where are they": "Was лишається в минулому. Окулярів немає й досі: have been looking.",
+            "I have been look for my glasses since breakfast. Where are they": "Після been дієслово з -ing: looking.",
+            "I look for my glasses since breakfast. Where are they": "Since breakfast доходить до цієї хвилини: have been looking.",
+            "I looked for my glasses since breakfast. Where are they": "Since breakfast доходить до цієї хвилини: have been looking."
+          }
+        },
+        {
+          "id": "n1-p3-5",
+          "type": "build",
+          "topic": "present-perfect-continuous",
+          "parts": [
+            "been",
+            "how long",
+            "this project?",
+            "has Grace",
+            "working on"
+          ],
+          "answers": [
+            "How long has Grace been working on this project?"
+          ],
+          "why": "У питанні has стоїть перед Grace, а been working лишається разом.",
+          "wrong": {
+            "How long Grace has been working on this project": "У питанні has стоїть перед Grace: how long has Grace been working.",
+            "How long has been Grace working on this project": "Been лишається біля working: has Grace been working."
+          }
+        },
+        {
+          "id": "n1-p3-6",
+          "type": "translate",
+          "topic": "present-perfect-continuous",
+          "uk": "Рейчел грає в теніс із дитинства.",
+          "answers": [
+            "Rachel has been playing tennis since childhood.",
+            "Rachel has been playing tennis since she was a child.",
+            "Rachel has been playing tennis since she was little.",
+            "Rachel has been playing tennis since she was a kid.",
+            "Rachel has played tennis since childhood.",
+            "Rachel has played tennis since she was a child.",
+            "Rachel has played tennis since she was little.",
+            "Rachel has played tennis since she was a kid."
+          ],
+          "why": "Від дитинства й досі: has been playing. Після since – точка: childhood або she was a kid.",
+          "wrong": {
+            "Rachel plays tennis since childhood": "Plays – про звичку, без «відколи». Від дитинства й досі – has been playing.",
+            "Rachel plays tennis since she was a child": "Plays – про звичку, без «відколи». Від дитинства й досі – has been playing.",
+            "Rachel plays tennis since she was a kid": "Plays – про звичку, без «відколи». Від дитинства й досі – has been playing.",
+            "Rachel is playing tennis since childhood": "Is playing – лише «тепер». Від дитинства й досі – has been playing.",
+            "Rachel is playing tennis since she was a child": "Is playing – лише «тепер». Від дитинства й досі – has been playing.",
+            "Rachel is playing tennis since she was a kid": "Is playing – лише «тепер». Від дитинства й досі – has been playing.",
+            "Rachel has been playing tennis from childhood": "Час правильний, але «відколи» – since.",
+            "Rachel has been playing in tennis since childhood": "Часи правильні. Play tennis – без in."
+          }
+        },
+        {
+          "id": "n1-p3-7",
+          "type": "translate",
+          "topic": "present-perfect-continuous",
+          "uk": "Чому ви такі мокрі? Ви плавали?",
+          "answers": [
+            "Why are you so wet? Have you been swimming?",
+            "Why are you so wet? Were you swimming?",
+            "Why are you so wet? Did you go swimming?",
+            "Why are you all wet? Have you been swimming?",
+            "Why are you all wet? Were you swimming?",
+            "Why are you all wet? Did you go swimming?"
+          ],
+          "why": "Видно слід, тож питаємо, чим ви були зайняті: have you been swimming. Were you swimming теж кажуть.",
+          "wrong": {
+            "Why are you so wet? Are you swimming": "Are you swimming – просто зараз. Вони вже не у воді: have you been swimming.",
+            "Why are you all wet? Are you swimming": "Are you swimming – просто зараз. Вони вже не у воді: have you been swimming.",
+            "Why are you so wet? Have you been swim": "Після been дієслово з -ing: swimming.",
+            "Why are you all wet? Have you been swim": "Після been дієслово з -ing: swimming.",
+            "Why are you so wet? Do you swim": "Do – про звичку. Видно слід дії: have you been swimming.",
+            "Why are you all wet? Do you swim": "Do – про звичку. Видно слід дії: have you been swimming."
+          }
+        },
+        {
+          "id": "n1-p3-8",
+          "type": "translate",
+          "topic": "present-perfect-continuous",
+          "uk": "Останнім часом ми багато працюємо.",
+          "answers": [
+            "We have been working a lot lately.",
+            "We have been working a lot recently.",
+            "We have been working hard lately.",
+            "We have been working hard recently.",
+            "We have been working so much lately.",
+            "We have been working so much recently.",
+            "Lately we have been working a lot.",
+            "Lately we have been working hard.",
+            "Recently we have been working a lot.",
+            "Recently we have been working hard."
+          ],
+          "why": "Lately – «останнім часом», від якогось дня й досі: have been working.",
+          "wrong": {
+            "We work a lot lately": "Work – про звичку взагалі. Останнім часом – have been working.",
+            "We work a lot recently": "Work – про звичку взагалі. Останнім часом – have been working.",
+            "We have been working much lately": "Час правильний. У ствердженні кажуть a lot, а не much.",
+            "We have been working much recently": "Час правильний. У ствердженні кажуть a lot, а не much.",
+            "Lately we work a lot": "Work – про звичку взагалі. Останнім часом – have been working.",
+            "Recently we work a lot": "Work – про звичку взагалі. Останнім часом – have been working.",
+            "Last time we work a lot": "Last time – «минулого разу». «Останнім часом» – lately.",
+            "Last time we worked a lot": "Last time – «минулого разу». «Останнім часом» – lately.",
+            "Last time we have been working a lot": "Last time – «минулого разу». «Останнім часом» – lately."
+          }
+        },
+        {
+          "id": "n1-p3-9",
+          "type": "translate",
+          "topic": "for-since",
+          "uk": "Ми знаємо одне одного з дитячого садка.",
+          "answers": [
+            "We have known each other since kindergarten.",
+            "We have known each other since preschool."
+          ],
+          "why": "Know – стан, тож без -ing: have known. Since kindergarten – без артикля.",
+          "wrong": {
+            "We have been knowing each other since kindergarten": "Відрізок правильний, але know у часах не вживають з -ing: have known.",
+            "We have been knowing each other since preschool": "Відрізок правильний, але know у часах не вживають з -ing: have known.",
+            "We know each other since kindergarten": "Know – лише «тепер». Від садка й досі – have known.",
+            "We know each other since preschool": "Know – лише «тепер». Від садка й досі – have known.",
+            "We are knowing each other since kindergarten": "Know у часах не вживають з -ing, а від садка й досі – have known.",
+            "We are knowing each other since preschool": "Know у часах не вживають з -ing, а від садка й досі – have known.",
+            "We have known each other from kindergarten": "Час правильний, але «відколи» – since.",
+            "We have known each other from preschool": "Час правильний, але «відколи» – since."
+          }
+        },
+        {
+          "id": "n1-p3-10",
+          "type": "translate",
+          "topic": "perfect-or-past",
+          "uk": "Учора ми працювали до десятої.",
+          "answers": [
+            "We worked until ten yesterday.",
+            "We worked until ten o'clock yesterday.",
+            "We worked till ten yesterday.",
+            "We worked till ten o'clock yesterday.",
+            "We were working until ten yesterday.",
+            "We were working until ten o'clock yesterday.",
+            "We were working till ten yesterday.",
+            "We were working till ten o'clock yesterday.",
+            "Yesterday we worked until ten.",
+            "Yesterday we worked until ten o'clock.",
+            "Yesterday we worked till ten.",
+            "Yesterday we worked till ten o'clock.",
+            "Yesterday we were working until ten.",
+            "Yesterday we were working until ten o'clock.",
+            "Yesterday we were working till ten.",
+            "Yesterday we were working till ten o'clock.",
+            "We worked yesterday until ten.",
+            "We worked yesterday until ten o'clock.",
+            "We worked yesterday till ten.",
+            "We worked yesterday till ten o'clock.",
+            "We were working yesterday until ten.",
+            "We were working yesterday until ten o'clock.",
+            "We were working yesterday till ten.",
+            "We were working yesterday till ten o'clock.",
+            "We worked until ten last night.",
+            "We worked till ten last night.",
+            "We worked until 10 yesterday.",
+            "We worked until 10 o'clock yesterday.",
+            "We worked till 10 yesterday.",
+            "We worked till 10 o'clock yesterday.",
+            "We were working until 10 yesterday.",
+            "We were working until 10 o'clock yesterday.",
+            "We were working till 10 yesterday.",
+            "We were working till 10 o'clock yesterday.",
+            "Yesterday we worked until 10.",
+            "Yesterday we worked until 10 o'clock.",
+            "Yesterday we worked till 10.",
+            "Yesterday we worked till 10 o'clock.",
+            "Yesterday we were working until 10.",
+            "Yesterday we were working until 10 o'clock.",
+            "Yesterday we were working till 10.",
+            "Yesterday we were working till 10 o'clock.",
+            "We worked yesterday until 10.",
+            "We worked yesterday until 10 o'clock.",
+            "We worked yesterday till 10.",
+            "We worked yesterday till 10 o'clock.",
+            "We were working yesterday until 10.",
+            "We were working yesterday until 10 o'clock.",
+            "We were working yesterday till 10.",
+            "We were working yesterday till 10 o'clock.",
+            "We worked until 10 last night.",
+            "We worked till 10 last night."
+          ],
+          "why": "Учора закінчилося, тож без have: worked.",
+          "wrong": {
+            "We have been working until ten yesterday": "Have been доходить до сьогодні, а вчора минуло: worked.",
+            "We have been working till ten yesterday": "Have been доходить до сьогодні, а вчора минуло: worked.",
+            "We have been working until 10 yesterday": "Have been доходить до сьогодні, а вчора минуло: worked.",
+            "We have been working till 10 yesterday": "Have been доходить до сьогодні, а вчора минуло: worked.",
+            "Yesterday we have been working until ten": "Have been доходить до сьогодні, а вчора минуло: worked.",
+            "Yesterday we have been working till ten": "Have been доходить до сьогодні, а вчора минуло: worked.",
+            "Yesterday we have been working until 10": "Have been доходить до сьогодні, а вчора минуло: worked.",
+            "Yesterday we have been working till 10": "Have been доходить до сьогодні, а вчора минуло: worked.",
+            "Yesterday we have worked until ten": "Yesterday уже минуло, тож без have: worked.",
+            "Yesterday we have worked till ten": "Yesterday уже минуло, тож без have: worked.",
+            "Yesterday we have worked until 10": "Yesterday уже минуло, тож без have: worked.",
+            "Yesterday we have worked till 10": "Yesterday уже минуло, тож без have: worked.",
+            "Yesterday we worked to ten": "Час правильний. «До десятої» – until ten.",
+            "Yesterday we worked to 10": "Час правильний. «До десятої» – until ten."
+          }
+        },
+        {
+          "id": "n1-p3-11",
+          "type": "translate",
+          "topic": "present-perfect-continuous",
+          "uk": "Вона вже дві години пише цей лист.",
+          "answers": [
+            "She has been writing this email for two hours.",
+            "She has been writing this email for two hours now.",
+            "She has been writing this email two hours.",
+            "She has been writing this email two hours now.",
+            "She has been writing this letter for two hours.",
+            "She has been writing this letter for two hours now.",
+            "She has been writing this letter two hours.",
+            "She has been writing this letter two hours now.",
+            "She has already been writing this email for two hours.",
+            "She has already been writing this letter for two hours.",
+            "She has been writing this email for two hours already.",
+            "She has been writing this letter for two hours already.",
+            "She has been writing this email for 2 hours.",
+            "She has been writing this email for 2 hours now.",
+            "She has been writing this email 2 hours.",
+            "She has been writing this email 2 hours now.",
+            "She has been writing this letter for 2 hours.",
+            "She has been writing this letter for 2 hours now.",
+            "She has been writing this letter 2 hours.",
+            "She has been writing this letter 2 hours now.",
+            "She has already been writing this email for 2 hours.",
+            "She has already been writing this letter for 2 hours.",
+            "She has been writing this email for 2 hours already.",
+            "She has been writing this letter for 2 hours already."
+          ],
+          "why": "Почала дві години тому й досі пише: has been writing.",
+          "wrong": {
+            "She is writing this email for two hours": "Is writing – лише «тепер». Дві години до цієї хвилини – has been writing.",
+            "She is writing this email two hours": "Is writing – лише «тепер». Дві години до цієї хвилини – has been writing.",
+            "She is writing this letter for two hours": "Is writing – лише «тепер». Дві години до цієї хвилини – has been writing.",
+            "She is writing this letter two hours": "Is writing – лише «тепер». Дві години до цієї хвилини – has been writing.",
+            "She is writing this email for 2 hours": "Is writing – лише «тепер». Дві години до цієї хвилини – has been writing.",
+            "She is writing this email 2 hours": "Is writing – лише «тепер». Дві години до цієї хвилини – has been writing.",
+            "She is writing this letter for 2 hours": "Is writing – лише «тепер». Дві години до цієї хвилини – has been writing.",
+            "She is writing this letter 2 hours": "Is writing – лише «тепер». Дві години до цієї хвилини – has been writing.",
+            "She writes this email for two hours": "Writes – про звичку. Дві години й досі – has been writing.",
+            "She writes this email two hours": "Writes – про звичку. Дві години й досі – has been writing.",
+            "She writes this letter for two hours": "Writes – про звичку. Дві години й досі – has been writing.",
+            "She writes this letter two hours": "Writes – про звичку. Дві години й досі – has been writing.",
+            "She writes this email for 2 hours": "Writes – про звичку. Дві години й досі – has been writing.",
+            "She writes this email 2 hours": "Writes – про звичку. Дві години й досі – has been writing.",
+            "She writes this letter for 2 hours": "Writes – про звичку. Дві години й досі – has been writing.",
+            "She writes this letter 2 hours": "Writes – про звичку. Дві години й досі – has been writing.",
+            "She has written this email for two hours": "Has written – уже готовий лист. Вона ще пише: has been writing.",
+            "She has written this email two hours": "Has written – уже готовий лист. Вона ще пише: has been writing.",
+            "She has written this letter for two hours": "Has written – уже готовий лист. Вона ще пише: has been writing.",
+            "She has written this letter two hours": "Has written – уже готовий лист. Вона ще пише: has been writing.",
+            "She has written this email for 2 hours": "Has written – уже готовий лист. Вона ще пише: has been writing.",
+            "She has written this email 2 hours": "Has written – уже готовий лист. Вона ще пише: has been writing.",
+            "She has written this letter for 2 hours": "Has written – уже готовий лист. Вона ще пише: has been writing.",
+            "She has written this letter 2 hours": "Has written – уже готовий лист. Вона ще пише: has been writing.",
+            "She is writing this email already two hours": "Час потрібен інший: has been writing for two hours.",
+            "She is writing this letter already two hours": "Час потрібен інший: has been writing for two hours.",
+            "She is writing this email already 2 hours": "Час потрібен інший: has been writing for two hours.",
+            "She is writing this letter already 2 hours": "Час потрібен інший: has been writing for two hours."
+          }
+        },
+        {
+          "id": "n1-p3-12",
+          "type": "translate",
+          "topic": "present-perfect-continuous",
+          "uk": "Скільки ви вже працюєте разом і як познайомилися?",
+          "answers": [
+            "How long have you been working together, and how did you meet?",
+            "How long have you been working together, and how did you two meet?",
+            "How long have you been working together, and how did you first meet?",
+            "How long have you worked together, and how did you meet?",
+            "How long have you worked together, and how did you two meet?",
+            "How long have you worked together, and how did you first meet?",
+            "How long have you two been working together, and how did you meet?",
+            "How long have you two worked together, and how did you meet?",
+            "How long have you been working together, and how did you 2 meet?",
+            "How long have you worked together, and how did you 2 meet?",
+            "How long have you 2 been working together, and how did you meet?",
+            "How long have you 2 worked together, and how did you meet?"
+          ],
+          "why": "Працюєте й досі – have you been working. Познайомилися один раз – did you meet.",
+          "wrong": {
+            "How long are you working together, and how did you meet": "Друга частина правильна. У першій відрізок до сьогодні: have you been working.",
+            "How long do you work together, and how did you meet": "Друга частина правильна. У першій відрізок до сьогодні: have you been working.",
+            "How long have you been working together, and how have you met": "Перша частина правильна. Знайомство – подія в минулому: how did you meet.",
+            "How long have you worked together, and how have you met": "Перша частина правильна. Знайомство – подія в минулому: how did you meet.",
+            "How long have you been working together, and how you met": "Перша частина правильна. У другому питанні потрібне did: how did you meet.",
+            "How long have you worked together, and how you met": "Перша частина правильна. У другому питанні потрібне did: how did you meet."
+          }
+        }
+      ],
+      "hard": [
+        {
+          "id": "n1-h3-1",
+          "type": "choose",
+          "topic": "present-perfect-continuous",
+          "ask": "Що тут головне?",
+          "text": "Grace has written ten emails today.",
+          "options": [
+            "Скільки вона встигла.",
+            "Чим вона була зайнята.",
+            "Що вона робить цієї хвилини."
+          ],
+          "answers": [
+            "Скільки вона встигла."
+          ],
+          "why": "Has written – результат, тому є число. Про заняття було б has been writing emails.",
+          "wrong": {
+            "Чим вона була зайнята.": "Це було б has been writing emails. Тут готові листи, і їх десять.",
+            "Що вона робить цієї хвилини.": "Це було б is writing. Has written – уже готово."
+          }
+        },
+        {
+          "id": "n1-h3-2",
+          "type": "fill",
+          "topic": "present-perfect-continuous",
+          "text": "I ___ at this screen since eight, and my eyes hurt.",
+          "hint": "look",
+          "answers": [
+            "have been looking"
+          ],
+          "why": "Від восьмої й досі: have been looking.",
+          "wrong": {
+            "have looked": "Have looked – глянув раз чи кілька. Від восьмої без перерви: have been looking.",
+            "am looking": "Am looking – лише «тепер». Since eight доходить від восьмої до цієї хвилини: have been looking.",
+            "look": "Look – про звичку. Since eight: have been looking.",
+            "looked": "Looked лишається в минулому, а ти й досі перед екраном: have been looking.",
+            "was looking": "Was лишається в минулому, а ти й досі перед екраном: have been looking.",
+            "have been look": "Після been дієслово з -ing: looking."
+          }
+        },
+        {
+          "id": "n1-h3-3",
+          "type": "fill",
+          "topic": "present-perfect-continuous",
+          "text": "You look awful. How long ___ this headache?",
+          "hint": "you / have",
+          "answers": [
+            "have you had"
+          ],
+          "why": "Біль є тепер, від якогось часу. Have тут «мати», тож без -ing: have you had.",
+          "wrong": {
+            "have you been having": "Відрізок правильний, але have у значенні «мати» тут без -ing: have you had.",
+            "do you have": "Do you have – лише «тепер». Скільки вже – have you had.",
+            "did you have": "Did – про біль, який минув. Голова болить і досі: have you had.",
+            "are you having": "Скільки вже – have you had.",
+            "you have had": "У питанні have стоїть перед you: have you had."
+          }
+        },
+        {
+          "id": "n1-h3-4",
+          "type": "fix",
+          "topic": "present-perfect-continuous",
+          "text": "It's snowing since Friday.",
+          "answers": [
+            "It has been snowing since Friday."
+          ],
+          "why": "Від п'ятниці й досі: has been snowing.",
+          "wrong": {
+            "It has snowed since Friday": "Так кажуть, коли сніг відтоді падав раз чи кілька. Він іде й досі: has been snowing.",
+            "It was snowing since Friday": "Was каже, що сніг уже скінчився. Since Friday доходить до сьогодні: has been snowing.",
+            "It has been snow since Friday": "Після been дієслово з -ing: snowing.",
+            "It snows since Friday": "Snows – про звичку. Від п'ятниці й досі: has been snowing."
+          }
+        },
+        {
+          "id": "n1-h3-5",
+          "type": "fix",
+          "topic": "present-perfect-continuous",
+          "text": "We've been knowing Grace for years.",
+          "answers": [
+            "We have known Grace for years."
+          ],
+          "why": "Know – стан, тож без -ing: have known.",
+          "wrong": {
+            "We know Grace for years": "Тепер зникло й have, а воно потрібне для «багато років»: have known.",
+            "We are knowing Grace for years": "Know у часах не вживають з -ing: have known.",
+            "We knew Grace for years": "Knew каже, що знайомство в минулому. Ви знаєте її й досі: have known."
+          }
+        },
+        {
+          "id": "n1-h3-6",
+          "type": "build",
+          "topic": "present-perfect-continuous",
+          "parts": [
+            "a lot",
+            "has been",
+            "lately.",
+            "Dan",
+            "traveling"
+          ],
+          "answers": [
+            "Dan has been traveling a lot lately.",
+            "Lately, Dan has been traveling a lot."
+          ],
+          "why": "Останнім часом – has been traveling. A lot стоїть після дієслова.",
+          "wrong": {
+            "Dan has been a lot traveling lately": "A lot стоїть після дієслова: traveling a lot."
+          }
+        },
+        {
+          "id": "n1-h3-7",
+          "type": "translate",
+          "topic": "present-perfect-continuous",
+          "uk": "Чим ти займаєшся останнім часом?",
+          "answers": [
+            "What have you been doing lately?",
+            "What have you been doing recently?",
+            "What have you been up to lately?",
+            "What have you been up to recently?",
+            "What have you been working on lately?",
+            "What have you been working on recently?",
+            "What have you been busy with lately?",
+            "What have you been up to?",
+            "What have you been doing these days?",
+            "What have you been up to these days?",
+            "What are you up to these days?"
+          ],
+          "why": "Останнім часом, від якогось дня й досі: what have you been doing lately.",
+          "wrong": {
+            "What do you do lately": "What do you do питає про професію. Останнім часом – what have you been doing.",
+            "What do you do recently": "What do you do питає про професію. Останнім часом – what have you been doing.",
+            "What have you been do lately": "Після been дієслово з -ing: doing.",
+            "What have you been do recently": "Після been дієслово з -ing: doing.",
+            "What have you done last time": "Last time – «минулого разу». «Останнім часом» – lately: what have you been doing lately."
+          }
+        },
+        {
+          "id": "n1-h3-8",
+          "type": "translate",
+          "topic": "present-perfect-continuous",
+          "uk": "Наш сусід співає з самого ранку.",
+          "answers": [
+            "Our neighbor has been singing since this morning.",
+            "Our neighbor has been singing since morning.",
+            "Our neighbor has been singing all morning.",
+            "Our neighbor has been singing since early morning.",
+            "Our neighbor has been singing since the morning.",
+            "Our neighbor has been singing since early this morning."
+          ],
+          "why": "Почав зранку й досі співає: has been singing.",
+          "wrong": {
+            "Our neighbor is singing since morning": "Is singing – лише «тепер». Від ранку й досі – has been singing.",
+            "Our neighbor is singing since this morning": "Is singing – лише «тепер». Від ранку й досі – has been singing.",
+            "Our neighbor sings since morning": "Sings – про звичку. Від ранку й досі – has been singing.",
+            "Our neighbor sings since this morning": "Sings – про звичку. Від ранку й досі – has been singing.",
+            "Our neighbor has been singing from morning": "Час правильний, але «відколи» – since.",
+            "Our neighbor has been singing from this morning": "Час правильний, але «відколи» – since."
+          }
+        },
+        {
+          "id": "n1-h3-9",
+          "type": "translate",
+          "topic": "present-perfect-continuous",
+          "uk": "Вона читає цю книжку з січня й прочитала лише сорок сторінок.",
+          "answers": [
+            "She has been reading this book since January, and she has only read forty pages.",
+            "She has been reading this book since January, and she has read only forty pages.",
+            "She has been reading this book since January, and has only read forty pages.",
+            "She has been reading this book since January, and has read only forty pages.",
+            "She has been reading this book since January, but she has only read forty pages.",
+            "She has been reading this book since January, but she has read only forty pages.",
+            "She has been reading this book since January, but has only read forty pages.",
+            "She has been reading this book since January, but has read only forty pages.",
+            "She has been reading this book since January, and she has only read 40 pages.",
+            "She has been reading this book since January, and she has read only 40 pages.",
+            "She has been reading this book since January, and has only read 40 pages.",
+            "She has been reading this book since January, and has read only 40 pages.",
+            "She has been reading this book since January, but she has only read 40 pages.",
+            "She has been reading this book since January, but she has read only 40 pages.",
+            "She has been reading this book since January, but has only read 40 pages.",
+            "She has been reading this book since January, but has read only 40 pages."
+          ],
+          "why": "Заняття – has been reading. Скільки готово – has read.",
+          "wrong": {
+            "She is reading this book since January, and she has only read forty pages": "Друга частина правильна. У першій від січня й досі: has been reading.",
+            "She is reading this book since January, and she has read only forty pages": "Друга частина правильна. У першій від січня й досі: has been reading.",
+            "She is reading this book since January, but she has only read forty pages": "Друга частина правильна. У першій від січня й досі: has been reading.",
+            "She is reading this book since January, but she has read only forty pages": "Друга частина правильна. У першій від січня й досі: has been reading.",
+            "She is reading this book since January, and she has only read 40 pages": "Друга частина правильна. У першій від січня й досі: has been reading.",
+            "She is reading this book since January, and she has read only 40 pages": "Друга частина правильна. У першій від січня й досі: has been reading.",
+            "She is reading this book since January, but she has only read 40 pages": "Друга частина правильна. У першій від січня й досі: has been reading.",
+            "She is reading this book since January, but she has read only 40 pages": "Друга частина правильна. У першій від січня й досі: has been reading.",
+            "She reads this book since January, and she has only read forty pages": "Друга частина правильна. У першій від січня й досі: has been reading.",
+            "She reads this book since January, and she has read only forty pages": "Друга частина правильна. У першій від січня й досі: has been reading.",
+            "She reads this book since January, but she has only read forty pages": "Друга частина правильна. У першій від січня й досі: has been reading.",
+            "She reads this book since January, but she has read only forty pages": "Друга частина правильна. У першій від січня й досі: has been reading.",
+            "She reads this book since January, and she has only read 40 pages": "Друга частина правильна. У першій від січня й досі: has been reading.",
+            "She reads this book since January, and she has read only 40 pages": "Друга частина правильна. У першій від січня й досі: has been reading.",
+            "She reads this book since January, but she has only read 40 pages": "Друга частина правильна. У першій від січня й досі: has been reading.",
+            "She reads this book since January, but she has read only 40 pages": "Друга частина правильна. У першій від січня й досі: has been reading.",
+            "She has been reading this book since January, and she has only been reading forty pages": "Перша частина правильна. У другій результат, число сторінок: has only read.",
+            "She has been reading this book since January, but she has only been reading forty pages": "Перша частина правильна. У другій результат, число сторінок: has only read.",
+            "She has been reading this book since January, and she has only been reading 40 pages": "Перша частина правильна. У другій результат, число сторінок: has only read.",
+            "She has been reading this book since January, but she has only been reading 40 pages": "Перша частина правильна. У другій результат, число сторінок: has only read.",
+            "She has read this book since January, and she has only read forty pages": "Has read this book – уже прочитала всю. Вона ще читає: has been reading.",
+            "She has read this book since January, but she has only read forty pages": "Has read this book – уже прочитала всю. Вона ще читає: has been reading.",
+            "She has read this book since January, and she has only read 40 pages": "Has read this book – уже прочитала всю. Вона ще читає: has been reading.",
+            "She has read this book since January, but she has only read 40 pages": "Has read this book – уже прочитала всю. Вона ще читає: has been reading."
+          }
+        },
+        {
+          "id": "n1-h3-10",
+          "type": "translate",
+          "topic": "present-perfect-continuous",
+          "uk": "Ден живе в нас, відколи втратив роботу.",
+          "answers": [
+            "Dan has been living with us since he lost his job.",
+            "Dan has been living at our place since he lost his job.",
+            "Dan has been staying with us since he lost his job.",
+            "Dan has been staying at our place since he lost his job.",
+            "Dan has lived with us since he lost his job.",
+            "Dan has lived at our place since he lost his job.",
+            "Dan has stayed with us since he lost his job.",
+            "Dan has stayed at our place since he lost his job."
+          ],
+          "why": "Живе й досі – has been living. Втратив тоді – lost. Чия робота, англійською кажуть: his job.",
+          "wrong": {
+            "Dan lives with us since he lost his job": "Lives – без «відколи». Від якогось дня й досі – has been living.",
+            "Dan lives at our place since he lost his job": "Lives – без «відколи». Від якогось дня й досі – has been living.",
+            "Dan stays with us since he lost his job": "Lives – без «відколи». Від якогось дня й досі – has been living.",
+            "Dan stays at our place since he lost his job": "Lives – без «відколи». Від якогось дня й досі – has been living.",
+            "Dan is living with us since he lost his job": "Is living – лише «тепер». Від якогось дня й досі – has been living.",
+            "Dan is living at our place since he lost his job": "Is living – лише «тепер». Від якогось дня й досі – has been living.",
+            "Dan is staying with us since he lost his job": "Is living – лише «тепер». Від якогось дня й досі – has been living.",
+            "Dan is staying at our place since he lost his job": "Is living – лише «тепер». Від якогось дня й досі – has been living.",
+            "Dan has been living with us since he lost job": "Часи правильні. Чия робота, англійською кажуть завжди: his job.",
+            "Dan has been living at our place since he lost job": "Часи правильні. Чия робота, англійською кажуть завжди: his job.",
+            "Dan has been staying with us since he lost job": "Часи правильні. Чия робота, англійською кажуть завжди: his job.",
+            "Dan has been staying at our place since he lost job": "Часи правильні. Чия робота, англійською кажуть завжди: his job."
+          }
+        }
+      ],
+      "words": [
+        {
+          "id": "n1-l3-01",
+          "en": "What have you been up to?",
+          "uk": "Що в тебе нового? Чим займаєшся?",
+          "gap": "Long time no see! [What have you been up to]?",
+          "gapUk": "Сто років не бачилися! Що в тебе нового?"
+        },
+        {
+          "id": "n1-l3-02",
+          "en": "catch up",
+          "uk": "розповісти одне одному новини",
+          "gap": "Let's have lunch and [catch up].",
+          "gapUk": "Пообідаймо разом і розкажімо одне одному новини."
+        },
+        {
+          "id": "n1-l3-03",
+          "en": "take up",
+          "uk": "почати займатися (спортом, хобі)",
+          "gap": "My dad [took up] tennis at sixty.",
+          "gapUk": "Тато почав грати в теніс у шістдесят."
+        },
+        {
+          "id": "n1-l3-04",
+          "en": "get in shape",
+          "uk": "привести себе у форму",
+          "gap": "I walk to work because I want to [get in shape].",
+          "gapUk": "Я ходжу на роботу пішки, бо хочу привести себе у форму."
+        },
+        {
+          "id": "n1-l3-05",
+          "en": "get the hang of",
+          "uk": "розібратися, набити руку",
+          "gap": "It took me a week to [get the hang of] this app.",
+          "gapUk": "Щоб розібратися з цією програмою, мені знадобився тиждень."
+        },
+        {
+          "id": "n1-l3-06",
+          "en": "on my own",
+          "uk": "самотужки, без допомоги",
+          "gap": "Nobody helped me. I did it [on my own].",
+          "gapUk": "Ніхто мені не допомагав. Усе самотужки."
+        },
+        {
+          "id": "n1-l3-07",
+          "en": "So far, so good.",
+          "uk": "Поки що все добре.",
+          "gap": "– How's the new job? – [So far, so good].",
+          "gapUk": "– Як нова робота? – Поки що все добре."
+        },
+        {
+          "id": "n1-l3-08",
+          "en": "meet the deadline",
+          "uk": "вкластися в термін",
+          "gap": "We worked all weekend to [meet the deadline].",
+          "gapUk": "Ми працювали всі вихідні, щоб укластися в термін.",
+          "accept": [
+            "make the deadline"
+          ]
+        },
+        {
+          "id": "n1-l3-09",
+          "en": "get back to",
+          "uk": "відповісти комусь пізніше, коли все з'ясуєш",
+          "gap": "Let me check and [get back to] you tomorrow.",
+          "gapUk": "Я перевірю й дам вам відповідь завтра."
+        },
+        {
+          "id": "n1-l3-10",
+          "en": "behind schedule",
+          "uk": "з відставанням від графіка",
+          "gap": "We're two days [behind schedule].",
+          "gapUk": "Ми відстаємо від графіка на два дні."
+        }
+      ],
+      "dialogue": {
+        "title": "Куди зник Нік",
+        "lines": [
+          {
+            "who": "Rachel",
+            "en": "Nick! Finally! What have you been up to?",
+            "uk": "Ніку! Нарешті! Що в тебе нового?"
+          },
+          {
+            "who": "Nick",
+            "en": "Hey! I've been working on Grace's website day and night. We're a little behind schedule.",
+            "uk": "Привіт! Я день і ніч працюю над сайтом Грейс. Ми трохи відстаємо від графіка."
+          },
+          {
+            "who": "Rachel",
+            "en": "Are you going to meet the deadline?",
+            "uk": "Ти вкладешся в термін?"
+          },
+          {
+            "who": "Nick",
+            "en": "I hope so. She wants a new logo now, and I have to get back to her tonight.",
+            "uk": "Сподіваюся. Вона тепер хоче новий логотип, і сьогодні ввечері я маю дати їй відповідь."
+          },
+          {
+            "who": "Rachel",
+            "en": "You're out of breath. Have you been running?",
+            "uk": "Ти важко дихаєш. Бігав?"
+          },
+          {
+            "who": "Nick",
+            "en": "Boxing, actually. I took it up last month. I want to get in shape.",
+            "uk": "Узагалі-то боксував. Я почав минулого місяця. Хочу привести себе у форму."
+          },
+          {
+            "who": "Rachel",
+            "en": "You? Boxing? And how is it?",
+            "uk": "Ти? Бокс? І як воно?"
+          },
+          {
+            "who": "Nick",
+            "en": "So far, so good. I've been practicing on my own, and I'm finally getting the hang of it.",
+            "uk": "Поки що все добре. Я тренуюся самотужки й нарешті починаю розуміти, що до чого."
+          },
+          {
+            "who": "Rachel",
+            "en": "On your own? So who have you been fighting?",
+            "uk": "Самотужки? То з ким же ти б'єшся?"
+          },
+          {
+            "who": "Nick",
+            "en": "My couch. Let's catch up on Saturday, and I'll tell you who's winning.",
+            "uk": "З диваном. Побачмося в суботу, і я розповім усі новини й хто перемагає."
+          }
+        ]
+      },
+      "speak": [
+        {
+          "q": "What have you been up to lately?",
+          "sample": "I've been working a lot, and I've been trying to cook at home more. I've made soup three times this week. I haven't been sleeping enough, but I've finally started running again. So far, so good!",
+          "self": [
+            "Чи є have been + -ing там, де мова про заняття?",
+            "Чи є have + третя форма там, де результат або число?"
+          ]
+        },
+        {
+          "q": "What have you been learning? When did you start, and how long have you been doing it? What's still hard?",
+          "sample": "I've been learning to play the guitar for about a year. I took it up because my neighbor plays, and it sounded easy. It isn't! I've learned five songs, but my fingers still hurt. I practice on my own, so I'm slow.",
+          "self": [
+            "Чи сказано have been learning, а не am learning, поруч із for?",
+            "Чи took up та інші події стоять у Past Simple?"
+          ]
+        },
+        {
+          "q": "Tell a friend about your life this past month: what you've been doing, what you've finished, and what went wrong.",
+          "sample": "It's been a crazy month! I've been working on a website for a new client. She's really nice, but she changes her mind every day, so we're behind schedule. I've made four versions of the same page. Last week my laptop died, and I lost two days of work. I got it back, but I was so angry! I've also been looking for a new apartment because my neighbor has been learning the trumpet. I've seen six places so far. One was perfect, but somebody took it an hour before me. And there's good news too: I've taken up swimming. I've been going to the pool twice a week, and I'm finally getting in shape. Oh, and I've read two books! So, what have you been up to?",
+          "self": [
+            "Чи чути різницю: have been doing – заняття, have done – готово?",
+            "Чи історія з last week у Past Simple?"
+          ],
+          "points": [
+            "Чим живеш останній місяць.",
+            "Що вже вдалося закінчити.",
+            "Що пішло не так і чим це скінчилося.",
+            "Що почалося нового.",
+            "Питання до друга наприкінці."
+          ]
+        }
+      ]
+    }
+  ]
+}
