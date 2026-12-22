@@ -327,7 +327,7 @@
       "mistake": {
         "wrong": "Sorry, this seat is my.",
         "right": "Sorry, this seat is {mine}.",
-        "why": "Українською «мій» однакове і в «моє місце», і в «місце моє». Англійською, коли після нього речі немає, потрібне mine."
+        "why": "Українською «моє» однакове і в «моє місце», і в «місце моє». Англійською, коли після нього речі немає, потрібне mine."
       },
       "see": [
         "have",
@@ -480,7 +480,7 @@
       "mistake": {
         "wrong": "In our building is a laundry room.",
         "right": "{There's} a laundry room in our building.",
-        "why": "Українською речення починається з місця: «У нашому будинку є пральня». Англійською спершу there is, а місце йде в кінець."
+        "why": "Українською речення починається з місця: «У нашому будинку є пральня». І there губиться. Англійською there is потрібне завжди, а місце найпростіше поставити в кінець."
       },
       "see": [
         "have",
@@ -553,7 +553,7 @@
       "mistake": {
         "wrong": "I can't talk, I driving.",
         "right": "I can't talk, I{'m} driving.",
-        "why": "Українською «я їду» – це одне дієслово, тому am губиться. Але саме driving ще нічого не каже про час: перед ним завжди am, is або are."
+        "why": "Українською «я їду» – це одне дієслово, тому am губиться. Але саме driving ще нічого не каже про час: для «зараз» перед ним потрібне am, is або are."
       },
       "timeline": {
         "events": [
@@ -1402,8 +1402,8 @@
         }
       ],
       "mistake": {
-        "wrong": "Last summer we were going to the beach every day.",
-        "right": "Last summer we {went} to the beach every day.",
+        "wrong": "When I was a kid, we were going to the beach every weekend.",
+        "right": "When I was a kid, we {went} to the beach every weekend.",
         "why": "«Їздили» звучить довго, і рука тягнеться до -ing. Але те, що повторювалося, – Past Simple."
       },
       "timeline": {
@@ -1669,7 +1669,7 @@
       "mistake": {
         "wrong": "See you in Monday.",
         "right": "See you {on} Monday.",
-        "why": "Українське «в понеділок» тягне за собою in. Але перед днями тижня завжди on."
+        "why": "Українське «в понеділок» тягне за собою in. Але з днями тижня – on. У розмові on часто й пропускають: See you Monday."
       },
       "see": [
         "prepositions-place",
@@ -1911,7 +1911,7 @@
         },
         {
           "en": "I{'m going to} get some milk.",
-          "uk": "Іду купити молока. (Так і планувалося.)"
+          "uk": "Збираюся купити молока. (Вирішено ще до розмови.)"
         }
       ],
       "mistake": {
@@ -2609,7 +2609,8 @@
         "«Набагато» – {much} або {a lot}, а не very: This one is {much} better.",
         "Подвоюємо літеру: big – big{ger}, hot – hot{ter}.",
         "Менше – less: less stressful. Про короткі слова кажуть інакше: not as cheap.",
-        "Після the best місце йде з in: the best pizza {in} town."
+        "Після the best місце йде з in: the best pizza {in} town.",
+        "Виняток – fun: This game is {more fun}."
       ],
       "compare": [
         {
@@ -3748,7 +3749,7 @@
         "Після because – хто й що робить, після because of – лише назва: because of traffic.",
         "У розмові частіше even though або though, ніж although.",
         "Though у кінці – «але ж», «щоправда»: It was expensive. Fun, {though}.",
-        "However – те саме «але», тільки для листів і звітів."
+        "However – «однак» для листів і звітів. Починає нове речення, після нього кома: The room was small. {However}, we liked it."
       ],
       "compare": [
         {
@@ -3949,7 +3950,7 @@
         "if whether",
         "як ввічливо спитати"
       ],
-      "short": "Коли питання сховане у фразі (Do you know…, Could you tell me…), порядок знову звичайний: спершу хто, потім дієслово. Слів do, does, did там немає: Do you know where he {lives}?",
+      "short": "Коли питання сховане у фразі (Do you know…, Could you tell me…), порядок знову звичайний: спершу хто, потім дієслово. Do, does, did із питання зникають: Do you know where he {lives}?",
       "table": {
         "head": [
           "Пряме питання",
@@ -3982,16 +3983,17 @@
         "Відповідь «так» або «ні» – додай {if}: I wonder {if} he knows.",
         "З незнайомими, у готелі, у листах так звучить м'якше. А Do you know…? кажуть і вдома: Do you know where my keys {are}?",
         "Корисні початки: Can you tell me…, Do you remember…, I'm not sure…, I have no idea…",
-        "Наприкінці is не скорочуємо: I don't know where it {is}. А не where it's."
+        "Наприкінці is не скорочуємо: I don't know where it {is}. А не where it's.",
+        "У запереченні do, does, did лишаються: I don't know why she {didn't} call."
       ],
       "compare": [
         {
           "en": "Where{'s} the restroom?",
-          "uk": "Де туалет? (Так питають друга.)"
+          "uk": "Де туалет? (Пряме питання. До незнайомих додай Excuse me.)"
         },
         {
           "en": "Could you tell me where the restroom {is}?",
-          "uk": "Не підкажете, де туалет? (Так питають незнайому людину.)"
+          "uk": "Не підкажете, де туалет? (М'якше й чемніше.)"
         }
       ],
       "mistake": {
@@ -4063,14 +4065,15 @@
       },
       "hints": [
         "Перевірка: можна це зробити, якщо хочеться? Так – {don't have to}. Ні – {can't} або {must not}.",
-        "«Можеш не відповідати» – You {don't have to} answer. А You {can't} answer – «не можеш відповісти».",
+        "«Можеш не відповідати» – You {don't have to} answer. А You {can't} answer – «тобі не можна відповідати» або «не можеш відповісти».",
         "Після he, she, it – {doesn't have to}, у питанні – {Do} I {have to}…?",
-        "Після {shouldn't}, {can't}, {must not} дієслово стоїть без to: You shouldn't {worry}."
+        "Після {shouldn't}, {can't}, {must not} дієслово стоїть без to: You shouldn't {worry}.",
+        "You {shouldn't have gone} – «не варто було йти»: це вже не порада, а жаль чи докір."
       ],
       "compare": [
         {
           "en": "You {don't have to} tell her.",
-          "uk": "Казати їй не обов'язково. (Вирішуй сам.)"
+          "uk": "Казати їй не обов'язково. (Вирішувати тобі.)"
         },
         {
           "en": "You {must not} tell her.",
@@ -4170,7 +4173,7 @@
       "mistake": {
         "wrong": "The life is too short for bad coffee.",
         "right": "{Life} is too short for bad coffee.",
-        "why": "Про життя загалом кажуть без артикля. The було б про конкретне життя: the life of my grandfather."
+        "why": "Про життя загалом кажуть без артикля. The було б про конкретне життя: the life I have now."
       },
       "see": [
         "articles",
@@ -4258,7 +4261,8 @@
         "Без артикля – коли важить справа, а не місце: {in bed} – спить, {at school} – учиться.",
         "Про саме місце чи меблі – з the: The cat is on {the bed}.",
         "«На тиждень, на годину» – просто a: once {a} month. Слова «на» тут немає.",
-        "Про хворого американці кажуть in {the} hospital, британці – in hospital."
+        "Про хворого американці кажуть in {the} hospital, британці – in hospital.",
+        "Play {the} guitar і play guitar – обидва правильні."
       ],
       "compare": [
         {
@@ -4273,7 +4277,7 @@
       "mistake": {
         "wrong": "We go to mountains every summer.",
         "right": "We go to {the} mountains every summer.",
-        "why": "Здається, що гори тут «якісь». Але це готовий вираз: гори, море й пляж, куди їздять відпочивати, завжди з the."
+        "why": "Здається, що гори тут «якісь». Але це готовий вираз: гори, океан і пляж як місце відпочинку – з the: the mountains, the ocean, the beach."
       },
       "see": [
         "articles",
@@ -4581,7 +4585,7 @@
       "base": "ring",
       "past": "rang",
       "third": "rung",
-      "uk": "дзвеніти"
+      "uk": "дзвонити (про телефон, дзвінок)"
     },
     {
       "base": "run",
@@ -4783,7 +4787,7 @@
         {
           "use": "between – між двома",
           "en": "Our place is between the bank and the gym.",
-          "uk": "Наш будинок між банком і спортзалом."
+          "uk": "Ми живемо між банком і спортзалом."
         },
         {
           "use": "behind – за, позаду",
@@ -4893,7 +4897,7 @@
         {
           "use": "out of – зсередини",
           "en": "Get your hands out of my popcorn!",
-          "uk": "Прибери руки від мого попкорну!"
+          "uk": "Ану витягни руки з мого попкорну!"
         },
         {
           "use": "onto – на поверхню",
