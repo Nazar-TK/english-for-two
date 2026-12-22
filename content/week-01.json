@@ -618,6 +618,128 @@
           }
         },
         {
+          "id": "w1-p1-13",
+          "type": "choose",
+          "topic": "be",
+          "ask": "Це питання чи розповідь?",
+          "text": "Are you new here?",
+          "options": [
+            "Питають, чи ти тут недавно.",
+            "Кажуть, що ти тут недавно."
+          ],
+          "answers": [
+            "Питають, чи ти тут недавно."
+          ],
+          "why": "Are стоїть першим, тому це питання. Розповідь була б you are new here.",
+          "wrong": {
+            "Кажуть, що ти тут недавно.": "Українською питання видно лише з інтонації. Англійською – з порядку: are перед you."
+          }
+        },
+        {
+          "id": "w1-p1-14",
+          "type": "fill",
+          "topic": "be",
+          "text": "My apartment ___ on the third floor.",
+          "answers": [
+            "is",
+            "is located"
+          ],
+          "why": "Квартира одна, тобто it, тому is.",
+          "wrong": {
+            "are": "Are – для кількох. Квартира одна: is.",
+            "am": "Am – лише з I. Квартира – it: is."
+          }
+        },
+        {
+          "id": "w1-p1-15",
+          "type": "fill",
+          "topic": "be",
+          "text": "Theo and I ___ friends from college.",
+          "answers": [
+            "are"
+          ],
+          "why": "Тео і я – це we, тому are.",
+          "wrong": {
+            "am": "Перед пропуском стоїть I, але друзів двоє: Theo and I – це we, тому are.",
+            "is": "Is – для одного. Тео і я – це we: are."
+          }
+        },
+        {
+          "id": "w1-p1-16",
+          "type": "fill",
+          "topic": "be",
+          "text": "Josh ___ at home. He is at work.",
+          "hint": "not",
+          "answers": [
+            "is not"
+          ],
+          "why": "Джош – he, тому is, а «не» – not: isn't.",
+          "wrong": {
+            "not": "Not саме не працює, бракує is: isn't.",
+            "aren't": "Aren't – для кількох. Джош один: isn't."
+          }
+        },
+        {
+          "id": "w1-p1-17",
+          "type": "fix",
+          "topic": "be",
+          "text": "I'm is new here.",
+          "answers": [
+            "I am new here."
+          ],
+          "why": "I'm – це вже I am. Друге is зайве.",
+          "wrong": {
+            "I is new here.": "Is – для he, she, it. З I – am: I'm new here."
+          }
+        },
+        {
+          "id": "w1-p1-18",
+          "type": "fix",
+          "topic": "be",
+          "text": "Josh and Maya is neighbors.",
+          "answers": [
+            "Josh and Maya are neighbors."
+          ],
+          "why": "Джош і Мая – двоє, тобто they, тому are.",
+          "wrong": {
+            "Josh and Maya is neighbor.": "Сусідів двоє, тож і neighbors, і are: Josh and Maya are neighbors."
+          }
+        },
+        {
+          "id": "w1-p1-19",
+          "type": "build",
+          "topic": "be",
+          "parts": [
+            "your",
+            "Where",
+            "from?",
+            "is",
+            "sister"
+          ],
+          "answers": [
+            "Where is your sister from?"
+          ],
+          "why": "У питанні is стоїть перед тим, про кого питаємо: is your sister.",
+          "wrong": {
+            "Where your sister is from?": "Українською питаємо інтонацією. Англійською is стає перед your sister: Where is your sister from?"
+          }
+        },
+        {
+          "id": "w1-p1-20",
+          "type": "translate",
+          "topic": "be",
+          "uk": "Ми не сусіди, ми просто друзі.",
+          "answers": [
+            "We are not neighbors, we are just friends.",
+            "We are not neighbors, just friends."
+          ],
+          "why": "Ми – we, тому are, а «не» – aren't.",
+          "wrong": {
+            "We not neighbors, we're just friends.": "Not саме не працює, бракує are: we aren't neighbors.",
+            "We are not neighbors, we just friends.": "Перша частина правильна. У другій теж потрібне «є»: we're just friends."
+          }
+        },
+        {
           "id": "w1-p1-9",
           "type": "fix",
           "topic": "be",
@@ -783,6 +905,69 @@
             "Theo is not home. He is on work.": "Is на місці. Але «на роботі» – at work, запам'ятай цілою фразою.",
             "Theo is not at home. He at work.": "Друге речення теж потребує «є»: He is at work.",
             "Theo is not home. He at work.": "Друге речення теж потребує «є»: He is at work."
+          }
+        },
+        {
+          "id": "w1-p1-21",
+          "type": "choose",
+          "topic": "be",
+          "text": "___ Olivia and Theo at the party?",
+          "options": [
+            "Is",
+            "Are",
+            "Am"
+          ],
+          "answers": [
+            "Are"
+          ],
+          "why": "Питаємо про двох: Olivia and Theo – це they, тому Are.",
+          "wrong": {
+            "Is": "Перше ім'я – Olivia, але питаємо про двох: Are.",
+            "Am": "Am – лише з I."
+          }
+        },
+        {
+          "id": "w1-p1-22",
+          "type": "fill",
+          "topic": "be",
+          "text": "___ your apartment big? – No, it's small.",
+          "answers": [
+            "Is"
+          ],
+          "why": "Квартира одна, тобто it, тому Is, і воно стоїть першим.",
+          "wrong": {
+            "Are": "Квартира одна: Is.",
+            "Am": "Am – лише з I. Квартира – it: Is."
+          }
+        },
+        {
+          "id": "w1-p1-23",
+          "type": "fix",
+          "topic": "be",
+          "text": "My brother not married.",
+          "answers": [
+            "My brother is not married."
+          ],
+          "why": "Брат – he: is not, коротко isn't.",
+          "wrong": {
+            "My brother not is married.": "Is стоїть перед not: isn't married.",
+            "My brother aren't married.": "Брат один: isn't."
+          }
+        },
+        {
+          "id": "w1-p1-24",
+          "type": "translate",
+          "topic": "be",
+          "uk": "Ти вдома? – Ні, я на роботі.",
+          "answers": [
+            "Are you at home? – No, I am at work.",
+            "Are you home? – No, I am at work."
+          ],
+          "why": "У питанні are стає першим. У відповіді I – am.",
+          "wrong": {
+            "You are at home? – No, I'm at work.": "Українською питаємо інтонацією. Англійською be стає першим: Are you at home?",
+            "You at home? – No, I'm at work.": "Бракує are, і воно стає першим: Are you at home?",
+            "Are you at home? – No, I at work.": "Питання правильне. У відповіді бракує am: I'm at work."
           }
         }
       ],
@@ -1216,6 +1401,105 @@
       "lesson": 2,
       "topic": "present-simple",
       "title": "Present Simple",
+      "recap": [
+        {
+          "id": "w1-rc2-1",
+          "type": "fill",
+          "topic": "be",
+          "text": "Josh and Theo ___ best friends.",
+          "answers": [
+            "are"
+          ],
+          "why": "Їх двоє, тобто they, тому are.",
+          "wrong": {
+            "is": "Is – для одного. Джош і Тео – they: are."
+          }
+        },
+        {
+          "id": "w1-rc2-2",
+          "type": "fill",
+          "topic": "be",
+          "text": "I ___ bad with names, sorry!",
+          "answers": [
+            "am"
+          ],
+          "why": "З I завжди am.",
+          "wrong": {
+            "is": "Is – для he, she, it. З I – am.",
+            "are": "Are – для we, you, they. З I – am."
+          }
+        },
+        {
+          "id": "w1-rc2-3",
+          "type": "fill",
+          "topic": "be",
+          "text": "___ Olivia new here?",
+          "answers": [
+            "Is"
+          ],
+          "why": "Олівія – she, тому Is, і в питанні воно стоїть першим.",
+          "wrong": {
+            "Are": "Олівія одна: Is."
+          }
+        },
+        {
+          "id": "w1-rc2-4",
+          "type": "fix",
+          "topic": "be",
+          "text": "Maya not at home.",
+          "answers": [
+            "Maya is not at home."
+          ],
+          "why": "Мая – she: is not, коротко isn't.",
+          "wrong": {
+            "Maya not is at home.": "Is стоїть перед not: isn't."
+          }
+        },
+        {
+          "id": "w1-rc2-5",
+          "type": "build",
+          "topic": "be",
+          "parts": [
+            "party?",
+            "Where",
+            "the",
+            "is"
+          ],
+          "answers": [
+            "Where is the party?"
+          ],
+          "why": "У питанні is стоїть перед the party.",
+          "wrong": {
+            "Where the party is?": "Is ставимо перед the party: Where is the party?"
+          }
+        },
+        {
+          "id": "w1-rc2-6",
+          "type": "translate",
+          "topic": "be",
+          "uk": "Моєму братові 30, і він не одружений.",
+          "answers": [
+            "My brother is 30, and he is not married.",
+            "My brother is 30 and is not married.",
+            "My brother is 30, but he is not married.",
+            "My brother is thirty, and he is not married.",
+            "My brother is thirty and is not married.",
+            "My brother is thirty, but he is not married.",
+            "My brother is 30 years old, and he is not married.",
+            "My brother is 30 years old and is not married.",
+            "My brother is 30 years old, but he is not married.",
+            "My brother is thirty years old, and he is not married.",
+            "My brother is thirty years old and is not married.",
+            "My brother is thirty years old, but he is not married."
+          ],
+          "why": "Вік – це be: he is 30. Не одружений – he isn't married.",
+          "wrong": {
+            "My brother has 30, and he isn't married.": "Українською «має років», а англійською вік – це be: My brother is 30.",
+            "My brother 30, and he isn't married.": "Бракує is: My brother is 30.",
+            "My brother is 30, and he not married.": "Вік правильно. Not саме не працює: he isn't married."
+          }
+        }
+      ],
       "check": [
         {
           "id": "w1-c2-1",
@@ -1610,6 +1894,136 @@
           }
         },
         {
+          "id": "w1-p2-13",
+          "type": "choose",
+          "topic": "present-simple",
+          "ask": "Що це означає?",
+          "text": "Theo and Maya keep in touch.",
+          "options": [
+            "Вони підтримують зв'язок, так у них заведено.",
+            "Вони саме зараз переписуються."
+          ],
+          "answers": [
+            "Вони підтримують зв'язок, так у них заведено."
+          ],
+          "why": "Keep без am, is, are – це про те, як буває зазвичай.",
+          "wrong": {
+            "Вони саме зараз переписуються.": "Про цю хвилину речення не каже. Present Simple – про те, як буває зазвичай."
+          }
+        },
+        {
+          "id": "w1-p2-14",
+          "type": "fill",
+          "topic": "present-simple",
+          "text": "Maya ___ from home on Mondays.",
+          "hint": "work",
+          "answers": [
+            "works"
+          ],
+          "why": "Мая – she, тому works.",
+          "wrong": {
+            "work": "Мая – she, тому потрібне -s: works.",
+            "is work": "Is зайве: дієслово вже є. Потрібне закінчення: works.",
+            "is working": "Is working звучить як тимчасово, на якийсь час. Про звичний розклад – works."
+          }
+        },
+        {
+          "id": "w1-p2-15",
+          "type": "fill",
+          "topic": "present-simple",
+          "text": "Theo and Josh ___ along really well.",
+          "hint": "get",
+          "answers": [
+            "get"
+          ],
+          "why": "Тео й Джош – двоє, тобто they, тому без -s.",
+          "wrong": {
+            "gets": "Перед пропуском стоїть Josh, але ладнають двоє: they get.",
+            "are get": "Get – уже дієслово, are зайве."
+          }
+        },
+        {
+          "id": "w1-p2-16",
+          "type": "fill",
+          "topic": "present-simple",
+          "text": "My roommate ___ a coffee with me once in a while.",
+          "hint": "grab",
+          "answers": [
+            "grabs"
+          ],
+          "why": "Співмешканець один, тобто he або she, тому grabs.",
+          "wrong": {
+            "grab": "Співмешканець один: потрібне -s, grabs.",
+            "is grab": "Is зайве: дієслово вже є. Потрібне закінчення: grabs."
+          }
+        },
+        {
+          "id": "w1-p2-17",
+          "type": "translate",
+          "topic": "present-simple",
+          "uk": "Мій бос працює з дому. (Так у нього завжди.)",
+          "answers": [
+            "My boss works from home.",
+            "My boss works at home."
+          ],
+          "why": "Бос – he, а це про те, як буває зазвичай: works.",
+          "wrong": {
+            "My boss work from home.": "Бос – he: потрібне -s, works.",
+            "My boss is work from home.": "Is зайве: дієслово вже є. Потрібне закінчення: works.",
+            "My boss is working from home.": "Is working – про «саме зараз». Тут так завжди: works."
+          }
+        },
+        {
+          "id": "w1-p2-18",
+          "type": "fill",
+          "topic": "present-simple",
+          "text": "My boss ___ home at six.",
+          "hint": "go",
+          "answers": [
+            "goes"
+          ],
+          "why": "Бос – одна людина. Go пишеться з -es: goes.",
+          "wrong": {
+            "go": "Бос – he або she: потрібне закінчення, goes.",
+            "gos": "Після o пишемо -es: goes.",
+            "is go": "Is зайве: дієслово вже є. Потрібне закінчення: goes."
+          }
+        },
+        {
+          "id": "w1-p2-19",
+          "type": "fix",
+          "topic": "present-simple",
+          "text": "Maya and Theo has a lot in common.",
+          "answers": [
+            "Maya and Theo have a lot in common."
+          ],
+          "why": "Мая й Тео – двоє, тобто they, тому have.",
+          "wrong": {
+            "Maya and Theo are have a lot in common.": "Have – уже дієслово, are зайве: have a lot in common."
+          }
+        },
+        {
+          "id": "w1-p2-20",
+          "type": "build",
+          "topic": "present-simple",
+          "parts": [
+            "nights.",
+            "sister",
+            "works",
+            "My",
+            "sometimes"
+          ],
+          "answers": [
+            "My sister sometimes works nights.",
+            "Sometimes my sister works nights.",
+            "My sister works nights sometimes."
+          ],
+          "why": "Sometimes зазвичай стоїть перед дієсловом. А works – з -s, бо sister – це she.",
+          "wrong": {
+            "My sister sometimes work nights.": "Сестра – she: works."
+          }
+        },
+        {
           "id": "w1-p2-9",
           "type": "fix",
           "topic": "be",
@@ -1688,6 +2102,70 @@
             "I from Canada, and live with my sister.": "Звідки ти – це «є»: I am from Canada.",
             "I from Canada, and live with sister.": "Звідки ти – це «є»: I am from Canada.",
             "I am from Canada, and I live with sister.": "Дієслова правильні. Але чия сестра, англійською кажуть завжди: with my sister."
+          }
+        },
+        {
+          "id": "w1-p2-21",
+          "type": "fill",
+          "topic": "be",
+          "text": "My hometown ___ very quiet.",
+          "answers": [
+            "is"
+          ],
+          "why": "Quiet каже, яке воно, тому потрібне «є». Місто одне: is.",
+          "wrong": {
+            "are": "Місто одне: is."
+          }
+        },
+        {
+          "id": "w1-p2-22",
+          "type": "choose",
+          "topic": "present-simple",
+          "text": "Theo ___ a lot in common with Maya.",
+          "options": [
+            "is",
+            "has",
+            "have"
+          ],
+          "answers": [
+            "has"
+          ],
+          "why": "Have a lot in common – це дієслово have. Тео – he: has.",
+          "wrong": {
+            "is": "Українською «у них багато спільного», але англійською це have: Theo has a lot in common.",
+            "have": "Тео – he: has."
+          }
+        },
+        {
+          "id": "w1-p2-23",
+          "type": "fix",
+          "topic": "be",
+          "text": "Josh's apartment very small, but he loves it.",
+          "answers": [
+            "Josh's apartment is very small, but he loves it."
+          ],
+          "why": "Small каже, яка вона, тому потрібне is. Loves – дія, там «є» не треба.",
+          "wrong": {
+            "Josh's apartment is very small, but he love it.": "Is на місці. Але loves уже було правильне: he loves it.",
+            "Josh's apartment very small, but he is loves it.": "Is потрапило не туди. Loves – дієслово, а «є» бракує після apartment: Josh's apartment is very small."
+          }
+        },
+        {
+          "id": "w1-p2-24",
+          "type": "translate",
+          "topic": "present-simple",
+          "uk": "Мая з Канади, але вона любить Бостон.",
+          "answers": [
+            "Maya is from Canada, but she loves Boston.",
+            "Maya is from Canada, but she likes Boston.",
+            "Maya is from Canada, but loves Boston.",
+            "Maya is from Canada, but likes Boston."
+          ],
+          "why": "Звідки вона – is from. Що любить – loves.",
+          "wrong": {
+            "Maya from Canada, but she loves Boston.": "Звідки вона – це «є»: Maya is from Canada.",
+            "Maya is from Canada, but she love Boston.": "Мая – she: loves.",
+            "Maya is from Canada, but she is love Boston.": "Love – уже дієслово, is зайве: she loves."
           }
         }
       ],
@@ -2119,6 +2597,106 @@
       "lesson": 3,
       "topic": "present-simple-questions",
       "title": "Питання й заперечення з do/does",
+      "recap": [
+        {
+          "id": "w1-rc3-1",
+          "type": "fill",
+          "topic": "present-simple",
+          "text": "Olivia ___ in a hospital.",
+          "hint": "work",
+          "answers": [
+            "works"
+          ],
+          "why": "Олівія – she, тому works.",
+          "wrong": {
+            "work": "Олівія – she: потрібне -s, works.",
+            "is work": "Is зайве: works."
+          }
+        },
+        {
+          "id": "w1-rc3-2",
+          "type": "fill",
+          "topic": "present-simple",
+          "text": "We ___ into each other in the elevator all the time.",
+          "hint": "run",
+          "answers": [
+            "run"
+          ],
+          "why": "We – без -s.",
+          "wrong": {
+            "runs": "Закінчення -s – лише для he, she, it. We: run.",
+            "are run": "Run – уже дієслово, are зайве."
+          }
+        },
+        {
+          "id": "w1-rc3-3",
+          "type": "fill",
+          "topic": "present-simple",
+          "text": "My sister ___ a lot of coffee.",
+          "hint": "drink",
+          "answers": [
+            "drinks"
+          ],
+          "why": "Сестра – she, тому drinks.",
+          "wrong": {
+            "drink": "Сестра – she: drinks.",
+            "is drink": "Is зайве: drinks."
+          }
+        },
+        {
+          "id": "w1-rc3-4",
+          "type": "fix",
+          "topic": "present-simple",
+          "text": "Maya and Josh lives in the same building.",
+          "answers": [
+            "Maya and Josh live in the same building."
+          ],
+          "why": "Мая й Джош – двоє, тобто they, тому без -s.",
+          "wrong": {
+            "Maya and Josh are live in the same building.": "Live – дієслово, are зайве."
+          }
+        },
+        {
+          "id": "w1-rc3-5",
+          "type": "build",
+          "topic": "present-simple",
+          "parts": [
+            "touch.",
+            "keep",
+            "in",
+            "We",
+            "always"
+          ],
+          "answers": [
+            "We always keep in touch."
+          ],
+          "why": "Always стоїть перед дієсловом: always keep.",
+          "wrong": {
+            "We keep always in touch.": "Always стоїть перед дієсловом: we always keep in touch."
+          }
+        },
+        {
+          "id": "w1-rc3-6",
+          "type": "translate",
+          "topic": "present-simple",
+          "uk": "Ми з Тео часто тусуємося.",
+          "answers": [
+            "Theo and I often hang out.",
+            "Theo and I hang out a lot.",
+            "Theo and I hang out often.",
+            "Theo and I often hang out together.",
+            "I often hang out with Theo.",
+            "I hang out with Theo a lot.",
+            "Me and Theo often hang out."
+          ],
+          "why": "«Ми з Тео» англійською – Theo and I, тобто we, тому hang out без -s.",
+          "wrong": {
+            "Theo and I often hangs out.": "Тео і я – це we: hang out без -s.",
+            "Theo and I are often hang out.": "Hang out – дія, are зайве.",
+            "We with Theo often hang out.": "Українське «ми з Тео» англійською – Theo and I."
+          }
+        }
+      ],
       "check": [
         {
           "id": "w1-c3-1",
@@ -2459,6 +3037,130 @@
           }
         },
         {
+          "id": "w1-p3-13",
+          "type": "choose",
+          "topic": "present-simple-questions",
+          "ask": "Що це означає?",
+          "text": "Josh doesn't cook.",
+          "options": [
+            "Джош узагалі не готує.",
+            "Джош саме зараз не готує."
+          ],
+          "answers": [
+            "Джош узагалі не готує."
+          ],
+          "why": "Doesn't cook – про те, як буває зазвичай, а не про цю хвилину.",
+          "wrong": {
+            "Джош саме зараз не готує.": "Про цю хвилину речення не каже. Doesn't cook – так у нього завжди."
+          }
+        },
+        {
+          "id": "w1-p3-14",
+          "type": "fill",
+          "topic": "present-simple-questions",
+          "text": "___ Maya work from home? – Yes, she does.",
+          "answers": [
+            "Does"
+          ],
+          "why": "Мая – she, тому Does.",
+          "wrong": {
+            "Do": "Мая – she: Does.",
+            "Is": "Work – дія, тому питаємо через does: Does Maya work?"
+          }
+        },
+        {
+          "id": "w1-p3-15",
+          "type": "fill",
+          "topic": "present-simple-questions",
+          "text": "Theo ___ eat meat. – Really? How come?",
+          "hint": "not",
+          "answers": [
+            "does not"
+          ],
+          "why": "Тео – he, а eat – дія: doesn't eat.",
+          "wrong": {
+            "don't": "Тео – he: doesn't.",
+            "isn't": "Eat – дія, тому заперечення через does: doesn't eat.",
+            "not": "Not саме не працює, бракує does: doesn't eat."
+          }
+        },
+        {
+          "id": "w1-p3-16",
+          "type": "fill",
+          "topic": "present-simple-questions",
+          "text": "What ___ Josh do for a living?",
+          "answers": [
+            "does"
+          ],
+          "why": "Джош – he, тому does.",
+          "wrong": {
+            "do": "Джош – he: does.",
+            "is": "Do for a living – дія, тому does: What does Josh do?"
+          }
+        },
+        {
+          "id": "w1-p3-17",
+          "type": "fill",
+          "topic": "present-simple-questions",
+          "text": "My roommate and I ___ have a TV.",
+          "hint": "not",
+          "answers": [
+            "do not"
+          ],
+          "why": "Я й співмешканець – це we, тому don't.",
+          "wrong": {
+            "doesn't": "Нас двоє, тобто we: don't.",
+            "aren't": "Have – дієслово, тому заперечення через do: don't have."
+          }
+        },
+        {
+          "id": "w1-p3-18",
+          "type": "fix",
+          "topic": "present-simple-questions",
+          "text": "Josh not like coffee.",
+          "answers": [
+            "Josh does not like coffee."
+          ],
+          "why": "Like – дія, тому «не» – через does: doesn't like.",
+          "wrong": {
+            "Josh don't like coffee.": "Джош – he: doesn't.",
+            "Josh doesn't likes coffee.": "-s уже є в doesn't, тому like без закінчення.",
+            "Josh isn't like coffee.": "Like – дія, тому does: doesn't like. Isn't – коли кажемо, який він чи де він."
+          }
+        },
+        {
+          "id": "w1-p3-19",
+          "type": "fix",
+          "topic": "present-simple-questions",
+          "text": "What kind of music does your sister likes?",
+          "answers": [
+            "What kind of music does your sister like?"
+          ],
+          "why": "-s уже є в does, тому like без закінчення.",
+          "wrong": {
+            "What kind of music do your sister like?": "Does було правильно: sister – she. Змінити треба likes на like."
+          }
+        },
+        {
+          "id": "w1-p3-20",
+          "type": "translate",
+          "topic": "present-simple-questions",
+          "uk": "Що твій брат зазвичай робить на вихідних?",
+          "answers": [
+            "What does your brother usually do on weekends?",
+            "What does your brother usually do on the weekend?",
+            "What does your brother usually do on the weekends?",
+            "What does your brother usually do at weekends?",
+            "What does your brother usually do at the weekend?"
+          ],
+          "why": "Брат – he, тому does, а do після нього – без закінчення.",
+          "wrong": {
+            "What your brother usually does on weekends?": "Українською питаємо інтонацією. Англійською потрібне does перед your brother: What does your brother do?",
+            "What does your brother usually does on weekends?": "Does уже є, тому друге do без -s.",
+            "What do your brother usually do on weekends?": "Брат – he: does."
+          }
+        },
+        {
           "id": "w1-p3-9",
           "type": "fix",
           "topic": "be",
@@ -2546,6 +3248,69 @@
             "My brother love coffee, but he does not drink it in the evening.": "Друга частина правильна. У першій does немає, тому -s лишається на самому дієслові: likes, loves.",
             "My brother likes coffee, but he do not drink it in the evening.": "Брат – he, тому doesn't, а не don't.",
             "My brother loves coffee, but he do not drink it in the evening.": "Брат – he, тому doesn't, а не don't."
+          }
+        },
+        {
+          "id": "w1-p3-21",
+          "type": "choose",
+          "topic": "be",
+          "text": "___ your brother married?",
+          "options": [
+            "Is",
+            "Does",
+            "Do"
+          ],
+          "answers": [
+            "Is"
+          ],
+          "why": "Married каже, який він, а не що робить. Тут be: Is your brother married?",
+          "wrong": {
+            "Does": "Married – це «є», а не дія: Is your brother married?",
+            "Do": "Married – це «є», а не дія. І брат – he: Is."
+          }
+        },
+        {
+          "id": "w1-p3-22",
+          "type": "fill",
+          "topic": "present-simple-questions",
+          "text": "___ your neighbors have a dog?",
+          "answers": [
+            "Do"
+          ],
+          "why": "Have – дія, сусідів кілька, тобто they: Do.",
+          "wrong": {
+            "Are": "Have – дія, тому питаємо через do: Do your neighbors have a dog?",
+            "Does": "Сусідів кілька – they: Do."
+          }
+        },
+        {
+          "id": "w1-p3-23",
+          "type": "fix",
+          "topic": "present-simple-questions",
+          "text": "Josh isn't like cold pizza.",
+          "answers": [
+            "Josh does not like cold pizza."
+          ],
+          "why": "Like – дія, тому заперечення через does: doesn't like. Isn't – коли кажемо, який він чи де він.",
+          "wrong": {
+            "Josh don't like cold pizza.": "Джош – he: doesn't.",
+            "Josh doesn't likes cold pizza.": "-s уже є в doesn't, тому like без закінчення."
+          }
+        },
+        {
+          "id": "w1-p3-24",
+          "type": "translate",
+          "topic": "be",
+          "uk": "Мая не з Бостона, але вона живе тут.",
+          "answers": [
+            "Maya is not from Boston, but she lives here.",
+            "Maya is not from Boston, but lives here."
+          ],
+          "why": "Звідки вона – be: isn't from. Що робить – lives.",
+          "wrong": {
+            "Maya doesn't from Boston, but she lives here.": "Звідки вона – це «є», а не дія: Maya isn't from Boston.",
+            "Maya isn't from Boston, but she live here.": "Мая – she: lives.",
+            "Maya not from Boston, but she lives here.": "Not саме не працює, бракує is: isn't from Boston."
           }
         }
       ],

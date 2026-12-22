@@ -1,0 +1,4063 @@
+{
+  "week": 2,
+  "title": "Сім'я й дім",
+  "voices": {
+    "Olivia": "f",
+    "Maya": "f",
+    "Josh": "m",
+    "Theo": "m"
+  },
+  "basic": [
+    {
+      "id": "w2-b01",
+      "en": "parents",
+      "uk": "батьки",
+      "gap": "My [parents] live in a small town. My mom loves it.",
+      "gapUk": "Мої батьки живуть у маленькому місті. Мама його любить.",
+      "accept": [
+        "folks"
+      ]
+    },
+    {
+      "id": "w2-b02",
+      "en": "grandparents",
+      "uk": "бабуся й дідусь",
+      "gap": "My [grandparents] are 80, and they still dance.",
+      "gapUk": "Моїм бабусі й дідусеві по 80, і вони досі танцюють."
+    },
+    {
+      "id": "w2-b03",
+      "en": "aunt",
+      "uk": "тітка",
+      "gap": "My [aunt] is my mom's sister.",
+      "gapUk": "Моя тітка – мамина сестра.",
+      "accept": [
+        "auntie"
+      ]
+    },
+    {
+      "id": "w2-b04",
+      "en": "uncle",
+      "uk": "дядько",
+      "gap": "My [uncle] is my dad's brother.",
+      "gapUk": "Мій дядько – татів брат."
+    },
+    {
+      "id": "w2-b05",
+      "en": "cousin",
+      "uk": "двоюрідний брат або сестра",
+      "gap": "My [cousin] is my uncle's son.",
+      "gapUk": "Мій двоюрідний брат – син мого дядька."
+    },
+    {
+      "id": "w2-b06",
+      "en": "niece",
+      "uk": "племінниця",
+      "gap": "My sister's daughter is my [niece].",
+      "gapUk": "Донька моєї сестри – моя племінниця."
+    },
+    {
+      "id": "w2-b07",
+      "en": "nephew",
+      "uk": "племінник",
+      "gap": "My sister's son is my [nephew].",
+      "gapUk": "Син моєї сестри – мій племінник."
+    },
+    {
+      "id": "w2-b08",
+      "en": "twins",
+      "uk": "близнюки",
+      "gap": "Anna and her sister are [twins].",
+      "gapUk": "Анна та її сестра – близнючки."
+    },
+    {
+      "id": "w2-b09",
+      "en": "husband",
+      "uk": "чоловік (у шлюбі)",
+      "gap": "Her [husband] cooks every day.",
+      "gapUk": "Її чоловік щодня готує.",
+      "accept": [
+        "hubby"
+      ]
+    },
+    {
+      "id": "w2-b10",
+      "en": "wife",
+      "uk": "дружина",
+      "gap": "His [wife] is a doctor.",
+      "gapUk": "Його дружина – лікарка."
+    },
+    {
+      "id": "w2-b11",
+      "en": "kitchen",
+      "uk": "кухня",
+      "gap": "We always eat in the [kitchen].",
+      "gapUk": "Ми завжди їмо на кухні."
+    },
+    {
+      "id": "w2-b12",
+      "en": "bedroom",
+      "uk": "спальня",
+      "gap": "I sleep in the small [bedroom].",
+      "gapUk": "Я сплю в маленькій спальні."
+    },
+    {
+      "id": "w2-b13",
+      "en": "bathroom",
+      "uk": "ванна, туалет",
+      "gap": "Excuse me, where's the [bathroom]?",
+      "gapUk": "Перепрошую, де туалет?",
+      "accept": [
+        "restroom",
+        "toilet"
+      ]
+    },
+    {
+      "id": "w2-b14",
+      "en": "living room",
+      "uk": "вітальня",
+      "gap": "The TV is in the [living room].",
+      "gapUk": "Телевізор у вітальні."
+    },
+    {
+      "id": "w2-b15",
+      "en": "yard",
+      "uk": "двір",
+      "gap": "The kids play in the [yard].",
+      "gapUk": "Діти граються у дворі.",
+      "accept": [
+        "backyard"
+      ]
+    },
+    {
+      "id": "w2-b16",
+      "en": "couch",
+      "uk": "диван",
+      "gap": "My dog sleeps on the [couch].",
+      "gapUk": "Мій пес спить на дивані.",
+      "accept": [
+        "sofa"
+      ]
+    },
+    {
+      "id": "w2-b17",
+      "en": "closet",
+      "uk": "шафа для одягу, часто вбудована",
+      "gap": "My clothes are in the [closet].",
+      "gapUk": "Мій одяг у шафі.",
+      "accept": [
+        "wardrobe"
+      ]
+    },
+    {
+      "id": "w2-b18",
+      "en": "shelf",
+      "uk": "полиця",
+      "gap": "Your book is on the top [shelf].",
+      "gapUk": "Твоя книжка на верхній полиці."
+    },
+    {
+      "id": "w2-b19",
+      "en": "fridge",
+      "uk": "холодильник",
+      "gap": "The milk is in the [fridge].",
+      "gapUk": "Молоко в холодильнику.",
+      "accept": [
+        "refrigerator"
+      ]
+    },
+    {
+      "id": "w2-b20",
+      "en": "stove",
+      "uk": "плита",
+      "gap": "Be careful, the [stove] is hot.",
+      "gapUk": "Обережно, плита гаряча.",
+      "accept": [
+        "cooker"
+      ]
+    },
+    {
+      "id": "w2-b21",
+      "en": "sink",
+      "uk": "раковина",
+      "gap": "The dirty cups are in the [sink].",
+      "gapUk": "Брудні чашки в раковині."
+    },
+    {
+      "id": "w2-b22",
+      "en": "washing machine",
+      "uk": "пральна машина",
+      "gap": "Our [washing machine] is very loud.",
+      "gapUk": "Наша пральна машина дуже гучна.",
+      "accept": [
+        "washer"
+      ]
+    },
+    {
+      "id": "w2-b23",
+      "en": "blanket",
+      "uk": "ковдра, плед",
+      "gap": "I'm cold. Where's my [blanket]?",
+      "gapUk": "Мені холодно. Де мій плед?"
+    },
+    {
+      "id": "w2-b24",
+      "en": "pillow",
+      "uk": "подушка",
+      "gap": "I always sleep with two [pillows].",
+      "gapUk": "Я завжди сплю з двома подушками."
+    },
+    {
+      "id": "w2-b25",
+      "en": "stairs",
+      "uk": "сходи",
+      "gap": "I usually take the [stairs], not the elevator.",
+      "gapUk": "Я зазвичай іду сходами, а не їду ліфтом."
+    },
+    {
+      "id": "w2-b26",
+      "en": "rent",
+      "uk": "орендна плата",
+      "gap": "I pay [rent] on the first of every month.",
+      "gapUk": "Я плачу за оренду першого числа кожного місяця.",
+      "accept": [
+        "my rent",
+        "the rent"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "lesson": 1,
+      "topic": "possessives-pronouns",
+      "title": "my/mine, me/him",
+      "recap": [
+        {
+          "id": "w2-rc1-1",
+          "type": "fill",
+          "topic": "present-simple-questions",
+          "text": "___ Theo live alone? – No, he lives with a roommate.",
+          "answers": [
+            "Does"
+          ],
+          "why": "Тео – he, а live – дія: Does.",
+          "wrong": {
+            "Do": "Тео – he: Does.",
+            "Is": "Live – дія, тому питаємо через does."
+          }
+        },
+        {
+          "id": "w2-rc1-2",
+          "type": "fill",
+          "topic": "present-simple-questions",
+          "text": "We ___ have plans for Saturday.",
+          "hint": "not",
+          "answers": [
+            "do not"
+          ],
+          "why": "We – do, а «не» – don't.",
+          "wrong": {
+            "does not": "З we потрібне do, а не does: don't.",
+            "are not": "Have – дієслово, тому заперечення через do: don't have."
+          }
+        },
+        {
+          "id": "w2-rc1-3",
+          "type": "fill",
+          "topic": "present-simple-questions",
+          "text": "What ___ your parents do?",
+          "answers": [
+            "do"
+          ],
+          "why": "Батьків двоє, тобто they: do.",
+          "wrong": {
+            "does": "Батьків двоє: do.",
+            "are": "Do тут – «робити», дія. Питаємо через do: What do your parents do?"
+          }
+        },
+        {
+          "id": "w2-rc1-4",
+          "type": "fix",
+          "topic": "present-simple-questions",
+          "text": "Where does your brother works?",
+          "answers": [
+            "Where does your brother work?"
+          ],
+          "why": "-s уже є в does, тому work без закінчення.",
+          "wrong": {
+            "Where do your brother work?": "Does було правильно: brother – he. Змінити треба works на work."
+          }
+        },
+        {
+          "id": "w2-rc1-5",
+          "type": "build",
+          "topic": "present-simple-questions",
+          "parts": [
+            "each other?",
+            "do",
+            "How",
+            "know",
+            "you two"
+          ],
+          "answers": [
+            "How do you two know each other?"
+          ],
+          "why": "How, далі do, потім хто – you two, і дієслово know.",
+          "wrong": {
+            "How you two do know each other?": "Do стоїть одразу після How: How do you two know each other?"
+          }
+        },
+        {
+          "id": "w2-rc1-6",
+          "type": "translate",
+          "topic": "present-simple-questions",
+          "uk": "Мій сусід не говорить англійською.",
+          "answers": [
+            "My neighbor does not speak English."
+          ],
+          "why": "Сусід – he, тому doesn't, а speak без -s.",
+          "wrong": {
+            "My neighbor do not speak English.": "Сусід – he: doesn't.",
+            "My neighbor does not speaks English.": "-s уже є в doesn't: speak.",
+            "My neighbor is not speak English.": "Speak – дія, тому заперечення через does: doesn't speak."
+          }
+        }
+      ],
+      "check": [
+        {
+          "id": "w2-c1-1",
+          "type": "translate",
+          "topic": "possessives-pronouns",
+          "uk": "Ця чашка моя.",
+          "answers": [
+            "This cup is mine.",
+            "This mug is mine.",
+            "This is my cup.",
+            "This is my mug."
+          ],
+          "why": "Після «моя» речі вже немає, тому mine. Можна й інакше: This is my cup.",
+          "wrong": {
+            "This cup is my.": "My живе лише перед річчю: my cup. Коли речі після нього немає, потрібне mine.",
+            "This mug is my.": "My живе лише перед річчю: my cup. Коли речі після нього немає, потрібне mine.",
+            "This cup mine.": "Mine правильно, але бракує «є»: This cup is mine.",
+            "This mug mine.": "Mine правильно, але бракує «є»: This cup is mine.",
+            "This cup is me.": "Вийшло «ця чашка – це я». «Моя» без речі – mine.",
+            "This mug is me.": "Вийшло «ця чашка – це я». «Моя» без речі – mine."
+          }
+        },
+        {
+          "id": "w2-c1-2",
+          "type": "choose",
+          "topic": "possessives-pronouns",
+          "text": "Maya's brother lives in Canada. She misses ___ a lot.",
+          "options": [
+            "his",
+            "him",
+            "he"
+          ],
+          "answers": [
+            "him"
+          ],
+          "why": "Сумує за ким? За ним – him. Після дієслова he стає him.",
+          "wrong": {
+            "he": "He – той, хто сам щось робить. А тут сумують за ним: him.",
+            "his": "His – «його» про річ: his car. Тут «його» – людина: him."
+          }
+        },
+        {
+          "id": "w2-c1-3",
+          "type": "fix",
+          "topic": "possessives-pronouns",
+          "text": "My parents love they dog.",
+          "answers": [
+            "My parents love their dog."
+          ],
+          "why": "Чий пес? Їхній – their. Воно стоїть перед річчю, як my.",
+          "wrong": {
+            "My parents love them dog.": "Them – «їх, їм»: I love them. Чий пес – their dog.",
+            "My parents love theirs dog.": "Theirs стоїть саме, без речі. Перед dog потрібне their.",
+            "My parents love there dog.": "Звучить однаково, але there – «там». «Їхній» пишеться their."
+          }
+        }
+      ],
+      "rule": [
+        {
+          "title": "Навіщо: сказати, чиє це",
+          "text": [
+            "Слово «чий» стоїть перед річчю чи людиною: {my} keys, {your} phone, {his} drums, {her} dog, {our} building, {their} kitchen. Воно не міняється: і «моя чашка», і «мої ключі» – {my}.",
+            "Українською ми часто мовчимо, чиє це: «мию руки», «живу з сестрою». Англійською кажуть завжди: I wash {my} hands."
+          ],
+          "examples": [
+            {
+              "en": "{My} phone is always dead.",
+              "uk": "Мій телефон завжди розряджений."
+            },
+            {
+              "en": "Josh lives near {his} parents.",
+              "uk": "Джош живе біля батьків. (своїх)"
+            },
+            {
+              "en": "{Our} neighbors are very quiet.",
+              "uk": "Наші сусіди дуже тихі."
+            }
+          ],
+          "question": {
+            "id": "w2-r1-1",
+            "type": "choose",
+            "topic": "possessives-pronouns",
+            "ask": "Чия це сестра?",
+            "text": "Josh knows her sister.",
+            "options": [
+              "Сестра Джоша.",
+              "Сестра Джоша й Маї.",
+              "Сестра якоїсь жінки."
+            ],
+            "answers": [
+              "Сестра якоїсь жінки."
+            ],
+            "why": "Her – «її», тобто сестра іншої жінки. Сестра Джоша була б his sister.",
+            "wrong": {
+              "Сестра Джоша.": "Джош – he, тож його сестра – his sister. Her каже, що власниця – жінка.",
+              "Сестра Джоша й Маї.": "Про двох сказали б their sister. Her – про одну жінку."
+            }
+          }
+        },
+        {
+          "title": "«Свій» буває різний",
+          "text": [
+            "Українське «свій» – одне на всіх. Англійською дивись, хто власник: I love {my} job. He loves {his} job. She loves {her} job. They love {their} job."
+          ],
+          "examples": [
+            {
+              "en": "Maya walks {her} dog at six.",
+              "uk": "Мая вигулює свого пса о шостій."
+            },
+            {
+              "en": "We love {our} building.",
+              "uk": "Ми любимо свій будинок."
+            }
+          ],
+          "question": {
+            "id": "w2-r1-2",
+            "type": "choose",
+            "topic": "possessives-pronouns",
+            "text": "Theo and Maya love ___ jobs.",
+            "options": [
+              "they",
+              "their",
+              "his"
+            ],
+            "answers": [
+              "their"
+            ],
+            "why": "Тео й Мая – це they, тож «свої» – their.",
+            "wrong": {
+              "his": "His – лише Теова. А власників двоє: their.",
+              "they": "They – «вони», хто діє. «Свої» – their."
+            }
+          }
+        },
+        {
+          "title": "Речі поруч немає: mine, yours, hers",
+          "text": [
+            "Річ уже названо, і повторювати її не хочеться? Бери слово, яке стоїть саме: This coffee is {mine}. Where is {yours}?",
+            "Майже всі мають {-s}: your{s}, her{s}, our{s}, their{s}. His не міняється, а my стає {mine}."
+          ],
+          "examples": [
+            {
+              "en": "It's not my key. It's {hers}.",
+              "uk": "Це не мій ключ. Це її."
+            },
+            {
+              "en": "Their kitchen is big. {Ours} is tiny.",
+              "uk": "У них кухня велика. Наша крихітна."
+            }
+          ],
+          "question": {
+            "id": "w2-r1-3",
+            "type": "choose",
+            "topic": "possessives-pronouns",
+            "text": "Is this ___? It's not my umbrella.",
+            "options": [
+              "yours",
+              "your",
+              "you"
+            ],
+            "answers": [
+              "yours"
+            ],
+            "why": "Після пропуску речі немає, тож yours.",
+            "wrong": {
+              "your": "Your чекає на річ: your umbrella. Саме стоїть yours.",
+              "you": "You – «ти». «Твоя» без речі – yours."
+            }
+          }
+        },
+        {
+          "title": "Кого, кому, з ким: me, him, them",
+          "text": [
+            "Хто діє, стоїть перед дієсловом: {He} calls. Кого це стосується, – після нього: I call {him}. Після with, for, to, about так само: with {me}, for {them}.",
+            "Пари: I – {me}, he – {him}, she – {her}, we – {us}, they – {them}. You і it не міняються. Про річ теж кажемо: I love this song. I love {it}."
+          ],
+          "examples": [
+            {
+              "en": "My sister calls {me} every day.",
+              "uk": "Сестра дзвонить мені щодня."
+            },
+            {
+              "en": "I work with {them}.",
+              "uk": "Я з ними працюю."
+            },
+            {
+              "en": "He's funny. Everyone likes {him}.",
+              "uk": "Він смішний. Він усім подобається."
+            }
+          ],
+          "question": {
+            "id": "w2-r1-4",
+            "type": "choose",
+            "topic": "possessives-pronouns",
+            "text": "Olivia is great. I really like ___.",
+            "options": [
+              "she",
+              "hers",
+              "her"
+            ],
+            "answers": [
+              "her"
+            ],
+            "why": "Подобається хто? Вона, але вона після дієслова: her.",
+            "wrong": {
+              "she": "She стоїть перед дієсловом: She is great. Після like – her.",
+              "hers": "Hers – «її» про річ: the bag is hers. Про людину – her."
+            }
+          }
+        },
+        {
+          "title": "Чия? Maya's",
+          "text": [
+            "До імені чи слова додаємо {'s}: Maya{'s} dog, my sister{'s} car. Не так, як «пес Маї»: спершу чий, потім що.",
+            "Якщо людей кілька й слово вже має -s, вистачить апострофа: my parents{'} house."
+          ],
+          "examples": [
+            {
+              "en": "Josh{'s} drums are very loud.",
+              "uk": "Барабани Джоша дуже гучні."
+            },
+            {
+              "en": "My neighbor{'s} cat loves me.",
+              "uk": "Кіт мого сусіда мене любить."
+            }
+          ],
+          "question": {
+            "id": "w2-r1-5",
+            "type": "choose",
+            "topic": "possessives-pronouns",
+            "ask": "У кого червона машина?",
+            "text": "My brother's friend has a red car.",
+            "options": [
+              "У мого друга.",
+              "У друга мого брата.",
+              "У мого брата."
+            ],
+            "answers": [
+              "У друга мого брата."
+            ],
+            "why": "My brother's friend – друг мого брата. Головне слово останнє: friend.",
+            "wrong": {
+              "У мого брата.": "Brother's – лише чий друг. А машина в того, хто названий останнім: friend.",
+              "У мого друга.": "Друг не мій, а братів: my brother's friend."
+            }
+          }
+        }
+      ],
+      "practice": [
+        {
+          "id": "w2-p1-1",
+          "type": "choose",
+          "topic": "possessives-pronouns",
+          "ask": "Коли так питають?",
+          "text": "Is this hers?",
+          "options": [
+            "На фото якась жінка.",
+            "Дзвонить якась жінка.",
+            "На стільці лежить чийсь шарф."
+          ],
+          "answers": [
+            "На стільці лежить чийсь шарф."
+          ],
+          "why": "Hers – «її» про річ. Наприклад, чи це її шарф.",
+          "wrong": {
+            "На фото якась жінка.": "Про саму жінку спитали б Is this her? Hers – про річ, яка їй належить.",
+            "Дзвонить якась жінка.": "Хто дзвонить – Is it her? Hers – про річ."
+          }
+        },
+        {
+          "id": "w2-p1-2",
+          "type": "choose",
+          "topic": "possessives-pronouns",
+          "text": "My sister and I live together. ___ apartment is tiny.",
+          "options": [
+            "Their",
+            "Our",
+            "Us"
+          ],
+          "answers": [
+            "Our"
+          ],
+          "why": "Сестра і я – це ми, тож квартира our.",
+          "wrong": {
+            "Us": "Us – «нас, нам»: call us. Чия квартира – our.",
+            "Their": "Their – їхня, без мене. А тут my sister and I, тобто ми: our."
+          }
+        },
+        {
+          "id": "w2-p1-3",
+          "type": "choose",
+          "topic": "possessives-pronouns",
+          "text": "Josh seems nice, but I don't know ___ very well.",
+          "options": [
+            "him",
+            "he",
+            "his"
+          ],
+          "answers": [
+            "him"
+          ],
+          "why": "Кого не знаю? Його – him.",
+          "wrong": {
+            "he": "He стоїть перед дієсловом. Після know – him.",
+            "his": "His – «його» про річ: his name. Знаю людину – him."
+          }
+        },
+        {
+          "id": "w2-p1-4",
+          "type": "fill",
+          "topic": "possessives-pronouns",
+          "text": "Maya talks to ___ dog all day.",
+          "hint": "she",
+          "answers": [
+            "her"
+          ],
+          "why": "Мая – she, тож її пес – her dog.",
+          "wrong": {
+            "she": "She – «вона», хто діє. Чий пес – her.",
+            "hers": "Hers стоїть саме, без речі. Перед dog – her.",
+            "his": "Пес Маїн, а Мая – she. Тому her."
+          }
+        },
+        {
+          "id": "w2-p1-5",
+          "type": "fill",
+          "topic": "possessives-pronouns",
+          "text": "My grandparents live near us. We visit ___ every Sunday.",
+          "hint": "they",
+          "answers": [
+            "them"
+          ],
+          "why": "Відвідуємо кого? Їх – them.",
+          "wrong": {
+            "they": "They стоїть перед дієсловом. Після visit – them.",
+            "their": "Their чекає на річ: their house. «Їх» – them.",
+            "theirs": "Theirs – «їхнє». Відвідуємо людей: them."
+          }
+        },
+        {
+          "id": "w2-p1-6",
+          "type": "fill",
+          "topic": "possessives-pronouns",
+          "text": "That's not my coat. ___ is black.",
+          "hint": "I",
+          "answers": [
+            "Mine",
+            "My coat"
+          ],
+          "why": "Замість my coat – одне слово: mine.",
+          "wrong": {
+            "my": "My чекає на річ: my coat. Без неї – mine.",
+            "I": "I – «я». «Моє» без речі – mine.",
+            "me": "Me – «мене, мені». «Моє» без речі – mine."
+          }
+        },
+        {
+          "id": "w2-p1-7",
+          "type": "fill",
+          "topic": "possessives-pronouns",
+          "text": "We're new here, but everyone helps ___.",
+          "hint": "we",
+          "answers": [
+            "us"
+          ],
+          "why": "Допомагають кому? Нам – us.",
+          "wrong": {
+            "we": "We стоїть перед дієсловом. Після helps – us.",
+            "our": "Our чекає на річ: our building. «Нам» – us.",
+            "ours": "Ours – «наше». «Нам» – us."
+          }
+        },
+        {
+          "id": "w2-p1-8",
+          "type": "fix",
+          "topic": "possessives-pronouns",
+          "text": "This is my sister Anna. Do you remember she?",
+          "answers": [
+            "This is my sister Anna. Do you remember her?"
+          ],
+          "why": "Пам'ятаєш кого? Її – her. Вона стоїть після дієслова.",
+          "wrong": {
+            "This is my sister Anna. Do you remember hers?": "Hers – про річ, яка їй належить. Саму людину – her.",
+            "This is my sister Anna. Does you remember her?": "Her правильно, а do з you не треба було міняти."
+          }
+        },
+        {
+          "id": "w2-p1-13",
+          "type": "choose",
+          "topic": "possessives-pronouns",
+          "ask": "Кому дзвонить Олівія?",
+          "text": "Olivia calls him every day.",
+          "options": [
+            "Якомусь чоловікові.",
+            "Якійсь жінці.",
+            "Якимось людям."
+          ],
+          "answers": [
+            "Якомусь чоловікові."
+          ],
+          "why": "Him – «його, йому», про чоловіка.",
+          "wrong": {
+            "Якійсь жінці.": "Про жінку було б calls her.",
+            "Якимось людям.": "Про кількох людей було б calls them."
+          }
+        },
+        {
+          "id": "w2-p1-14",
+          "type": "fill",
+          "topic": "possessives-pronouns",
+          "text": "Theo, is this phone ___? – Yes, it's mine, thanks!",
+          "answers": [
+            "yours"
+          ],
+          "why": "Після пропуску речі немає, тому yours.",
+          "wrong": {
+            "your": "Your стоїть перед річчю: your phone. Без речі після – yours.",
+            "you": "You – «ти». Чий – yours."
+          }
+        },
+        {
+          "id": "w2-p1-15",
+          "type": "fill",
+          "topic": "possessives-pronouns",
+          "text": "Maya and Josh are my neighbors. I see ___ every day.",
+          "answers": [
+            "them"
+          ],
+          "why": "Кого бачу – them.",
+          "wrong": {
+            "they": "They – хто робить. Кого бачу – them.",
+            "their": "Their стоїть перед річчю: their dog. Кого – them."
+          }
+        },
+        {
+          "id": "w2-p1-16",
+          "type": "fill",
+          "topic": "possessives-pronouns",
+          "text": "This isn't Josh's key. ___ is on the table.",
+          "answers": [
+            "His",
+            "Josh's",
+            "Mine",
+            "Yours"
+          ],
+          "why": "Чий – his. Він і без речі після лишається his.",
+          "wrong": {
+            "He": "He – хто робить. Чий – his.",
+            "Him": "Him – «його» як у «бачу його». Чий – his."
+          }
+        },
+        {
+          "id": "w2-p1-17",
+          "type": "fill",
+          "topic": "possessives-pronouns",
+          "text": "We're new here, and our neighbors always give ___ a hand.",
+          "answers": [
+            "us",
+            "me"
+          ],
+          "why": "Кому допомагають – us або me.",
+          "wrong": {
+            "we": "We – хто робить. Кому допомагають – us.",
+            "our": "Our стоїть перед річчю: our car. Кому – us."
+          }
+        },
+        {
+          "id": "w2-p1-18",
+          "type": "fix",
+          "topic": "possessives-pronouns",
+          "text": "That stuff belongs to my brother. It's him.",
+          "answers": [
+            "That stuff belongs to my brother. It is his."
+          ],
+          "why": "Чиє – his.",
+          "wrong": {
+            "That stuff belongs to my brother. It's he.": "He – хто робить. Чиє – his."
+          }
+        },
+        {
+          "id": "w2-p1-19",
+          "type": "fix",
+          "topic": "possessives-pronouns",
+          "text": "Is this Maya bag?",
+          "answers": [
+            "Is this Maya's bag?"
+          ],
+          "why": "Чия сумка – Maya's, з апострофом і s.",
+          "wrong": {
+            "Is this Mayas bag?": "Потрібен апостроф: Maya's.",
+            "Is this her Maya bag?": "Чия – одним словом Maya's, без her."
+          }
+        },
+        {
+          "id": "w2-p1-20",
+          "type": "translate",
+          "topic": "possessives-pronouns",
+          "uk": "Ця кімната не моя, а її.",
+          "answers": [
+            "This room is not mine, it is hers.",
+            "This is not my room, it is hers.",
+            "This is not my room, it is her room.",
+            "This room is not mine, it is her room.",
+            "This room is hers, not mine."
+          ],
+          "why": "Без речі після – mine і hers.",
+          "wrong": {
+            "This room is not my, it is her.": "Без речі після – mine і hers: This room isn't mine, it's hers.",
+            "This room is not mine, it is her.": "Mine правильно. «Її» без речі після – hers."
+          }
+        },
+        {
+          "id": "w2-p1-9",
+          "type": "fix",
+          "topic": "present-simple",
+          "text": "Theo love his job, and his friends love him.",
+          "answers": [
+            "Theo loves his job, and his friends love him."
+          ],
+          "why": "Тео – he, тому loves. Друзів кілька, у них love без -s.",
+          "wrong": {
+            "Theo loves his job, and his friends loves him.": "Перше loves правильне. Друге – ні: друзів кілька, тож love.",
+            "Theo love his job, and his friends loves him.": "-s потрібне там, де один: Theo loves. Друзів кілька: love.",
+            "Theo love him job, and his friends love him.": "His job було правильно. Бракує -s: Theo loves."
+          }
+        },
+        {
+          "id": "w2-p1-10",
+          "type": "build",
+          "topic": "possessives-pronouns",
+          "parts": [
+            "is not",
+            "This",
+            "mine.",
+            "jacket"
+          ],
+          "answers": [
+            "This jacket is not mine."
+          ],
+          "why": "Mine стоїть саме, у кінці, без речі після нього.",
+          "wrong": {
+            "This is not mine jacket.": "Mine перед річчю не стоїть: там my. А тут усі слова є, якщо почати з This jacket."
+          }
+        },
+        {
+          "id": "w2-p1-11",
+          "type": "translate",
+          "topic": "present-simple-questions",
+          "uk": "Твоя сестра знає мого брата?",
+          "answers": [
+            "Does your sister know my brother?"
+          ],
+          "why": "Сестра – she, тож does, а далі know без -s. Твоя – your, мого – my.",
+          "wrong": {
+            "Do your sister know my brother?": "Сестра – she, тож питаємо з does.",
+            "Does your sister knows my brother?": "-s уже є в does. Далі просто know.",
+            "Is your sister know my brother?": "Know – дієслово, воно питає з does, а не з is.",
+            "Does yours sister know my brother?": "Перед sister потрібне your, без -s.",
+            "Does your sister know mine brother?": "Перед brother потрібне my. Mine стоїть саме.",
+            "Does your sister know me brother?": "Чий брат – my. Me – «мене, мені»."
+          }
+        },
+        {
+          "id": "w2-p1-12",
+          "type": "translate",
+          "topic": "possessives-pronouns",
+          "uk": "Ця куртка не моя. Вона Теова.",
+          "answers": [
+            "This jacket is not mine. It is Theo's.",
+            "This coat is not mine. It is Theo's.",
+            "This is not my jacket. It is Theo's.",
+            "This is not my coat. It is Theo's."
+          ],
+          "why": "Без речі – mine, а Теова – Theo's. Про куртку кажемо it, а не she.",
+          "wrong": {
+            "This jacket is not my. It is Theo's.": "Речі після «моя» немає, тож mine. Друге речення правильне.",
+            "This coat is not my. It is Theo's.": "Речі після «моя» немає, тож mine. Друге речення правильне.",
+            "This jacket is not mine. She is Theo's.": "Mine правильно. Але куртка – річ, а про річ кажуть it, навіть якщо українською «вона».",
+            "This coat is not mine. She is Theo's.": "Mine правильно. Але куртка – річ, а про річ кажуть it, навіть якщо українською «вона».",
+            "This jacket is not mine. It is Theo.": "Вийшло «це Тео». Щоб сказати, чия вона, додай 's: Theo's.",
+            "This coat is not mine. It is Theo.": "Вийшло «це Тео». Щоб сказати, чия вона, додай 's: Theo's.",
+            "This jacket is not my. She is Theo's.": "Дві правки: без речі – mine, а про куртку – it.",
+            "This coat is not my. She is Theo's.": "Дві правки: без речі – mine, а про куртку – it."
+          }
+        },
+        {
+          "id": "w2-p1-21",
+          "type": "choose",
+          "topic": "present-simple-questions",
+          "text": "___ your parents live near you?",
+          "options": [
+            "Do",
+            "Are",
+            "Does"
+          ],
+          "answers": [
+            "Do"
+          ],
+          "why": "Live – дія, батьків двоє: Do.",
+          "wrong": {
+            "Are": "Live – дія: Do your parents live…?",
+            "Does": "Батьків двоє – they: Do."
+          }
+        },
+        {
+          "id": "w2-p1-22",
+          "type": "fill",
+          "topic": "present-simple",
+          "text": "My cousin ___ after his dad: he's very quiet.",
+          "hint": "take",
+          "answers": [
+            "takes"
+          ],
+          "why": "Кузен – he, тому takes.",
+          "wrong": {
+            "take": "Кузен – he: takes.",
+            "is take": "Is зайве: takes."
+          }
+        },
+        {
+          "id": "w2-p1-23",
+          "type": "fix",
+          "topic": "present-simple",
+          "text": "Olivia borrow my stuff all the time.",
+          "answers": [
+            "Olivia borrows my stuff all the time."
+          ],
+          "why": "Олівія – she: borrows.",
+          "wrong": {
+            "Olivia is borrow my stuff all the time.": "Is зайве: дієслово вже є. Потрібне закінчення: borrows."
+          }
+        },
+        {
+          "id": "w2-p1-24",
+          "type": "translate",
+          "topic": "present-simple-questions",
+          "uk": "Твій брат схожий на тебе зовні?",
+          "answers": [
+            "Does your brother look like you?"
+          ],
+          "why": "Look like – дія, брат – he: Does your brother look like you?",
+          "wrong": {
+            "Is your brother look like you?": "Look like – дія, тому does: Does your brother look like you?",
+            "Does your brother looks like you?": "-s уже є в does: look like."
+          }
+        }
+      ],
+      "hard": [
+        {
+          "id": "w2-h1-1",
+          "type": "choose",
+          "topic": "possessives-pronouns",
+          "text": "My boss and ___ wife have four kids.",
+          "options": [
+            "him",
+            "he",
+            "his"
+          ],
+          "answers": [
+            "his"
+          ],
+          "why": "Чия дружина? Його – his.",
+          "wrong": {
+            "him": "Him – «його, йому» після дієслова: I know him. Чия дружина – his.",
+            "he": "He – «він». Чия дружина – his."
+          }
+        },
+        {
+          "id": "w2-h1-2",
+          "type": "choose",
+          "topic": "possessives-pronouns",
+          "text": "Their apartment is on the fifth floor. ___ is on the sixth.",
+          "options": [
+            "Us",
+            "Ours",
+            "Our"
+          ],
+          "answers": [
+            "Ours"
+          ],
+          "why": "Замість our apartment – одне слово: ours.",
+          "wrong": {
+            "Our": "Our чекає на річ: our apartment. Тут речі немає: ours.",
+            "Us": "Us – «нас, нам». «Наша» без речі – ours."
+          }
+        },
+        {
+          "id": "w2-h1-3",
+          "type": "fill",
+          "topic": "possessives-pronouns",
+          "text": "These aren't Olivia's glasses. ___ are red.",
+          "hint": "she",
+          "answers": [
+            "Hers",
+            "Her glasses"
+          ],
+          "why": "Замість her glasses – одне слово: hers.",
+          "wrong": {
+            "her": "Her чекає на річ: her glasses. Без неї – hers.",
+            "she": "She – «вона». «Її» без речі – hers.",
+            "her's": "Апострофа тут немає: hers."
+          }
+        },
+        {
+          "id": "w2-h1-4",
+          "type": "fill",
+          "topic": "possessives-pronouns",
+          "text": "My neighbors are great, but ___ dog is very loud.",
+          "hint": "they",
+          "answers": [
+            "their"
+          ],
+          "why": "Чий пес? Їхній – their.",
+          "wrong": {
+            "they": "They – «вони». Чий пес – their.",
+            "them": "Them – «їх, їм». Чий пес – their.",
+            "theirs": "Theirs стоїть саме. Перед dog – their.",
+            "there": "Звучить однаково, але there – «там». «Їхній» – their.",
+            "they're": "They're – це they are. «Їхній» – their."
+          }
+        },
+        {
+          "id": "w2-h1-5",
+          "type": "fix",
+          "topic": "possessives-pronouns",
+          "text": "My friend car is always dirty.",
+          "answers": [
+            "My friend's car is always dirty.",
+            "My friends' car is always dirty."
+          ],
+          "why": "Чия машина? Friend's – з 's.",
+          "wrong": {
+            "My car friend is always dirty.": "Спершу чий, потім що. І 's: my friend's car.",
+            "The car my friend is always dirty.": "Англійською спершу чий: my friend's car.",
+            "My friends car is always dirty.": "Бракує апострофа. Один друг: friend's. Кілька: friends'."
+          }
+        },
+        {
+          "id": "w2-h1-6",
+          "type": "fix",
+          "topic": "possessives-pronouns",
+          "text": "He lives with yours parents.",
+          "answers": [
+            "He lives with your parents."
+          ],
+          "why": "Перед parents – your. Yours стоїть саме.",
+          "wrong": {
+            "He lives with you parents.": "You – «ти». Чиї батьки – your.",
+            "He live with your parents.": "Your правильно, а lives було на місці: після he – -s.",
+            "He lives with his parents.": "Так теж кажуть, але зміст інший. Yours тут – «твої»: your parents."
+          }
+        },
+        {
+          "id": "w2-h1-7",
+          "type": "build",
+          "topic": "possessives-pronouns",
+          "parts": [
+            "but",
+            "know us.",
+            "We know",
+            "they do not",
+            "them,"
+          ],
+          "answers": [
+            "We know them, but they do not know us.",
+            "They do not know us, but we know them."
+          ],
+          "why": "Хто – перед дієсловом: we, they. Кого – після: them, us.",
+          "wrong": {}
+        },
+        {
+          "id": "w2-h1-8",
+          "type": "translate",
+          "topic": "possessives-pronouns",
+          "uk": "Я люблю своїх сусідів, але вони не люблять мої барабани.",
+          "answers": [
+            "I love my neighbors, but they do not like my drums.",
+            "I love my neighbors, but they do not love my drums.",
+            "I love my neighbours, but they do not like my drums.",
+            "I love my neighbours, but they do not love my drums.",
+            "I like my neighbors, but they do not like my drums.",
+            "I like my neighbors, but they do not love my drums.",
+            "I like my neighbours, but they do not like my drums.",
+            "I like my neighbours, but they do not love my drums."
+          ],
+          "why": "Хто любить? Я, тож «своїх» – my. «Мої» перед річчю – теж my.",
+          "wrong": {
+            "I love mine neighbors, but they do not like my drums.": "Перед neighbors потрібне my. Mine стоїть саме.",
+            "I love mine neighbors, but they do not love my drums.": "Перед neighbors потрібне my. Mine стоїть саме.",
+            "I love mine neighbours, but they do not like my drums.": "Перед neighbors потрібне my. Mine стоїть саме.",
+            "I love mine neighbours, but they do not love my drums.": "Перед neighbors потрібне my. Mine стоїть саме.",
+            "I like mine neighbors, but they do not like my drums.": "Перед neighbors потрібне my. Mine стоїть саме.",
+            "I like mine neighbors, but they do not love my drums.": "Перед neighbors потрібне my. Mine стоїть саме.",
+            "I like mine neighbours, but they do not like my drums.": "Перед neighbors потрібне my. Mine стоїть саме.",
+            "I like mine neighbours, but they do not love my drums.": "Перед neighbors потрібне my. Mine стоїть саме.",
+            "I love my neighbors, but they do not like mine drums.": "Перша частина правильна. У другій перед drums потрібне my.",
+            "I love my neighbors, but they do not love mine drums.": "Перша частина правильна. У другій перед drums потрібне my.",
+            "I love my neighbours, but they do not like mine drums.": "Перша частина правильна. У другій перед drums потрібне my.",
+            "I love my neighbours, but they do not love mine drums.": "Перша частина правильна. У другій перед drums потрібне my.",
+            "I like my neighbors, but they do not like mine drums.": "Перша частина правильна. У другій перед drums потрібне my.",
+            "I like my neighbors, but they do not love mine drums.": "Перша частина правильна. У другій перед drums потрібне my.",
+            "I like my neighbours, but they do not like mine drums.": "Перша частина правильна. У другій перед drums потрібне my.",
+            "I like my neighbours, but they do not love mine drums.": "Перша частина правильна. У другій перед drums потрібне my.",
+            "I love my neighbors, but them do not like my drums.": "Хто не любить? Вони – they. Them стоїть після дієслова.",
+            "I love my neighbors, but them do not love my drums.": "Хто не любить? Вони – they. Them стоїть після дієслова.",
+            "I love my neighbours, but them do not like my drums.": "Хто не любить? Вони – they. Them стоїть після дієслова.",
+            "I love my neighbours, but them do not love my drums.": "Хто не любить? Вони – they. Them стоїть після дієслова.",
+            "I like my neighbors, but them do not like my drums.": "Хто не любить? Вони – they. Them стоїть після дієслова.",
+            "I like my neighbors, but them do not love my drums.": "Хто не любить? Вони – they. Them стоїть після дієслова.",
+            "I like my neighbours, but them do not like my drums.": "Хто не любить? Вони – they. Them стоїть після дієслова.",
+            "I like my neighbours, but them do not love my drums.": "Хто не любить? Вони – they. Them стоїть після дієслова.",
+            "I love my neighbors, but they does not like my drums.": "My правильно. Але they бере do: they do not like.",
+            "I love my neighbors, but they does not love my drums.": "My правильно. Але they бере do: they do not like.",
+            "I love my neighbours, but they does not like my drums.": "My правильно. Але they бере do: they do not like.",
+            "I love my neighbours, but they does not love my drums.": "My правильно. Але they бере do: they do not like.",
+            "I like my neighbors, but they does not like my drums.": "My правильно. Але they бере do: they do not like.",
+            "I like my neighbors, but they does not love my drums.": "My правильно. Але they бере do: they do not like.",
+            "I like my neighbours, but they does not like my drums.": "My правильно. Але they бере do: they do not like.",
+            "I like my neighbours, but they does not love my drums.": "My правильно. Але they бере do: they do not like.",
+            "I love their neighbors, but they do not like my drums.": "«Своїх» – чиїх? Моїх, бо люблю я: my neighbors.",
+            "I love their neighbors, but they do not love my drums.": "«Своїх» – чиїх? Моїх, бо люблю я: my neighbors.",
+            "I love their neighbours, but they do not like my drums.": "«Своїх» – чиїх? Моїх, бо люблю я: my neighbors.",
+            "I love their neighbours, but they do not love my drums.": "«Своїх» – чиїх? Моїх, бо люблю я: my neighbors.",
+            "I like their neighbors, but they do not like my drums.": "«Своїх» – чиїх? Моїх, бо люблю я: my neighbors.",
+            "I like their neighbors, but they do not love my drums.": "«Своїх» – чиїх? Моїх, бо люблю я: my neighbors.",
+            "I like their neighbours, but they do not like my drums.": "«Своїх» – чиїх? Моїх, бо люблю я: my neighbors.",
+            "I like their neighbours, but they do not love my drums.": "«Своїх» – чиїх? Моїх, бо люблю я: my neighbors."
+          }
+        },
+        {
+          "id": "w2-h1-9",
+          "type": "translate",
+          "topic": "possessives-pronouns",
+          "uk": "Її брат працює з моїм.",
+          "answers": [
+            "Her brother works with mine.",
+            "Her brother works with my brother."
+          ],
+          "why": "Перед brother – her. «З моїм» без слова «брат» – mine.",
+          "wrong": {
+            "Her brother works with my.": "My чекає на річ чи людину. Без неї – mine.",
+            "Hers brother works with mine.": "Перед brother потрібне her. Hers стоїть саме.",
+            "Hers brother works with my brother.": "Перед brother потрібне her. Hers стоїть саме.",
+            "She brother works with mine.": "She – «вона». Чий брат – her.",
+            "She brother works with my brother.": "She – «вона». Чий брат – her.",
+            "Her brother work with mine.": "Чиє – правильно. Але брат – he, тож works.",
+            "Her brother work with my brother.": "Чиє – правильно. Але брат – he, тож works.",
+            "Her brother works with me.": "With me – «зі мною». «З моїм» – with mine."
+          }
+        },
+        {
+          "id": "w2-h1-10",
+          "type": "translate",
+          "topic": "possessives-pronouns",
+          "uk": "Ми бачимо їх щоп'ятниці, але не знаємо їхніх дітей.",
+          "answers": [
+            "We see them every Friday, but we do not know their kids.",
+            "We see them every Friday, but we do not know their children.",
+            "We see them every Friday but do not know their kids.",
+            "We see them every Friday but do not know their children.",
+            "Every Friday we see them, but we do not know their kids.",
+            "Every Friday we see them, but we do not know their children.",
+            "We see them on Fridays, but we do not know their kids.",
+            "We see them on Fridays, but we do not know their children."
+          ],
+          "why": "Бачимо їх – them. Чиїх дітей – their.",
+          "wrong": {
+            "We see they every Friday, but we do not know their kids.": "Після see – them. They стоїть перед дієсловом.",
+            "We see they every Friday, but we do not know their children.": "Після see – them. They стоїть перед дієсловом.",
+            "We see them every Friday, but we do not know them kids.": "Перше them правильне. А чиї діти – their.",
+            "We see them every Friday, but we do not know them children.": "Перше them правильне. А чиї діти – their.",
+            "We see them every Friday, but we do not know theirs kids.": "Перед kids потрібне their. Theirs стоїть саме.",
+            "We see them every Friday, but we do not know theirs children.": "Перед kids потрібне their. Theirs стоїть саме.",
+            "We see their every Friday, but we do not know their kids.": "Друге their правильне. А бачимо їх – them.",
+            "We see their every Friday, but we do not know their children.": "Друге their правильне. А бачимо їх – them.",
+            "We see them every Friday, but we do not know they kids.": "Чиї діти? Їхні – their.",
+            "We see them every Friday, but we do not know they children.": "Чиї діти? Їхні – their."
+          }
+        }
+      ],
+      "words": [
+        {
+          "id": "w2-l1-01",
+          "en": "stuff",
+          "uk": "речі, манатки",
+          "gap": "Please don't touch my [stuff]!",
+          "gapUk": "Не чіпай моїх речей, будь ласка!",
+          "accept": [
+            "things"
+          ]
+        },
+        {
+          "id": "w2-l1-02",
+          "en": "belong to",
+          "uk": "належати",
+          "gap": "This guitar [belongs to] Josh.",
+          "gapUk": "Ця гітара належить Джошу."
+        },
+        {
+          "id": "w2-l1-03",
+          "en": "borrow",
+          "uk": "позичати в когось, брати на час",
+          "gap": "My sister always [borrows] my clothes.",
+          "gapUk": "Сестра завжди бере поносити мій одяг."
+        },
+        {
+          "id": "w2-l1-04",
+          "en": "give back",
+          "uk": "повертати, віддавати",
+          "gap": "He takes my books and never [gives them back].",
+          "gapUk": "Він бере мої книжки й ніколи їх не повертає."
+        },
+        {
+          "id": "w2-l1-05",
+          "en": "take after",
+          "uk": "вдатися в когось із рідних",
+          "gap": "I [take after] my mom. We both talk a lot.",
+          "gapUk": "Я вдалася в маму. Ми обидві багато говоримо."
+        },
+        {
+          "id": "w2-l1-06",
+          "en": "look like",
+          "uk": "бути схожим на когось зовні",
+          "gap": "Olivia has brown eyes, and her dad does too. She really [looks like] him.",
+          "gapUk": "В Олівії карі очі, і в її тата теж. Вона справді на нього схожа."
+        },
+        {
+          "id": "w2-l1-07",
+          "en": "give someone a hand",
+          "uk": "допомогти комусь",
+          "gap": "This box is heavy. Please [give me a hand].",
+          "gapUk": "Ця коробка важка. Допоможи мені, будь ласка.",
+          "accept": [
+            "give me a hand with it",
+            "help me"
+          ]
+        },
+        {
+          "id": "w2-l1-08",
+          "en": "throw away",
+          "uk": "викидати",
+          "gap": "Don't [throw away] these photos!",
+          "gapUk": "Не викидай цих фотографій!",
+          "accept": [
+            "throw out"
+          ]
+        },
+        {
+          "id": "w2-l1-09",
+          "en": "by the way",
+          "uk": "до речі",
+          "gap": "[By the way], is this phone yours?",
+          "gapUk": "До речі, цей телефон твій?"
+        },
+        {
+          "id": "w2-l1-10",
+          "en": "Here you go.",
+          "uk": "Ось, тримай.",
+          "gap": "– My keys, please. – [Here you go].",
+          "gapUk": "– Мої ключі, будь ласка. – Ось, тримай.",
+          "accept": [
+            "here you are"
+          ]
+        }
+      ],
+      "dialogue": {
+        "title": "Чиє це?",
+        "lines": [
+          {
+            "who": "Olivia",
+            "en": "This is the last box. Give me a hand, please.",
+            "uk": "Це остання коробка. Допоможи мені, будь ласка."
+          },
+          {
+            "who": "Maya",
+            "en": "Sure. Wait, this isn't my stuff. This sweater is yours!",
+            "uk": "Звісно. Чекай, це не мої речі. Цей светр твій!"
+          },
+          {
+            "who": "Olivia",
+            "en": "I know, but you always borrow it. And you never give it back.",
+            "uk": "Знаю, але ти завжди його береш. І ніколи не повертаєш."
+          },
+          {
+            "who": "Maya",
+            "en": "Sorry! Oh, look at this photo. It's Dad! You really look like him.",
+            "uk": "Вибач! О, глянь на це фото. Це тато! Ти справді на нього схожа."
+          },
+          {
+            "who": "Olivia",
+            "en": "And you take after Mom. You both talk all day, and you never throw away your old things.",
+            "uk": "А ти вдалася в маму. Ви обидві цілий день говорите й ніколи не викидаєте старих речей."
+          },
+          {
+            "who": "Maya",
+            "en": "That's not true! By the way, do these drumsticks belong to you?",
+            "uk": "Неправда! До речі, ці барабанні палички належать тобі?"
+          },
+          {
+            "who": "Olivia",
+            "en": "No, they aren't mine. I think they're Josh's.",
+            "uk": "Ні, вони не мої. Мабуть, вони Джошеві."
+          },
+          {
+            "who": "Josh",
+            "en": "Hi! Sorry, but your dog has my drumsticks again.",
+            "uk": "Привіт! Вибачте, але мої палички знову у вашого пса."
+          },
+          {
+            "who": "Maya",
+            "en": "Here you go, Josh. I'm so sorry!",
+            "uk": "Ось, тримай, Джоше. Вибач, будь ласка!"
+          },
+          {
+            "who": "Olivia",
+            "en": "Smart dog. No drumsticks, no drums.",
+            "uk": "Розумний пес. Немає паличок – немає барабанів."
+          }
+        ]
+      },
+      "speak": [
+        {
+          "q": "Who do you look like in your family? And who do you take after?",
+          "sample": "I look like my dad. His eyes are brown, and mine are brown too. But I take after my mom. She loves people, and people love her. We both talk to everyone on the bus.",
+          "self": [
+            "Чи стоїть my, his, her перед річчю, а mine, hers – без неї?",
+            "Чи після дієслова him, her, them, а не he, she, they?"
+          ]
+        },
+        {
+          "q": "Tell me about your best friend. What do you like about him or her?",
+          "sample": "My best friend is Ira. I love her because she is honest and funny. Her jokes are terrible, but I laugh every time. She lives near me, so I see her every week. Her cat knows me too.",
+          "self": [
+            "Чи не переплуталися his і her?",
+            "Чи після with, for, about стоїть me, him, her, them?"
+          ]
+        },
+        {
+          "q": "What do your friends or family always borrow from you? Do they give it back?",
+          "sample": "My brother always borrows my charger. He says his is broken. Then he forgets it at work, and I call him ten times. My friends have my books, and I have theirs, so that's fair.",
+          "self": [
+            "Чи сказано, чиє це: my, his, their?",
+            "Чи є -s після he та she: borrows, forgets?"
+          ]
+        }
+      ]
+    },
+    {
+      "lesson": 2,
+      "topic": "have",
+      "title": "have",
+      "recap": [
+        {
+          "id": "w2-rc2-1",
+          "type": "fill",
+          "topic": "possessives-pronouns",
+          "text": "This is Olivia's stuff. Please give it back to ___.",
+          "answers": [
+            "her"
+          ],
+          "why": "Кому віддати – her.",
+          "wrong": {
+            "she": "She – хто робить. Кому – her.",
+            "hers": "Hers – «її» без речі. Кому віддати – her."
+          }
+        },
+        {
+          "id": "w2-rc2-2",
+          "type": "fill",
+          "topic": "possessives-pronouns",
+          "text": "Theo, is this coat ___ or mine?",
+          "answers": [
+            "yours"
+          ],
+          "why": "Після нього речі немає, тому yours.",
+          "wrong": {
+            "your": "Your стоїть перед річчю. Без речі – yours."
+          }
+        },
+        {
+          "id": "w2-rc2-3",
+          "type": "fill",
+          "topic": "possessives-pronouns",
+          "text": "My parents and I live here. This is ___ house.",
+          "answers": [
+            "our",
+            "my"
+          ],
+          "why": "Батьки і я – це ми: our house.",
+          "wrong": {
+            "their": "Без мене було б their. Тут ми: our.",
+            "ours": "Ours – без речі після. Перед house – our."
+          }
+        },
+        {
+          "id": "w2-rc2-4",
+          "type": "fix",
+          "topic": "possessives-pronouns",
+          "text": "Josh lives with he parents.",
+          "answers": [
+            "Josh lives with his parents."
+          ],
+          "why": "Чиї батьки – his.",
+          "wrong": {
+            "Josh lives with him parents.": "Him – «його» як у «бачу його». Чиї батьки – his."
+          }
+        },
+        {
+          "id": "w2-rc2-5",
+          "type": "build",
+          "topic": "possessives-pronouns",
+          "parts": [
+            "to",
+            "keys",
+            "me.",
+            "These",
+            "belong"
+          ],
+          "answers": [
+            "These keys belong to me."
+          ],
+          "why": "Після to – me.",
+          "wrong": {
+            "These keys belong me to.": "To стоїть перед me: belong to me."
+          }
+        },
+        {
+          "id": "w2-rc2-6",
+          "type": "translate",
+          "topic": "possessives-pronouns",
+          "uk": "Мая знає мене, але я не знаю її.",
+          "answers": [
+            "Maya knows me, but I do not know her."
+          ],
+          "why": "Кого – me і her.",
+          "wrong": {
+            "Maya knows me, but I do not know she.": "She – хто робить. Кого знаю – her.",
+            "Maya knows my, but I do not know her.": "My стоїть перед річчю. Кого – me."
+          }
+        }
+      ],
+      "check": [
+        {
+          "id": "w2-c2-1",
+          "type": "translate",
+          "topic": "have",
+          "uk": "У мого брата є пес і дві кішки.",
+          "answers": [
+            "My brother has a dog and two cats.",
+            "My brother has a dog and 2 cats.",
+            "My brother has one dog and two cats.",
+            "My brother has one dog and 2 cats."
+          ],
+          "why": "«У брата є» – brother has. Брат один, тому has.",
+          "wrong": {
+            "My brother have a dog and two cats.": "Брат – he, тож has.",
+            "My brother have a dog and 2 cats.": "Брат – he, тож has.",
+            "My brother have one dog and two cats.": "Брат – he, тож has.",
+            "My brother have one dog and 2 cats.": "Брат – he, тож has.",
+            "My brother have dog and two cats.": "Брат – he, тож has.",
+            "My brother have dog and 2 cats.": "Брат – he, тож has.",
+            "My brother is a dog and two cats.": "Вийшло «мій брат – це пес». «У нього є» – has.",
+            "My brother is a dog and 2 cats.": "Вийшло «мій брат – це пес». «У нього є» – has.",
+            "My brother is one dog and two cats.": "Вийшло «мій брат – це пес». «У нього є» – has.",
+            "My brother is one dog and 2 cats.": "Вийшло «мій брат – це пес». «У нього є» – has.",
+            "My brother is dog and two cats.": "Вийшло «мій брат – це пес». «У нього є» – has.",
+            "My brother is dog and 2 cats.": "Вийшло «мій брат – це пес». «У нього є» – has.",
+            "My brother is have a dog and two cats.": "Have – уже дієслово, is зайве: has.",
+            "My brother is have a dog and 2 cats.": "Have – уже дієслово, is зайве: has.",
+            "My brother is have one dog and two cats.": "Have – уже дієслово, is зайве: has.",
+            "My brother is have one dog and 2 cats.": "Have – уже дієслово, is зайве: has.",
+            "My brother is have dog and two cats.": "Have – уже дієслово, is зайве: has.",
+            "My brother is have dog and 2 cats.": "Have – уже дієслово, is зайве: has.",
+            "At my brother is a dog and two cats.": "Англійською брат сам «має» собаку: My brother has.",
+            "At my brother is a dog and 2 cats.": "Англійською брат сам «має» собаку: My brother has.",
+            "At my brother is one dog and two cats.": "Англійською брат сам «має» собаку: My brother has.",
+            "At my brother is one dog and 2 cats.": "Англійською брат сам «має» собаку: My brother has.",
+            "At my brother is dog and two cats.": "Англійською брат сам «має» собаку: My brother has.",
+            "At my brother is dog and 2 cats.": "Англійською брат сам «має» собаку: My brother has."
+          }
+        },
+        {
+          "id": "w2-c2-2",
+          "type": "choose",
+          "topic": "have",
+          "text": "My parents ___ a TV.",
+          "options": [
+            "have not",
+            "don't have",
+            "aren't have"
+          ],
+          "answers": [
+            "don't have"
+          ],
+          "why": "Have – звичайне дієслово, тож «не мають» – don't have.",
+          "wrong": {
+            "aren't have": "Aren't – для «є». Have – дієслово, йому потрібне don't.",
+            "have not": "Українською «не мають», але have просить допомоги: don't have."
+          }
+        },
+        {
+          "id": "w2-c2-3",
+          "type": "fix",
+          "topic": "have",
+          "text": "My daughter has five years.",
+          "answers": [
+            "My daughter is five.",
+            "My daughter is 5.",
+            "My daughter is five years old.",
+            "My daughter is 5 years old."
+          ],
+          "why": "Про вік англійською кажуть «є»: she is five.",
+          "wrong": {
+            "My daughter has five years old.": "Вік – це is, а не has: She is five years old.",
+            "My daughter has 5 years old.": "Вік – це is, а не has: She is five years old.",
+            "My daughter have five years.": "Справа не в закінченні: про вік кажуть is, а не has.",
+            "My daughter have 5 years.": "Справа не в закінченні: про вік кажуть is, а не has.",
+            "My daughter is five years.": "Is правильно. Далі або просто five, або повністю: five years old.",
+            "My daughter is 5 years.": "Is правильно. Далі або просто five, або повністю: five years old."
+          }
+        }
+      ],
+      "rule": [
+        {
+          "title": "Навіщо: «у мене є»",
+          "text": [
+            "Українською річ «є в мене». Англійською я її «маю»: I {have} a car. Починай із людини, а не з «у».",
+            "Have – це і речі, і рідні, і питання, і плани: I {have} a question. We {have} plans."
+          ],
+          "examples": [
+            {
+              "en": "I {have} two sisters.",
+              "uk": "У мене дві сестри."
+            },
+            {
+              "en": "We {have} a small yard.",
+              "uk": "У нас невеликий двір."
+            }
+          ],
+          "question": {
+            "id": "w2-r2-1",
+            "type": "choose",
+            "topic": "have",
+            "ask": "Що ти дізнався чи дізналася про ключі?",
+            "text": "I have your keys.",
+            "options": [
+              "У мене такі самі ключі, як у тебе.",
+              "Мені потрібні твої ключі.",
+              "Твої ключі в мене."
+            ],
+            "answers": [
+              "Твої ключі в мене."
+            ],
+            "why": "I have – «у мене є». Що саме? Твої ключі.",
+            "wrong": {
+              "У мене такі самі ключі, як у тебе.": "Your keys – це саме твої ключі, і вони зараз у мене.",
+              "Мені потрібні твої ключі.": "«Потрібні» було б I need. Have – «маю, вони в мене»."
+            }
+          }
+        },
+        {
+          "title": "He, she, it – has",
+          "text": [
+            "Після he, she, it, однієї людини чи речі have стає {has}. Не haves, а саме has.",
+            "Річ теж може щось «мати»: The kitchen {has} two windows. – «На кухні два вікна»."
+          ],
+          "examples": [
+            {
+              "en": "Olivia {has} green eyes.",
+              "uk": "В Олівії зелені очі."
+            },
+            {
+              "en": "Our building {has} an elevator.",
+              "uk": "У нашому будинку є ліфт."
+            },
+            {
+              "en": "My parents {have} three cats.",
+              "uk": "У моїх батьків три кішки."
+            }
+          ],
+          "question": {
+            "id": "w2-r2-2",
+            "type": "choose",
+            "topic": "have",
+            "text": "Our building ___ a big yard.",
+            "options": [
+              "is",
+              "has",
+              "have"
+            ],
+            "answers": [
+              "has"
+            ],
+            "why": "Будинок один, тобто it: has.",
+            "wrong": {
+              "have": "Have – для I, you, we, they. Будинок – it: has.",
+              "is": "Is сказало б, що будинок – це двір. «Має» – has."
+            }
+          }
+        },
+        {
+          "title": "Немає й чи є: don't have, do you have",
+          "text": [
+            "Have поводиться, як будь-яке дієслово: I {don't have} a car. {Do} you {have} a minute? Просто додати not не можна.",
+            "З he, she, it закінчення переходить на do: She {doesn't have} a car. {Does} he {have} kids? Has тут уже не потрібне."
+          ],
+          "examples": [
+            {
+              "en": "We {don't have} a TV.",
+              "uk": "У нас немає телевізора."
+            },
+            {
+              "en": "{Does} Josh {have} a car?",
+              "uk": "У Джоша є машина?"
+            },
+            {
+              "en": "– {Do} you {have} pets? – Yes, I {do}.",
+              "uk": "– У тебе є тварини? – Так."
+            }
+          ],
+          "question": {
+            "id": "w2-r2-3",
+            "type": "choose",
+            "topic": "have",
+            "text": "___ a pen?",
+            "options": [
+              "Do you have",
+              "Are you have",
+              "Does you have"
+            ],
+            "answers": [
+              "Do you have"
+            ],
+            "why": "Питання з have починає do: Do you have.",
+            "wrong": {
+              "Are you have": "Are – для «є»: Are you tired? Have питає з do.",
+              "Does you have": "Does – лише для he, she, it. З you – do."
+            }
+          }
+        },
+        {
+          "title": "Have – ще й снідати та хворіти",
+          "text": [
+            "Про їжу й каву американці часто кажуть have замість eat чи drink: {have} breakfast, {have} a coffee. Про вечірку й зустріч теж: {have} a party.",
+            "І про здоров'я: I {have} a headache. He {has} a cold. – «У мене болить голова. Він застудився»."
+          ],
+          "examples": [
+            {
+              "en": "I usually {have} lunch at one.",
+              "uk": "Зазвичай я обідаю о першій."
+            },
+            {
+              "en": "Maya {has} a headache today.",
+              "uk": "У Маї сьогодні болить голова."
+            }
+          ],
+          "question": {
+            "id": "w2-r2-4",
+            "type": "choose",
+            "topic": "have",
+            "ask": "Що відбувається о першій?",
+            "text": "We have lunch at one.",
+            "options": [
+              "У нас лишився один обід.",
+              "Нам привозять обід о першій.",
+              "Ми обідаємо о першій."
+            ],
+            "answers": [
+              "Ми обідаємо о першій."
+            ],
+            "why": "Have lunch – «обідати».",
+            "wrong": {
+              "У нас лишився один обід.": "At one – «о першій», а не «один». Have lunch – «обідати».",
+              "Нам привозять обід о першій.": "Про доставку тут нічого немає. Have lunch – «обідати»."
+            }
+          }
+        },
+        {
+          "title": "Де have зайве: вік, голод, холод",
+          "text": [
+            "Про вік, голод і холод кажемо {am, is, are}: I{'m} 30. She{'s} hungry. We{'re} cold. І питаємо так само: How old {are} you?",
+            "Порівняй: He {has} a cold – «він застудився». He{'s} cold – «йому холодно»."
+          ],
+          "examples": [
+            {
+              "en": "My son {is} seven.",
+              "uk": "Моєму синові сім."
+            },
+            {
+              "en": "I{'m} hungry. Let's have pizza.",
+              "uk": "Я хочу їсти. З'їжмо піцу."
+            }
+          ],
+          "question": {
+            "id": "w2-r2-5",
+            "type": "choose",
+            "topic": "have",
+            "text": "My grandma ___ 80, and she plays tennis every week.",
+            "options": [
+              "have",
+              "is",
+              "has"
+            ],
+            "answers": [
+              "is"
+            ],
+            "why": "Вік – це «є»: she is 80.",
+            "wrong": {
+              "has": "Українською «має вісімдесят» можна, англійською – ні: she is 80.",
+              "have": "Вік англійською не «мають»: she is 80."
+            }
+          }
+        }
+      ],
+      "practice": [
+        {
+          "id": "w2-p2-1",
+          "type": "choose",
+          "topic": "have",
+          "ask": "Що з Джошем?",
+          "text": "Josh has a cold.",
+          "options": [
+            "Йому холодно.",
+            "У нього холодно вдома.",
+            "Він застудився."
+          ],
+          "answers": [
+            "Він застудився."
+          ],
+          "why": "Has a cold – має застуду.",
+          "wrong": {
+            "Йому холодно.": "«Йому холодно» – He's cold. Has a cold – застуда.",
+            "У нього холодно вдома.": "Про квартиру сказали б His apartment is cold. Has a cold – застуда."
+          }
+        },
+        {
+          "id": "w2-p2-2",
+          "type": "choose",
+          "topic": "have",
+          "text": "My sister ___ long hair.",
+          "options": [
+            "have",
+            "has",
+            "is"
+          ],
+          "answers": [
+            "has"
+          ],
+          "why": "«У неї довге волосся» – she has.",
+          "wrong": {
+            "is": "Is скаже, яка вона: she is tall. А волосся вона «має»: has.",
+            "have": "Сестра – she, тож has."
+          }
+        },
+        {
+          "id": "w2-p2-3",
+          "type": "choose",
+          "topic": "have",
+          "text": "Theo doesn't ___ a car.",
+          "options": [
+            "have",
+            "has",
+            "having"
+          ],
+          "answers": [
+            "have"
+          ],
+          "why": "Після doesn't – have: закінчення вже є в doesn't.",
+          "wrong": {
+            "has": "-s уже є в doesn't. Далі просто have.",
+            "having": "Після doesn't дієслово стоїть у словниковій формі: have."
+          }
+        },
+        {
+          "id": "w2-p2-4",
+          "type": "fill",
+          "topic": "have",
+          "text": "My aunt ___ five kids.",
+          "hint": "have",
+          "answers": [
+            "has",
+            "has got"
+          ],
+          "why": "Тітка – she, тому has.",
+          "wrong": {
+            "have": "Тітка – she, тож has.",
+            "haves": "Такої форми немає: she has.",
+            "is have": "Have – уже дієслово, is зайве: has.",
+            "is having": "Вийшло, що вона зараз народжує п'ятьох. «У неї є» – has."
+          }
+        },
+        {
+          "id": "w2-p2-5",
+          "type": "fill",
+          "topic": "have",
+          "text": "We ___ a balcony, but we want one.",
+          "hint": "not / have",
+          "answers": [
+            "do not have",
+            "have not got"
+          ],
+          "why": "We, тож don't have.",
+          "wrong": {
+            "have not": "Have не любить not поруч: don't have.",
+            "are not have": "Are – для «є». Have – дієслово: don't have.",
+            "does not have": "Does – для he, she, it. Після we – don't have.",
+            "not have": "Not саме не стоїть, потрібне do: don't have."
+          }
+        },
+        {
+          "id": "w2-p2-6",
+          "type": "fill",
+          "topic": "have",
+          "text": "___ any brothers or sisters?",
+          "hint": "you / have",
+          "answers": [
+            "Do you have",
+            "Have you got"
+          ],
+          "why": "Питання з have починає do.",
+          "wrong": {
+            "have you": "Have саме не питає, йому потрібне do: Do you have.",
+            "are you have": "Are – для «є». Have питає з do.",
+            "does you have": "Does – для he, she, it. З you – do.",
+            "you have": "Питання починає do: Do you have."
+          }
+        },
+        {
+          "id": "w2-p2-7",
+          "type": "fill",
+          "topic": "have",
+          "text": "What time ___ dinner on weekdays?",
+          "hint": "they / have",
+          "answers": [
+            "do they have"
+          ],
+          "why": "Після what time – do, потім хто, потім have.",
+          "wrong": {
+            "they have": "У питанні перед they стоїть do: do they have.",
+            "have they": "Have саме не питає: do they have.",
+            "does they have": "They – кілька, тож do.",
+            "are they have": "Have – дієслово, питає з do: do they have."
+          }
+        },
+        {
+          "id": "w2-p2-8",
+          "type": "fix",
+          "topic": "have",
+          "text": "I'm have a question.",
+          "answers": [
+            "I have a question.",
+            "I have got a question."
+          ],
+          "why": "Have – уже дієслово, am зайве.",
+          "wrong": {
+            "I has a question.": "Am прибрано правильно. Але після I – have.",
+            "I am has a question.": "Зайве саме am: I have."
+          }
+        },
+        {
+          "id": "w2-p2-13",
+          "type": "choose",
+          "topic": "have",
+          "text": "My sister ___ a cold, so she is at home today.",
+          "options": [
+            "has",
+            "is",
+            "have"
+          ],
+          "answers": [
+            "has"
+          ],
+          "why": "Застуду англійською мають: has a cold. Сестра – she: has.",
+          "wrong": {
+            "is": "Українською «вона застуджена», але англійською – has a cold.",
+            "have": "Сестра – she: has."
+          }
+        },
+        {
+          "id": "w2-p2-14",
+          "type": "fill",
+          "topic": "have",
+          "text": "Our in-laws ___ a big house.",
+          "hint": "have",
+          "answers": [
+            "have"
+          ],
+          "why": "Родичів кілька, тобто they: have.",
+          "wrong": {
+            "has": "Родичів кілька – they: have.",
+            "are have": "Have – дієслово, are зайве."
+          }
+        },
+        {
+          "id": "w2-p2-15",
+          "type": "fill",
+          "topic": "have",
+          "text": "Josh ___ no idea where his keys are.",
+          "answers": [
+            "has"
+          ],
+          "why": "Джош – he: has.",
+          "wrong": {
+            "have": "Джош – he: has.",
+            "is": "Have no idea – це have: Josh has no idea."
+          }
+        },
+        {
+          "id": "w2-p2-16",
+          "type": "fill",
+          "topic": "have",
+          "text": "___ you have a minute? – Sure.",
+          "answers": [
+            "Do"
+          ],
+          "why": "Have – дієслово, тому питаємо через do.",
+          "wrong": {
+            "Are": "Have – дієслово: Do you have…?",
+            "Have": "Have you a minute? – так уже майже не кажуть. Питаємо через do: Do you have a minute?"
+          }
+        },
+        {
+          "id": "w2-p2-17",
+          "type": "fill",
+          "topic": "have",
+          "text": "My cousin ___ have a car, so he takes the bus.",
+          "hint": "not",
+          "answers": [
+            "does not"
+          ],
+          "why": "Кузен – he: doesn't have.",
+          "wrong": {
+            "do not": "Кузен – he: doesn't.",
+            "is not": "Have – дієслово, тому заперечення через does: doesn't have."
+          }
+        },
+        {
+          "id": "w2-p2-18",
+          "type": "fix",
+          "topic": "have",
+          "text": "My parents has a lot of friends.",
+          "answers": [
+            "My parents have a lot of friends."
+          ],
+          "why": "Батьків двоє, тобто they: have.",
+          "wrong": {
+            "My parents are have a lot of friends.": "Have – дієслово, are зайве: have."
+          }
+        },
+        {
+          "id": "w2-p2-19",
+          "type": "fix",
+          "topic": "have",
+          "text": "Josh don't have time for breakfast.",
+          "answers": [
+            "Josh does not have time for breakfast."
+          ],
+          "why": "Джош – he: doesn't have.",
+          "wrong": {
+            "Josh has not time for breakfast.": "Have – дієслово, заперечення через does: doesn't have."
+          }
+        },
+        {
+          "id": "w2-p2-20",
+          "type": "translate",
+          "topic": "have",
+          "uk": "У моєї тітки троє дітей.",
+          "answers": [
+            "My aunt has three kids.",
+            "My aunt has three children."
+          ],
+          "why": "Хто має – тітка, she: has.",
+          "wrong": {
+            "My aunt have three kids.": "Тітка – she: has.",
+            "At my aunt are three kids.": "Українською «у тітки є», англійською – хто має: My aunt has three kids."
+          }
+        },
+        {
+          "id": "w2-p2-9",
+          "type": "fix",
+          "topic": "be",
+          "text": "It is late, and the kids have hungry.",
+          "answers": [
+            "It is late, and the kids are hungry."
+          ],
+          "why": "Голодні – які вони, тому are.",
+          "wrong": {
+            "It is late, and the kids has hungry.": "Справа не в закінченні: голодні – це are.",
+            "It is late, and the kids is hungry.": "Є правильно, але дітей кілька: are.",
+            "It is late, and the kids hungry.": "Have прибрано, тепер бракує are: the kids are hungry.",
+            "It has late, and the kids are hungry.": "Друга частина правильна, а перша такою й була: It is late."
+          }
+        },
+        {
+          "id": "w2-p2-10",
+          "type": "build",
+          "topic": "have",
+          "parts": [
+            "have",
+            "a gym?",
+            "Does",
+            "your building"
+          ],
+          "answers": [
+            "Does your building have a gym?"
+          ],
+          "why": "Does, потім хто, потім have без -s.",
+          "wrong": {}
+        },
+        {
+          "id": "w2-p2-11",
+          "type": "translate",
+          "topic": "possessives-pronouns",
+          "uk": "У неї мої ключі, а в мене її.",
+          "answers": [
+            "She has my keys, and I have hers.",
+            "She has my keys, and I have her keys.",
+            "She has got my keys, and I have got hers.",
+            "She has got my keys, and I have got her keys."
+          ],
+          "why": "«У неї» – she has. «Її» без слова «ключі» – hers.",
+          "wrong": {
+            "She has my keys, and I have her.": "Have her – «маю її», людину. «Її ключі» одним словом – hers.",
+            "She have my keys, and I have hers.": "Після she – has.",
+            "She have my keys, and I have her keys.": "Після she – has.",
+            "She has mine keys, and I have hers.": "Перед keys потрібне my. Mine стоїть саме.",
+            "She has mine keys, and I have her keys.": "Перед keys потрібне my. Mine стоїть саме.",
+            "Her has my keys, and I have hers.": "«У неї є» – вона має: she has.",
+            "Her has my keys, and I have her keys.": "«У неї є» – вона має: she has."
+          }
+        },
+        {
+          "id": "w2-p2-12",
+          "type": "translate",
+          "topic": "have",
+          "uk": "У Маї немає машини, але є великий пес.",
+          "answers": [
+            "Maya does not have a car, but she has a big dog.",
+            "Maya does not have a car, but she has a large dog.",
+            "Maya does not have a car, but she has a huge dog.",
+            "Maya has no car, but she has a big dog.",
+            "Maya has no car, but she has a large dog.",
+            "Maya has no car, but she has a huge dog.",
+            "Maya has not got a car, but she has got a big dog.",
+            "Maya has not got a car, but she has got a large dog.",
+            "Maya has not got a car, but she has got a huge dog.",
+            "Maya does not have a car but has a big dog.",
+            "Maya does not have a car but has a large dog.",
+            "Maya does not have a car but has a huge dog."
+          ],
+          "why": "Немає – doesn't have, є – has.",
+          "wrong": {
+            "Maya has not a car, but she has a big dog.": "Not поруч із has не стоїть: doesn't have.",
+            "Maya has not a car, but she has a large dog.": "Not поруч із has не стоїть: doesn't have.",
+            "Maya has not a car, but she has a huge dog.": "Not поруч із has не стоїть: doesn't have.",
+            "Maya does not has a car, but she has a big dog.": "-s уже є в doesn't: doesn't have.",
+            "Maya does not has a car, but she has a large dog.": "-s уже є в doesn't: doesn't have.",
+            "Maya does not has a car, but she has a huge dog.": "-s уже є в doesn't: doesn't have.",
+            "Maya do not have a car, but she has a big dog.": "Мая – she, тож doesn't have.",
+            "Maya do not have a car, but she has a large dog.": "Мая – she, тож doesn't have.",
+            "Maya do not have a car, but she has a huge dog.": "Мая – she, тож doesn't have.",
+            "Maya is not have a car, but she has a big dog.": "Have – дієслово, йому потрібне doesn't, а не isn't.",
+            "Maya is not have a car, but she has a large dog.": "Have – дієслово, йому потрібне doesn't, а не isn't.",
+            "Maya is not have a car, but she has a huge dog.": "Have – дієслово, йому потрібне doesn't, а не isn't.",
+            "Maya does not have a car, but she have a big dog.": "Перша частина правильна. У другій після she – has.",
+            "Maya does not have a car, but she have a large dog.": "Перша частина правильна. У другій після she – has.",
+            "Maya does not have a car, but she have a huge dog.": "Перша частина правильна. У другій після she – has."
+          }
+        },
+        {
+          "id": "w2-p2-21",
+          "type": "choose",
+          "topic": "possessives-pronouns",
+          "text": "These are my in-laws. I love ___.",
+          "options": [
+            "them",
+            "they",
+            "their"
+          ],
+          "answers": [
+            "them"
+          ],
+          "why": "Кого люблю – them.",
+          "wrong": {
+            "they": "They – хто робить. Кого – them.",
+            "their": "Their стоїть перед річчю. Кого – them."
+          }
+        },
+        {
+          "id": "w2-p2-22",
+          "type": "fill",
+          "topic": "be",
+          "text": "My in-laws ___ really friendly.",
+          "answers": [
+            "are"
+          ],
+          "why": "Friendly каже, які вони, тому be. Родичів кілька: are.",
+          "wrong": {
+            "is": "Родичів кілька: are.",
+            "have": "Friendly – які вони, тому be: are."
+          }
+        },
+        {
+          "id": "w2-p2-23",
+          "type": "fix",
+          "topic": "possessives-pronouns",
+          "text": "Theo looks like him dad.",
+          "answers": [
+            "Theo looks like his dad."
+          ],
+          "why": "Чий тато – his.",
+          "wrong": {
+            "Theo looks like he dad.": "He – хто робить. Чий тато – his."
+          }
+        },
+        {
+          "id": "w2-p2-24",
+          "type": "translate",
+          "topic": "be",
+          "uk": "Моїй бабусі 80, і в неї немає телефону.",
+          "answers": [
+            "My grandmother is 80, and she does not have a phone.",
+            "My grandmother is 80, and she has no phone.",
+            "My grandmother is 80, but she does not have a phone.",
+            "My grandmother is eighty, and she does not have a phone.",
+            "My grandmother is eighty, and she has no phone.",
+            "My grandmother is eighty, but she does not have a phone.",
+            "My grandmother is 80 years old, and she does not have a phone.",
+            "My grandmother is 80 years old, and she has no phone.",
+            "My grandmother is 80 years old, but she does not have a phone.",
+            "My grandma is 80, and she does not have a phone.",
+            "My grandma is 80, and she has no phone.",
+            "My grandma is 80, but she does not have a phone.",
+            "My grandma is eighty, and she does not have a phone.",
+            "My grandma is eighty, and she has no phone.",
+            "My grandma is eighty, but she does not have a phone.",
+            "My grandma is 80 years old, and she does not have a phone.",
+            "My grandma is 80 years old, and she has no phone.",
+            "My grandma is 80 years old, but she does not have a phone."
+          ],
+          "why": "Вік – це be: is 80. Чого немає – doesn't have. А перед phone – слово a, про нього в тижні 4.",
+          "wrong": {
+            "My grandmother has 80, and she does not have a phone.": "Вік – це be: My grandmother is 80.",
+            "My grandmother is 80, and she has not a phone.": "Вік правильно. Заперечення з have – через does: she doesn't have a phone."
+          }
+        }
+      ],
+      "hard": [
+        {
+          "id": "w2-h2-1",
+          "type": "choose",
+          "topic": "have",
+          "text": "Everyone in my family ___ blue eyes.",
+          "options": [
+            "have",
+            "is",
+            "has"
+          ],
+          "answers": [
+            "has"
+          ],
+          "why": "Everyone рахується як один, тож has.",
+          "wrong": {
+            "have": "Українською «у всіх», але everyone англійською – як he: has.",
+            "is": "Is – яка людина. Очі вона «має»: has."
+          }
+        },
+        {
+          "id": "w2-h2-2",
+          "type": "choose",
+          "topic": "have",
+          "text": "– Do your parents have a garden? – No, they ___.",
+          "options": [
+            "haven't",
+            "don't",
+            "aren't"
+          ],
+          "answers": [
+            "don't"
+          ],
+          "why": "Питали з do, тож і відповідаємо з do: they don't.",
+          "wrong": {
+            "aren't": "Aren't відповідає на Are they…? А питали Do they…?",
+            "haven't": "Питання починалося з do, тож і відповідь із ним: they don't."
+          }
+        },
+        {
+          "id": "w2-h2-3",
+          "type": "fill",
+          "topic": "have",
+          "text": "Olivia ___ a car, so she takes the bus.",
+          "hint": "not / have",
+          "answers": [
+            "does not have",
+            "has not got"
+          ],
+          "why": "Олівія – she: doesn't have.",
+          "wrong": {
+            "do not have": "Олівія – she, тож doesn't have.",
+            "does not has": "-s уже є в doesn't. Далі have.",
+            "has not": "Not поруч із has не стоїть: doesn't have.",
+            "is not have": "Have – дієслово, йому потрібне doesn't."
+          }
+        },
+        {
+          "id": "w2-h2-4",
+          "type": "fill",
+          "topic": "have",
+          "text": "How many cousins ___?",
+          "hint": "he / have",
+          "answers": [
+            "does he have",
+            "has he got"
+          ],
+          "why": "Після how many cousins – does, хто, have.",
+          "wrong": {
+            "he has": "У питанні перед he стоїть does: does he have.",
+            "has he": "Has саме не питає: does he have.",
+            "does he has": "-s уже є в does. Далі have.",
+            "do he have": "He, тож does."
+          }
+        },
+        {
+          "id": "w2-h2-5",
+          "type": "fix",
+          "topic": "have",
+          "text": "We haven't time for breakfast.",
+          "answers": [
+            "We do not have any time for breakfast.",
+            "We do not have time for breakfast.",
+            "We have no time for breakfast.",
+            "We have not got time for breakfast."
+          ],
+          "why": "В Америці have робить «не» через do: we don't have time.",
+          "wrong": {
+            "We are not have time for breakfast.": "Are – для «є». Have – дієслово: don't have.",
+            "We not have time for breakfast.": "Бракує do: we don't have.",
+            "We does not have time for breakfast.": "Після we – don't have."
+          }
+        },
+        {
+          "id": "w2-h2-6",
+          "type": "fix",
+          "topic": "have",
+          "text": "Does Josh has a girlfriend?",
+          "answers": [
+            "Does Josh have a girlfriend?",
+            "Has Josh got a girlfriend?"
+          ],
+          "why": "-s уже є в does, тож далі have.",
+          "wrong": {
+            "Do Josh have a girlfriend?": "Have правильно. Але Джош – he, тож does.",
+            "Is Josh have a girlfriend?": "Have питає з does, а не з is.",
+            "Has Josh a girlfriend?": "Так казали колись у Британії. В Америці – Does Josh have."
+          }
+        },
+        {
+          "id": "w2-h2-7",
+          "type": "build",
+          "topic": "have",
+          "parts": [
+            "two jobs",
+            "has",
+            "and no",
+            "My sister",
+            "free time."
+          ],
+          "answers": [
+            "My sister has two jobs and no free time."
+          ],
+          "why": "Сестра – she: has. No free time – «немає вільного часу».",
+          "wrong": {}
+        },
+        {
+          "id": "w2-h2-8",
+          "type": "translate",
+          "topic": "have",
+          "uk": "Скільки років твоїй бабусі?",
+          "answers": [
+            "How old is your grandma?",
+            "How old is your grandmother?",
+            "How old is your granny?"
+          ],
+          "why": "Про вік – «є»: how old is.",
+          "wrong": {
+            "How old has your grandma?": "Вік англійською не «мають»: how old is.",
+            "How old has your grandmother?": "Вік англійською не «мають»: how old is.",
+            "How old has your granny?": "Вік англійською не «мають»: how old is.",
+            "How many years has your grandma?": "Питають не «скільки років», а «наскільки стара»: how old is.",
+            "How many years has your grandmother?": "Питають не «скільки років», а «наскільки стара»: how old is.",
+            "How many years has your granny?": "Питають не «скільки років», а «наскільки стара»: how old is.",
+            "How many years is your grandma?": "Питають не «скільки років», а «наскільки стара»: how old is.",
+            "How many years is your grandmother?": "Питають не «скільки років», а «наскільки стара»: how old is.",
+            "How many years is your granny?": "Питають не «скільки років», а «наскільки стара»: how old is.",
+            "How many years have your grandma?": "Питають не «скільки років», а «наскільки стара»: how old is.",
+            "How many years have your grandmother?": "Питають не «скільки років», а «наскільки стара»: how old is.",
+            "How many years have your granny?": "Питають не «скільки років», а «наскільки стара»: how old is.",
+            "How many years does your grandma have?": "Питання з have складено правильно, але про вік питають інакше: how old is.",
+            "How many years does your grandmother have?": "Питання з have складено правильно, але про вік питають інакше: how old is.",
+            "How many years does your granny have?": "Питання з have складено правильно, але про вік питають інакше: how old is.",
+            "How old your grandma is?": "У питанні is стоїть перед людиною: how old is your grandma.",
+            "How old your grandmother is?": "У питанні is стоїть перед людиною: how old is your grandma.",
+            "How old your granny is?": "У питанні is стоїть перед людиною: how old is your grandma.",
+            "How old are your grandma?": "Бабуся одна: is.",
+            "How old are your grandmother?": "Бабуся одна: is.",
+            "How old are your granny?": "Бабуся одна: is."
+          }
+        },
+        {
+          "id": "w2-h2-9",
+          "type": "translate",
+          "topic": "have",
+          "uk": "У мого сусіда немає собаки, але є три кішки.",
+          "answers": [
+            "My neighbor does not have a dog, but he has three cats.",
+            "My neighbor does not have a dog, but he has 3 cats.",
+            "My neighbour does not have a dog, but he has three cats.",
+            "My neighbour does not have a dog, but he has 3 cats.",
+            "My neighbor does not have a dog, but she has three cats.",
+            "My neighbor does not have a dog, but she has 3 cats.",
+            "My neighbour does not have a dog, but she has three cats.",
+            "My neighbour does not have a dog, but she has 3 cats.",
+            "My neighbor has no dog, but he has three cats.",
+            "My neighbor has no dog, but he has 3 cats.",
+            "My neighbour has no dog, but he has three cats.",
+            "My neighbour has no dog, but he has 3 cats.",
+            "My neighbor does not have a dog but has three cats.",
+            "My neighbor does not have a dog but has 3 cats.",
+            "My neighbour does not have a dog but has three cats.",
+            "My neighbour does not have a dog but has 3 cats.",
+            "My neighbor has not got a dog, but he has got three cats.",
+            "My neighbor has not got a dog, but he has got 3 cats.",
+            "My neighbour has not got a dog, but he has got three cats.",
+            "My neighbour has not got a dog, but he has got 3 cats."
+          ],
+          "why": "Немає – doesn't have, є – has.",
+          "wrong": {
+            "My neighbor has not a dog, but he has three cats.": "Not поруч із has не стоїть: doesn't have.",
+            "My neighbor has not a dog, but he has 3 cats.": "Not поруч із has не стоїть: doesn't have.",
+            "My neighbour has not a dog, but he has three cats.": "Not поруч із has не стоїть: doesn't have.",
+            "My neighbour has not a dog, but he has 3 cats.": "Not поруч із has не стоїть: doesn't have.",
+            "My neighbor does not has a dog, but he has three cats.": "-s уже є в doesn't: doesn't have.",
+            "My neighbor does not has a dog, but he has 3 cats.": "-s уже є в doesn't: doesn't have.",
+            "My neighbour does not has a dog, but he has three cats.": "-s уже є в doesn't: doesn't have.",
+            "My neighbour does not has a dog, but he has 3 cats.": "-s уже є в doesn't: doesn't have.",
+            "My neighbor do not have a dog, but he has three cats.": "Сусід один, тож doesn't have.",
+            "My neighbor do not have a dog, but he has 3 cats.": "Сусід один, тож doesn't have.",
+            "My neighbour do not have a dog, but he has three cats.": "Сусід один, тож doesn't have.",
+            "My neighbour do not have a dog, but he has 3 cats.": "Сусід один, тож doesn't have.",
+            "My neighbor does not have a dog, but he have three cats.": "Перша частина правильна. У другій після he – has.",
+            "My neighbor does not have a dog, but he have 3 cats.": "Перша частина правильна. У другій після he – has.",
+            "My neighbour does not have a dog, but he have three cats.": "Перша частина правильна. У другій після he – has.",
+            "My neighbour does not have a dog, but he have 3 cats.": "Перша частина правильна. У другій після he – has."
+          }
+        },
+        {
+          "id": "w2-h2-10",
+          "type": "translate",
+          "topic": "have",
+          "uk": "О котрій ти зазвичай снідаєш?",
+          "answers": [
+            "What time do you usually have breakfast?",
+            "What time do you usually eat breakfast?",
+            "When do you usually have breakfast?",
+            "When do you usually eat breakfast?",
+            "At what time do you usually have breakfast?",
+            "At what time do you usually eat breakfast?"
+          ],
+          "why": "Снідати – have breakfast. У питанні do стоїть перед you.",
+          "wrong": {
+            "What time you usually have breakfast?": "Бракує do перед you: what time do you.",
+            "What time you usually eat breakfast?": "Бракує do перед you: what time do you.",
+            "When you usually have breakfast?": "Бракує do перед you: what time do you.",
+            "When you usually eat breakfast?": "Бракує do перед you: what time do you.",
+            "At what time you usually have breakfast?": "Бракує do перед you: what time do you.",
+            "At what time you usually eat breakfast?": "Бракує do перед you: what time do you.",
+            "What time do you usually have a breakfast?": "Have breakfast кажуть без a. Решта правильно.",
+            "What time do you usually eat a breakfast?": "Have breakfast кажуть без a. Решта правильно.",
+            "When do you usually have a breakfast?": "Have breakfast кажуть без a. Решта правильно.",
+            "When do you usually eat a breakfast?": "Have breakfast кажуть без a. Решта правильно.",
+            "At what time do you usually have a breakfast?": "Have breakfast кажуть без a. Решта правильно.",
+            "At what time do you usually eat a breakfast?": "Have breakfast кажуть без a. Решта правильно.",
+            "What time have you usually breakfast?": "Have саме не питає: do you have.",
+            "When have you usually breakfast?": "Have саме не питає: do you have.",
+            "At what time have you usually breakfast?": "Have саме не питає: do you have.",
+            "What time are you usually have breakfast?": "Have – дієслово, питає з do.",
+            "What time are you usually eat breakfast?": "Have – дієслово, питає з do.",
+            "When are you usually have breakfast?": "Have – дієслово, питає з do.",
+            "When are you usually eat breakfast?": "Have – дієслово, питає з do.",
+            "At what time are you usually have breakfast?": "Have – дієслово, питає з do.",
+            "At what time are you usually eat breakfast?": "Have – дієслово, питає з do."
+          }
+        }
+      ],
+      "words": [
+        {
+          "id": "w2-l2-01",
+          "en": "only child",
+          "uk": "єдина дитина в сім'ї",
+          "gap": "I don't have brothers or sisters. I'm an [only child].",
+          "gapUk": "У мене немає братів чи сестер. Я єдина дитина."
+        },
+        {
+          "id": "w2-l2-02",
+          "en": "in-laws",
+          "uk": "родичі чоловіка або дружини",
+          "gap": "My husband's parents are great. I love my [in-laws].",
+          "gapUk": "Батьки мого чоловіка чудові. Я люблю його рідних."
+        },
+        {
+          "id": "w2-l2-03",
+          "en": "close",
+          "uk": "близькі, дружні",
+          "gap": "My brother and I are very [close]. We talk every day.",
+          "gapUk": "Ми з братом дуже близькі. Розмовляємо щодня."
+        },
+        {
+          "id": "w2-l2-04",
+          "en": "get-together",
+          "uk": "посиденьки, зустріч рідних чи друзів",
+          "gap": "We have a small family [get-together] every month.",
+          "gapUk": "Щомісяця в нас невеликі сімейні посиденьки."
+        },
+        {
+          "id": "w2-l2-05",
+          "en": "have company",
+          "uk": "приймати гостей",
+          "gap": "The house is clean because we [have company] tonight.",
+          "gapUk": "У домі чисто, бо ввечері в нас гості.",
+          "accept": [
+            "have guests"
+          ]
+        },
+        {
+          "id": "w2-l2-06",
+          "en": "have a cold",
+          "uk": "застудитися, бути застудженим",
+          "gap": "I [have a cold], so I'm in bed today.",
+          "gapUk": "У мене застуда, тож сьогодні я в ліжку.",
+          "accept": [
+            "'ve got a cold",
+            "have got a cold"
+          ]
+        },
+        {
+          "id": "w2-l2-07",
+          "en": "have a sweet tooth",
+          "uk": "бути ласуном",
+          "gap": "My dad eats cake every day. He [has a sweet tooth].",
+          "gapUk": "Тато щодня їсть торт. Він ласун.",
+          "accept": [
+            "has got a sweet tooth",
+            "has a real sweet tooth"
+          ]
+        },
+        {
+          "id": "w2-l2-08",
+          "en": "have a minute",
+          "uk": "мати хвилинку",
+          "gap": "Do you [have a minute]? I have a question.",
+          "gapUk": "Маєш хвилинку? У мене питання.",
+          "accept": [
+            "have a second",
+            "have a moment",
+            "have a sec"
+          ]
+        },
+        {
+          "id": "w2-l2-09",
+          "en": "have no idea",
+          "uk": "гадки не мати",
+          "gap": "– Where are my glasses? – I [have no idea].",
+          "gapUk": "– Де мої окуляри? – Гадки не маю.",
+          "accept": [
+            "don't have any idea"
+          ]
+        },
+        {
+          "id": "w2-l2-10",
+          "en": "run in the family",
+          "uk": "бути сімейною рисою",
+          "gap": "My dad is loud, and I am too. It [runs in the family].",
+          "gapUk": "Мій тато гучний, і я теж. Це в нас сімейне."
+        }
+      ],
+      "dialogue": {
+        "title": "Гості в суботу",
+        "lines": [
+          {
+            "who": "Olivia",
+            "en": "Josh! Do you have a minute?",
+            "uk": "Джоше! Маєш хвилинку?"
+          },
+          {
+            "who": "Josh",
+            "en": "Sure, but I have a cold, so don't sit near me. What's up?",
+            "uk": "Звісно, але в мене застуда, тож не сідай поруч. Що сталося?"
+          },
+          {
+            "who": "Olivia",
+            "en": "We have company on Saturday: my husband's parents, his three brothers, and their kids.",
+            "uk": "У суботу в нас гості: батьки мого чоловіка, троє його братів і їхні діти."
+          },
+          {
+            "who": "Josh",
+            "en": "Wow. That's a big party!",
+            "uk": "Ого. Це велика вечірка!"
+          },
+          {
+            "who": "Olivia",
+            "en": "For my in-laws, it's a small get-together. They're very close. And I have no idea what to cook!",
+            "uk": "Для рідних мого чоловіка це маленькі посиденьки. Вони дуже дружні. А я гадки не маю, що готувати!"
+          },
+          {
+            "who": "Josh",
+            "en": "Do they have a sweet tooth?",
+            "uk": "Вони ласуни?"
+          },
+          {
+            "who": "Olivia",
+            "en": "All of them. It runs in the family.",
+            "uk": "Усі до одного. Це в них сімейне."
+          },
+          {
+            "who": "Josh",
+            "en": "Then you need a cake. Or five cakes.",
+            "uk": "Тоді тобі потрібен торт. Або п'ять тортів."
+          },
+          {
+            "who": "Olivia",
+            "en": "Good idea! And you, Josh? Do you have a big family too?",
+            "uk": "Гарна думка! А ти, Джоше? У тебе теж велика родина?"
+          },
+          {
+            "who": "Josh",
+            "en": "Me? I'm an only child. My whole family fits in the elevator.",
+            "uk": "У мене? Я єдина дитина. Уся моя родина вміщується в ліфт."
+          }
+        ]
+      },
+      "speak": [
+        {
+          "q": "Tell me about your family. Is it big or small? Do you have brothers or sisters?",
+          "sample": "I have a small family. I have one sister, and she's 32. She has a husband and two kids. My parents have a house near Lviv, and they have three cats. I don't have kids, but I have a very loud nephew.",
+          "self": [
+            "Чи після he або she стоїть has?",
+            "Чи про вік сказано is, а не has?"
+          ]
+        },
+        {
+          "q": "What do you have in your bag or pockets right now? What don't you have?",
+          "sample": "I have my phone, my keys, and an old ticket. I have two pens, but they don't work. I don't have any cash. I never have an umbrella when I need it.",
+          "self": [
+            "Чи «немає» – це don't have, а не have not?",
+            "Чи не випало have після I?"
+          ]
+        },
+        {
+          "q": "What do you usually have for breakfast? And what does your family have?",
+          "sample": "I usually have coffee and two eggs. My sister doesn't have breakfast at all. She has a big lunch. My dad has soup in the morning, and he thinks it's normal.",
+          "self": [
+            "Чи після doesn't стоїть have, а не has?",
+            "Чи have breakfast сказано без a?"
+          ]
+        }
+      ]
+    },
+    {
+      "lesson": 3,
+      "topic": "there-is",
+      "title": "there is/are",
+      "recap": [
+        {
+          "id": "w2-rc3-1",
+          "type": "fill",
+          "topic": "have",
+          "text": "My uncle ___ two cars.",
+          "hint": "have",
+          "answers": [
+            "has"
+          ],
+          "why": "Дядько – he: has.",
+          "wrong": {
+            "have": "Дядько – he: has."
+          }
+        },
+        {
+          "id": "w2-rc3-2",
+          "type": "fill",
+          "topic": "have",
+          "text": "We ___ have a TV.",
+          "hint": "not",
+          "answers": [
+            "do not"
+          ],
+          "why": "З we потрібне do, тому don't have.",
+          "wrong": {
+            "does not": "З we потрібне do, а не does: don't.",
+            "are not": "Have – дієслово: don't have."
+          }
+        },
+        {
+          "id": "w2-rc3-3",
+          "type": "fill",
+          "topic": "have",
+          "text": "___ your sister have kids?",
+          "answers": [
+            "Does"
+          ],
+          "why": "Сестра – she: Does.",
+          "wrong": {
+            "Do": "Сестра – she: Does.",
+            "Has": "Has your sister kids? – так уже майже не кажуть. Питаємо через does."
+          }
+        },
+        {
+          "id": "w2-rc3-4",
+          "type": "fix",
+          "topic": "have",
+          "text": "Olivia have a cold today.",
+          "answers": [
+            "Olivia has a cold today."
+          ],
+          "why": "Олівія – she: has.",
+          "wrong": {
+            "Olivia is have a cold today.": "Is зайве: has a cold."
+          }
+        },
+        {
+          "id": "w2-rc3-5",
+          "type": "build",
+          "topic": "have",
+          "parts": [
+            "minute?",
+            "a",
+            "Do",
+            "you",
+            "have"
+          ],
+          "answers": [
+            "Do you have a minute?"
+          ],
+          "why": "Питання з have – через do: Do you have…?",
+          "wrong": {}
+        },
+        {
+          "id": "w2-rc3-6",
+          "type": "translate",
+          "topic": "have",
+          "uk": "У твоїх сусідів є діти?",
+          "answers": [
+            "Do your neighbors have kids?",
+            "Do your neighbors have children?",
+            "Do your neighbors have any kids?",
+            "Do your neighbors have any children?"
+          ],
+          "why": "Сусідів кілька: Do your neighbors have…?",
+          "wrong": {
+            "Have your neighbors kids?": "Так уже майже не кажуть. Питаємо через do: Do your neighbors have kids?",
+            "Are your neighbors have kids?": "Have – дієслово: Do your neighbors have kids?"
+          }
+        }
+      ],
+      "check": [
+        {
+          "id": "w2-c3-1",
+          "type": "translate",
+          "topic": "there-is",
+          "uk": "Біля мого будинку є парк.",
+          "answers": [
+            "There is a park near my building.",
+            "There is a park near my house.",
+            "There is a park near my home.",
+            "There is a park near my place.",
+            "There is a park near my apartment.",
+            "There is a park by my building.",
+            "There is a park by my house.",
+            "There is a park by my home.",
+            "There is a park by my place.",
+            "There is a park by my apartment.",
+            "There is a park next to my building.",
+            "There is a park next to my house.",
+            "There is a park next to my home.",
+            "There is a park next to my place.",
+            "There is a park next to my apartment.",
+            "There is a park close to my building.",
+            "There is a park close to my house.",
+            "There is a park close to my home.",
+            "There is a park close to my place.",
+            "There is a park close to my apartment.",
+            "Near my building there is a park.",
+            "Near my house there is a park.",
+            "Near my home there is a park.",
+            "Near my place there is a park.",
+            "Near my apartment there is a park.",
+            "By my building there is a park.",
+            "By my house there is a park.",
+            "By my home there is a park.",
+            "By my place there is a park.",
+            "By my apartment there is a park.",
+            "Next to my building there is a park.",
+            "Next to my house there is a park.",
+            "Next to my home there is a park.",
+            "Next to my place there is a park.",
+            "Next to my apartment there is a park.",
+            "Close to my building there is a park.",
+            "Close to my house there is a park.",
+            "Close to my home there is a park.",
+            "Close to my place there is a park.",
+            "Close to my apartment there is a park."
+          ],
+          "why": "Уперше кажемо, що щось десь є: there is. Місце йде в кінець.",
+          "wrong": {
+            "Near my building is a park.": "Так буває в письмових описах. У розмові потрібне there: There is a park near my house.",
+            "Near my house is a park.": "Так буває в письмових описах. У розмові потрібне there: There is a park near my house.",
+            "Near my home is a park.": "Так буває в письмових описах. У розмові потрібне there: There is a park near my house.",
+            "Near my place is a park.": "Так буває в письмових описах. У розмові потрібне there: There is a park near my house.",
+            "Near my apartment is a park.": "Так буває в письмових описах. У розмові потрібне there: There is a park near my house.",
+            "By my building is a park.": "Так буває в письмових описах. У розмові потрібне there: There is a park near my house.",
+            "By my house is a park.": "Так буває в письмових описах. У розмові потрібне there: There is a park near my house.",
+            "By my home is a park.": "Так буває в письмових описах. У розмові потрібне there: There is a park near my house.",
+            "By my place is a park.": "Так буває в письмових описах. У розмові потрібне there: There is a park near my house.",
+            "By my apartment is a park.": "Так буває в письмових описах. У розмові потрібне there: There is a park near my house.",
+            "Next to my building is a park.": "Так буває в письмових описах. У розмові потрібне there: There is a park near my house.",
+            "Next to my house is a park.": "Так буває в письмових описах. У розмові потрібне there: There is a park near my house.",
+            "Next to my home is a park.": "Так буває в письмових описах. У розмові потрібне there: There is a park near my house.",
+            "Next to my place is a park.": "Так буває в письмових описах. У розмові потрібне there: There is a park near my house.",
+            "Next to my apartment is a park.": "Так буває в письмових описах. У розмові потрібне there: There is a park near my house.",
+            "Close to my building is a park.": "Так буває в письмових описах. У розмові потрібне there: There is a park near my house.",
+            "Close to my house is a park.": "Так буває в письмових описах. У розмові потрібне there: There is a park near my house.",
+            "Close to my home is a park.": "Так буває в письмових описах. У розмові потрібне there: There is a park near my house.",
+            "Close to my place is a park.": "Так буває в письмових описах. У розмові потрібне there: There is a park near my house.",
+            "Close to my apartment is a park.": "Так буває в письмових описах. У розмові потрібне there: There is a park near my house.",
+            "Near my building is park.": "Порядок український. Англійською спершу there is: There is a park near my house.",
+            "Near my house is park.": "Порядок український. Англійською спершу there is: There is a park near my house.",
+            "Near my home is park.": "Порядок український. Англійською спершу there is: There is a park near my house.",
+            "Near my place is park.": "Порядок український. Англійською спершу there is: There is a park near my house.",
+            "Near my apartment is park.": "Порядок український. Англійською спершу there is: There is a park near my house.",
+            "By my building is park.": "Порядок український. Англійською спершу there is: There is a park near my house.",
+            "By my house is park.": "Порядок український. Англійською спершу there is: There is a park near my house.",
+            "By my home is park.": "Порядок український. Англійською спершу there is: There is a park near my house.",
+            "By my place is park.": "Порядок український. Англійською спершу there is: There is a park near my house.",
+            "By my apartment is park.": "Порядок український. Англійською спершу there is: There is a park near my house.",
+            "Next to my building is park.": "Порядок український. Англійською спершу there is: There is a park near my house.",
+            "Next to my house is park.": "Порядок український. Англійською спершу there is: There is a park near my house.",
+            "Next to my home is park.": "Порядок український. Англійською спершу there is: There is a park near my house.",
+            "Next to my place is park.": "Порядок український. Англійською спершу there is: There is a park near my house.",
+            "Next to my apartment is park.": "Порядок український. Англійською спершу there is: There is a park near my house.",
+            "Close to my building is park.": "Порядок український. Англійською спершу there is: There is a park near my house.",
+            "Close to my house is park.": "Порядок український. Англійською спершу there is: There is a park near my house.",
+            "Close to my home is park.": "Порядок український. Англійською спершу there is: There is a park near my house.",
+            "Close to my place is park.": "Порядок український. Англійською спершу there is: There is a park near my house.",
+            "Close to my apartment is park.": "Порядок український. Англійською спершу there is: There is a park near my house.",
+            "It is a park near my building.": "It is каже, що це таке: «це парк». Що він там є – there is.",
+            "It is a park near my house.": "It is каже, що це таке: «це парк». Що він там є – there is.",
+            "It is a park near my home.": "It is каже, що це таке: «це парк». Що він там є – there is.",
+            "It is a park near my place.": "It is каже, що це таке: «це парк». Що він там є – there is.",
+            "It is a park near my apartment.": "It is каже, що це таке: «це парк». Що він там є – there is.",
+            "It is a park by my building.": "It is каже, що це таке: «це парк». Що він там є – there is.",
+            "It is a park by my house.": "It is каже, що це таке: «це парк». Що він там є – there is.",
+            "It is a park by my home.": "It is каже, що це таке: «це парк». Що він там є – there is.",
+            "It is a park by my place.": "It is каже, що це таке: «це парк». Що він там є – there is.",
+            "It is a park by my apartment.": "It is каже, що це таке: «це парк». Що він там є – there is.",
+            "It is a park next to my building.": "It is каже, що це таке: «це парк». Що він там є – there is.",
+            "It is a park next to my house.": "It is каже, що це таке: «це парк». Що він там є – there is.",
+            "It is a park next to my home.": "It is каже, що це таке: «це парк». Що він там є – there is.",
+            "It is a park next to my place.": "It is каже, що це таке: «це парк». Що він там є – there is.",
+            "It is a park next to my apartment.": "It is каже, що це таке: «це парк». Що він там є – there is.",
+            "It is a park close to my building.": "It is каже, що це таке: «це парк». Що він там є – there is.",
+            "It is a park close to my house.": "It is каже, що це таке: «це парк». Що він там є – there is.",
+            "It is a park close to my home.": "It is каже, що це таке: «це парк». Що він там є – there is.",
+            "It is a park close to my place.": "It is каже, що це таке: «це парк». Що він там є – there is.",
+            "It is a park close to my apartment.": "It is каже, що це таке: «це парк». Що він там є – there is.",
+            "There a park near my building.": "Бракує is: there is a park.",
+            "There a park near my house.": "Бракує is: there is a park.",
+            "There a park near my home.": "Бракує is: there is a park.",
+            "There a park near my place.": "Бракує is: there is a park.",
+            "There a park near my apartment.": "Бракує is: there is a park.",
+            "There a park by my building.": "Бракує is: there is a park.",
+            "There a park by my house.": "Бракує is: there is a park.",
+            "There a park by my home.": "Бракує is: there is a park.",
+            "There a park by my place.": "Бракує is: there is a park.",
+            "There a park by my apartment.": "Бракує is: there is a park.",
+            "There a park next to my building.": "Бракує is: there is a park.",
+            "There a park next to my house.": "Бракує is: there is a park.",
+            "There a park next to my home.": "Бракує is: there is a park.",
+            "There a park next to my place.": "Бракує is: there is a park.",
+            "There a park next to my apartment.": "Бракує is: there is a park.",
+            "There a park close to my building.": "Бракує is: there is a park.",
+            "There a park close to my house.": "Бракує is: there is a park.",
+            "There a park close to my home.": "Бракує is: there is a park.",
+            "There a park close to my place.": "Бракує is: there is a park.",
+            "There a park close to my apartment.": "Бракує is: there is a park."
+          }
+        },
+        {
+          "id": "w2-c3-2",
+          "type": "choose",
+          "topic": "there-is",
+          "text": "There ___ three bedrooms in our house.",
+          "options": [
+            "have",
+            "are",
+            "is"
+          ],
+          "answers": [
+            "are"
+          ],
+          "why": "Спалень три, тож are.",
+          "wrong": {
+            "is": "Is – про одну. Спалень три: are.",
+            "have": "Після there стоїть is або are. Have – лише з людиною чи річчю: our house has."
+          }
+        },
+        {
+          "id": "w2-c3-3",
+          "type": "fix",
+          "topic": "there-is",
+          "text": "In our kitchen is a big window.",
+          "answers": [
+            "There is a big window in our kitchen.",
+            "In our kitchen there is a big window.",
+            "Our kitchen has a big window."
+          ],
+          "why": "Спершу there is, потім що, а місце в кінці.",
+          "wrong": {
+            "In our kitchen are a big window.": "Вікно одне, тож is. А бракує there: There is a big window.",
+            "In our kitchen has a big window.": "Has потребує того, хто має: Our kitchen has. Або There is a big window in our kitchen.",
+            "It is a big window in our kitchen.": "Щоб сказати, що вікно є, потрібне there is."
+          }
+        }
+      ],
+      "rule": [
+        {
+          "title": "Навіщо: сказати, що десь щось є",
+          "text": [
+            "Коли вперше кажеш, що щось десь є, починай із {there's} (повністю {there is}). Потім що саме, а місце зазвичай у кінці: There{'s} a café on my street.",
+            "Слово there тут не перекладається. Це не «там», а просто початок речення. Навіть якщо починаєш із місця, there is однаково потрібне: On my street {there is} a café."
+          ],
+          "examples": [
+            {
+              "en": "There{'s} a gym in my building.",
+              "uk": "У моєму будинку є спортзал."
+            },
+            {
+              "en": "There{'s} a spider in the bathroom!",
+              "uk": "У ванній павук!"
+            }
+          ],
+          "question": {
+            "id": "w2-r3-1",
+            "type": "choose",
+            "topic": "there-is",
+            "ask": "Що це означає?",
+            "text": "There's a café in my building.",
+            "options": [
+              "Кафе он там, у моєму будинку.",
+              "Мій будинок – це кафе.",
+              "У моєму будинку є кафе."
+            ],
+            "answers": [
+              "У моєму будинку є кафе."
+            ],
+            "why": "There's – «є, існує». Про «он там» речення не каже.",
+            "wrong": {
+              "Кафе он там, у моєму будинку.": "There тут не «там». Воно лише каже, що кафе є.",
+              "Мій будинок – це кафе.": "Це було б My building is a café. There's – «десь щось є»."
+            }
+          }
+        },
+        {
+          "title": "Одне чи кілька: is, are",
+          "text": [
+            "Дивись на те, що йде далі. Одна річ – there {is}, кілька – there {are}: There {is} a closet. There {are} two closets.",
+            "Про молоко, воду, каву – теж is: There{'s} milk in the fridge. А в переліку дивись на перше: There {are} two chairs and a table."
+          ],
+          "examples": [
+            {
+              "en": "There {are} four rooms in our house.",
+              "uk": "У нашому домі чотири кімнати."
+            },
+            {
+              "en": "There {are} five people in my family.",
+              "uk": "У моїй родині п'ятеро людей."
+            },
+            {
+              "en": "There{'s} coffee on the table.",
+              "uk": "На столі є кава."
+            }
+          ],
+          "question": {
+            "id": "w2-r3-2",
+            "type": "choose",
+            "topic": "there-is",
+            "text": "There ___ two bathrooms upstairs.",
+            "options": [
+              "has",
+              "are",
+              "is"
+            ],
+            "answers": [
+              "are"
+            ],
+            "why": "Їх дві, тож are.",
+            "wrong": {
+              "is": "У розмові чути й таке, але правильно are: кімнат дві.",
+              "has": "Після there – лише is або are."
+            }
+          }
+        },
+        {
+          "title": "Немає й чи є: there isn't, is there?",
+          "text": [
+            "«Немає» – there {isn't} або there {aren't}: There {isn't} an elevator. У питанні is і are переходять наперед: {Is there} an elevator? How many beds {are there}?",
+            "З кількома речами в запереченнях і питаннях часто стоїть any: There aren't {any} chairs. Are there {any} chairs? Докладно про нього – у тижні 4."
+          ],
+          "examples": [
+            {
+              "en": "There {isn't} a TV in our bedroom.",
+              "uk": "У нашій спальні немає телевізора."
+            },
+            {
+              "en": "– {Is there} a bank near here? – Yes, there {is}.",
+              "uk": "– Тут поруч є банк? – Так."
+            },
+            {
+              "en": "There {aren't} any pictures on the walls.",
+              "uk": "На стінах немає жодної картини."
+            }
+          ],
+          "question": {
+            "id": "w2-r3-3",
+            "type": "choose",
+            "topic": "there-is",
+            "text": "___ a closet in your room?",
+            "options": [
+              "Is there",
+              "Are there",
+              "Does there"
+            ],
+            "answers": [
+              "Is there"
+            ],
+            "why": "Шафа одна, і це питання: Is there.",
+            "wrong": {
+              "Are there": "Шафа одна, тож is, а не are.",
+              "Does there": "Do й does тут не потрібні: is саме переходить наперед."
+            }
+          }
+        },
+        {
+          "title": "Уперше – there's, далі – it's",
+          "text": [
+            "Розповідаєш про щось нове – {there's}. Далі, коли вже зрозуміло, про що мова, – {it's} або {they're}: There{'s} a café downstairs. It{'s} very good."
+          ],
+          "examples": [
+            {
+              "en": "There{'s} a dog in the yard. It{'s} huge!",
+              "uk": "У дворі якийсь пес. Він величезний!"
+            },
+            {
+              "en": "– Where are my keys? – They{'re} on the couch.",
+              "uk": "– Де мої ключі? – На дивані."
+            }
+          ],
+          "question": {
+            "id": "w2-r3-4",
+            "type": "choose",
+            "topic": "there-is",
+            "text": "There's a cat on our balcony. ___ yours?",
+            "options": [
+              "Is there",
+              "Are there",
+              "Is it"
+            ],
+            "answers": [
+              "Is it"
+            ],
+            "why": "Кота вже назвали, тож далі it: Is it yours?",
+            "wrong": {
+              "Is there": "Is there питає, чи щось узагалі є. А кота ми вже бачимо: is it.",
+              "Are there": "Кіт один, і ми про нього вже говоримо: is it."
+            }
+          }
+        },
+        {
+          "title": "There is чи have",
+          "text": [
+            "Хтось щось має – {have}: I {have} two cats. Щось десь є – {there is}: There {are} two cats in the yard.",
+            "Про будинок, кімнату чи місто можна обома способами: Our building {has} a gym. = {There's} a gym in our building."
+          ],
+          "examples": [
+            {
+              "en": "Theo {has} a new couch.",
+              "uk": "У Тео новий диван."
+            },
+            {
+              "en": "{There's} a new couch in the living room.",
+              "uk": "У вітальні новий диван."
+            }
+          ],
+          "question": {
+            "id": "w2-r3-5",
+            "type": "choose",
+            "topic": "there-is",
+            "text": "I ___ a brother in Poland.",
+            "options": [
+              "am",
+              "have",
+              "there is"
+            ],
+            "answers": [
+              "have"
+            ],
+            "why": "Брат є в мене, тож I have.",
+            "wrong": {
+              "there is": "There is – що десь щось є. А тут починає I: хто має – have.",
+              "am": "I am a brother – «я брат». «У мене є» – I have."
+            }
+          }
+        }
+      ],
+      "practice": [
+        {
+          "id": "w2-p3-1",
+          "type": "choose",
+          "topic": "there-is",
+          "ask": "Про якого пса мова?",
+          "text": "There's a dog in the yard.",
+          "options": [
+            "Про нашого пса, ми щойно про нього питали.",
+            "Про пса, який живе у двох дворах.",
+            "Про якогось пса, раніше про нього не говорили."
+          ],
+          "answers": [
+            "Про якогось пса, раніше про нього не говорили."
+          ],
+          "why": "There's вводить щось нове.",
+          "wrong": {
+            "Про нашого пса, ми щойно про нього питали.": "Про свого, якого шукають, сказали б He's in the yard. There's вводить нове.",
+            "Про пса, який живе у двох дворах.": "Двір один: the yard. There's каже лише, що там є якийсь пес."
+          }
+        },
+        {
+          "id": "w2-p3-2",
+          "type": "choose",
+          "topic": "there-is",
+          "text": "– Is there a bus stop near your place? – Yes, ___.",
+          "options": [
+            "is there",
+            "there is",
+            "it is"
+          ],
+          "answers": [
+            "there is"
+          ],
+          "why": "Питали is there, тож і відповідь there is.",
+          "wrong": {
+            "it is": "Питали Is there…? Відповідь має те саме слово: there is.",
+            "is there": "Це порядок питання. У відповіді навпаки: there is."
+          }
+        },
+        {
+          "id": "w2-p3-3",
+          "type": "choose",
+          "topic": "there-is",
+          "text": "___ a bank on this street, next to the pharmacy.",
+          "options": [
+            "There's",
+            "Has",
+            "There are"
+          ],
+          "answers": [
+            "There's"
+          ],
+          "why": "Банк один, і ми вперше про нього кажемо: there's.",
+          "wrong": {
+            "Has": "Has потребує того, хто має. Що банк є – there is.",
+            "There are": "Банк один, тож there is."
+          }
+        },
+        {
+          "id": "w2-p3-4",
+          "type": "fill",
+          "topic": "there-is",
+          "text": "There ___ six people in our kitchen right now.",
+          "hint": "be",
+          "answers": [
+            "are"
+          ],
+          "why": "Людей шестеро: are.",
+          "wrong": {
+            "is": "Людей шестеро, тож are.",
+            "have": "Після there – is або are.",
+            "be": "Be – форма зі словника. Тут are."
+          }
+        },
+        {
+          "id": "w2-p3-5",
+          "type": "fill",
+          "topic": "there-is",
+          "text": "There ___ an elevator in our building, so we take the stairs.",
+          "hint": "not / be",
+          "answers": [
+            "is not"
+          ],
+          "why": "Ліфт один: there isn't.",
+          "wrong": {
+            "are not": "Ліфт один, тож isn't.",
+            "does not": "Is саме каже «не»: there isn't.",
+            "has not": "Після there – is: there isn't.",
+            "is no": "No вже заміняє an: there is no elevator. А перед an потрібне isn't.",
+            "not": "Not саме не стоїть: isn't."
+          }
+        },
+        {
+          "id": "w2-p3-6",
+          "type": "fill",
+          "topic": "there-is",
+          "text": "___ a good restaurant near your office?",
+          "hint": "there / be",
+          "answers": [
+            "Is there"
+          ],
+          "why": "Питання про одну річ: Is there.",
+          "wrong": {
+            "there is": "У питанні is переходить наперед: Is there.",
+            "are there": "Ресторан один, тож is.",
+            "does there": "Do й does тут не потрібні: Is there.",
+            "is it": "Is it питає про вже відоме. Чи щось узагалі є – Is there."
+          }
+        },
+        {
+          "id": "w2-p3-7",
+          "type": "fill",
+          "topic": "there-is",
+          "text": "How many rooms ___ in your apartment?",
+          "hint": "there / be",
+          "answers": [
+            "are there"
+          ],
+          "why": "Кімнат кілька, і це питання: are there.",
+          "wrong": {
+            "there are": "У питанні are стоїть перед there.",
+            "is there": "Rooms – кілька, тож are.",
+            "do there": "Do не потрібне: are there.",
+            "there is": "Rooms – кілька, а в питанні are стоїть першим: are there."
+          }
+        },
+        {
+          "id": "w2-p3-8",
+          "type": "fix",
+          "topic": "there-is",
+          "text": "There is four people in my family.",
+          "answers": [
+            "There are four people in my family.",
+            "There are 4 people in my family.",
+            "There are four of us in my family.",
+            "There are 4 of us in my family."
+          ],
+          "why": "Людей четверо: are.",
+          "wrong": {
+            "They are four people in my family.": "They – «вони». Щоб сказати, що люди є, – there are.",
+            "They are 4 people in my family.": "They – «вони». Щоб сказати, що люди є, – there are.",
+            "There four people in my family.": "Бракує are.",
+            "There 4 people in my family.": "Бракує are.",
+            "There have four people in my family.": "Після there – is або are: людей четверо, тож are.",
+            "There have 4 people in my family.": "Після there – is або are: людей четверо, тож are."
+          }
+        },
+        {
+          "id": "w2-p3-13",
+          "type": "choose",
+          "topic": "there-is",
+          "ask": "Що це?",
+          "text": "Is there a washing machine in the apartment?",
+          "options": [
+            "Питають, чи є в квартирі пральна машина.",
+            "Кажуть, що пральна машина в квартирі."
+          ],
+          "answers": [
+            "Питають, чи є в квартирі пральна машина."
+          ],
+          "why": "Is стоїть першим, перед there: це питання «чи є?».",
+          "wrong": {
+            "Кажуть, що пральна машина в квартирі.": "Розповідь була б there is a washing machine. Тут is перед there – питання."
+          }
+        },
+        {
+          "id": "w2-p3-14",
+          "type": "fill",
+          "topic": "there-is",
+          "text": "There ___ a cozy café next door.",
+          "answers": [
+            "is"
+          ],
+          "why": "Кав'ярня одна: there is.",
+          "wrong": {
+            "are": "Кав'ярня одна: there is.",
+            "have": "Що десь є – there is, не have."
+          }
+        },
+        {
+          "id": "w2-p3-15",
+          "type": "fill",
+          "topic": "there-is",
+          "text": "There ___ two bathrooms in our new apartment.",
+          "answers": [
+            "are"
+          ],
+          "why": "Ванних кімнат дві: there are.",
+          "wrong": {
+            "is": "Ванних кімнат дві: there are."
+          }
+        },
+        {
+          "id": "w2-p3-16",
+          "type": "fill",
+          "topic": "there-is",
+          "text": "___ there a supermarket within walking distance?",
+          "answers": [
+            "Is"
+          ],
+          "why": "Магазин один, і в питанні is стоїть першим.",
+          "wrong": {
+            "Are": "Магазин один: Is there?",
+            "Does": "Чи є – це be: Is there?"
+          }
+        },
+        {
+          "id": "w2-p3-17",
+          "type": "fill",
+          "topic": "there-is",
+          "text": "There ___ any pillows on the couch.",
+          "hint": "not",
+          "answers": [
+            "are not"
+          ],
+          "why": "Подушок немає, а мова про кілька: there aren't any.",
+          "wrong": {
+            "is not": "Pillows – кілька: there aren't.",
+            "do not": "Чи є – це be: there aren't."
+          }
+        },
+        {
+          "id": "w2-p3-18",
+          "type": "fix",
+          "topic": "there-is",
+          "text": "There are a mess in the living room.",
+          "answers": [
+            "There is a mess in the living room.",
+            "The living room is a mess."
+          ],
+          "why": "A mess – один безлад: there is.",
+          "wrong": {}
+        },
+        {
+          "id": "w2-p3-19",
+          "type": "fix",
+          "topic": "there-is",
+          "text": "There is two shelves in the closet.",
+          "answers": [
+            "There are two shelves in the closet."
+          ],
+          "why": "Полиць дві: there are.",
+          "wrong": {}
+        },
+        {
+          "id": "w2-p3-20",
+          "type": "translate",
+          "topic": "there-is",
+          "uk": "У нашій вітальні немає дивана.",
+          "answers": [
+            "There is no couch in our living room.",
+            "There is not a couch in our living room.",
+            "Our living room does not have a couch.",
+            "We do not have a couch in our living room.",
+            "There is no sofa in our living room.",
+            "There is not a sofa in our living room.",
+            "Our living room does not have a sofa."
+          ],
+          "why": "Чого немає десь – there is no.",
+          "wrong": {
+            "In our living room is no couch.": "Українською «у вітальні немає», англійською починаємо з there: There is no couch in our living room.",
+            "There are no couch in our living room.": "Диван один: there is no couch."
+          }
+        },
+        {
+          "id": "w2-p3-9",
+          "type": "fix",
+          "topic": "have",
+          "text": "My grandmother have a small house with a big yard.",
+          "answers": [
+            "My grandmother has a small house with a big yard.",
+            "My grandmother has got a small house with a big yard."
+          ],
+          "why": "Бабуся – she: has.",
+          "wrong": {
+            "My grandmother there is a small house with a big yard.": "Хто має? Бабуся, тож has. There is не поєднується з людиною на початку.",
+            "My grandmother is a small house with a big yard.": "Вийшло «бабуся – це будинок». «У неї є» – has.",
+            "My grandmother is have a small house with a big yard.": "Is зайве. Потрібне лише has."
+          }
+        },
+        {
+          "id": "w2-p3-10",
+          "type": "build",
+          "topic": "there-is",
+          "parts": [
+            "no milk",
+            "is",
+            "in the fridge.",
+            "There"
+          ],
+          "answers": [
+            "There is no milk in the fridge.",
+            "In the fridge there is no milk."
+          ],
+          "why": "Спершу there is, місце в кінці. No milk – «молока немає».",
+          "wrong": {
+            "In the fridge is no milk.": "Бракує there: There is no milk in the fridge.",
+            "No milk is there in the fridge.": "Починай із there is: There is no milk in the fridge."
+          }
+        },
+        {
+          "id": "w2-p3-11",
+          "type": "translate",
+          "topic": "have",
+          "uk": "У твоїх батьків є машина?",
+          "answers": [
+            "Do your parents have a car?",
+            "Have your parents got a car?"
+          ],
+          "why": "Хто має? Батьки, тож have, а не there is.",
+          "wrong": {
+            "Are there your parents a car?": "There is – про місце. Тут мають люди: Do your parents have.",
+            "Is there a car at your parents?": "Англійською батьки «мають» машину: Do your parents have a car?",
+            "Have your parents a car?": "Have саме не питає: Do your parents have.",
+            "Does your parents have a car?": "Батьків двоє, тож do.",
+            "Are your parents have a car?": "Have – дієслово, питає з do.",
+            "Do your parents has a car?": "Після do – have."
+          }
+        },
+        {
+          "id": "w2-p3-12",
+          "type": "translate",
+          "topic": "there-is",
+          "uk": "На нашій вулиці дві школи й парк.",
+          "answers": [
+            "There are two schools and a park on our street.",
+            "There are two schools and a park in our street.",
+            "There are 2 schools and a park on our street.",
+            "There are 2 schools and a park in our street.",
+            "On our street there are two schools and a park.",
+            "On our street there are 2 schools and a park.",
+            "In our street there are two schools and a park.",
+            "In our street there are 2 schools and a park.",
+            "Our street has two schools and a park.",
+            "Our street has 2 schools and a park.",
+            "We have two schools and a park on our street.",
+            "We have two schools and a park in our street.",
+            "We have 2 schools and a park on our street.",
+            "We have 2 schools and a park in our street."
+          ],
+          "why": "Що є на вулиці – there are. Українською «є» пропускаємо, англійською ні.",
+          "wrong": {
+            "There is two schools and a park on our street.": "Далі йдуть дві школи, тож are.",
+            "There is two schools and a park in our street.": "Далі йдуть дві школи, тож are.",
+            "There is 2 schools and a park on our street.": "Далі йдуть дві школи, тож are.",
+            "There is 2 schools and a park in our street.": "Далі йдуть дві школи, тож are.",
+            "On our street are two schools and a park.": "Так буває в письмових описах. У розмові потрібне there: There are two schools.",
+            "On our street are 2 schools and a park.": "Так буває в письмових описах. У розмові потрібне there: There are two schools.",
+            "In our street are two schools and a park.": "Так буває в письмових описах. У розмові потрібне there: There are two schools.",
+            "In our street are 2 schools and a park.": "Так буває в письмових описах. У розмові потрібне there: There are two schools.",
+            "On our street two schools and a park.": "Українською «є» можна пропустити, англійською ні: There are two schools.",
+            "On our street 2 schools and a park.": "Українською «є» можна пропустити, англійською ні: There are two schools.",
+            "In our street two schools and a park.": "Українською «є» можна пропустити, англійською ні: There are two schools.",
+            "In our street 2 schools and a park.": "Українською «є» можна пропустити, англійською ні: There are two schools.",
+            "There two schools and a park on our street.": "Бракує are: there are.",
+            "There two schools and a park in our street.": "Бракує are: there are.",
+            "There 2 schools and a park on our street.": "Бракує are: there are.",
+            "There 2 schools and a park in our street.": "Бракує are: there are.",
+            "On our street have two schools and a park.": "Have потребує того, хто має. Тут there are.",
+            "On our street have 2 schools and a park.": "Have потребує того, хто має. Тут there are.",
+            "In our street have two schools and a park.": "Have потребує того, хто має. Тут there are.",
+            "In our street have 2 schools and a park.": "Have потребує того, хто має. Тут there are."
+          }
+        },
+        {
+          "id": "w2-p3-21",
+          "type": "choose",
+          "topic": "have",
+          "text": "Our building ___ a gym on the third floor.",
+          "options": [
+            "has",
+            "is",
+            "there is"
+          ],
+          "answers": [
+            "has"
+          ],
+          "why": "Хто має – building: has. There is стоїть на початку речення.",
+          "wrong": {
+            "is": "Будинок не «є спортзалом». Він його має: has.",
+            "there is": "There is ставимо на початок: There is a gym in our building. Після building – has."
+          }
+        },
+        {
+          "id": "w2-p3-22",
+          "type": "fill",
+          "topic": "have",
+          "text": "Does your roommate ___ a car?",
+          "answers": [
+            "have"
+          ],
+          "why": "Після does – початкова форма: have.",
+          "wrong": {
+            "has": "Після does – початкова форма: have."
+          }
+        },
+        {
+          "id": "w2-p3-23",
+          "type": "fix",
+          "topic": "possessives-pronouns",
+          "text": "Is this you stuff on the couch?",
+          "answers": [
+            "Is this your stuff on the couch?"
+          ],
+          "why": "Перед річчю – your.",
+          "wrong": {
+            "Is this yours stuff on the couch?": "Yours – без речі після. Перед stuff – your."
+          }
+        },
+        {
+          "id": "w2-p3-24",
+          "type": "translate",
+          "topic": "have",
+          "uk": "У моїх батьків маленький будинок, але великий двір.",
+          "answers": [
+            "My parents have a small house, but a big yard.",
+            "My parents have a small house, but they have a big yard.",
+            "My parents have a small house, but the yard is big.",
+            "My parents have a small house, but a big backyard."
+          ],
+          "why": "Хто має – батьки, they: have.",
+          "wrong": {
+            "My parents has a small house, but a big yard.": "Батьків двоє: have.",
+            "At my parents is a small house, but a big yard.": "Українською «у батьків є», англійською – хто має: My parents have."
+          }
+        }
+      ],
+      "hard": [
+        {
+          "id": "w2-h3-1",
+          "type": "choose",
+          "topic": "there-is",
+          "text": "– Where's my phone? – ___ on the couch.",
+          "options": [
+            "There's",
+            "There are",
+            "It's"
+          ],
+          "answers": [
+            "It's"
+          ],
+          "why": "Телефон уже назвали, тож it.",
+          "wrong": {
+            "There's": "There's вводить щось нове. А про телефон уже питали: it's.",
+            "There are": "Телефон один, і ми про нього вже говоримо: it's."
+          }
+        },
+        {
+          "id": "w2-h3-2",
+          "type": "choose",
+          "topic": "there-is",
+          "text": "Excuse me, ___ a pharmacy near here?",
+          "options": [
+            "does it have",
+            "is there",
+            "it is"
+          ],
+          "answers": [
+            "is there"
+          ],
+          "why": "Чи є десь щось – is there.",
+          "wrong": {
+            "it is": "It is – «це». Чи є аптека – is there.",
+            "does it have": "Незрозуміло, хто має. Чи щось десь є – is there."
+          }
+        },
+        {
+          "id": "w2-h3-3",
+          "type": "fill",
+          "topic": "there-is",
+          "text": "There ___ any good restaurants near here, so we cook at home.",
+          "hint": "not / be",
+          "answers": [
+            "are not"
+          ],
+          "why": "Ресторанів кілька: there aren't.",
+          "wrong": {
+            "is not": "Restaurants – кілька, тож aren't.",
+            "do not": "Do тут не потрібне: there aren't.",
+            "have not": "Після there – is або are: aren't.",
+            "are no": "No вже заміняє any. Перед any потрібне aren't.",
+            "are": "Вони готують удома, бо ресторанів немає: aren't."
+          }
+        },
+        {
+          "id": "w2-h3-4",
+          "type": "fill",
+          "topic": "there-is",
+          "text": "There's a new guy at work. ___ very funny.",
+          "hint": "be",
+          "answers": [
+            "He is"
+          ],
+          "why": "Хлопця вже назвали, тож далі he's.",
+          "wrong": {
+            "there is": "Уперше – there's, а далі вже he's.",
+            "it is": "Він людина, тож he's.",
+            "is": "Бракує «він»: he's.",
+            "he": "Бракує is: he's."
+          }
+        },
+        {
+          "id": "w2-h3-5",
+          "type": "fix",
+          "topic": "there-is",
+          "text": "Are there a bathroom on this floor?",
+          "answers": [
+            "Is there a bathroom on this floor?",
+            "Are there any bathrooms on this floor?",
+            "Are there bathrooms on this floor?"
+          ],
+          "why": "Ванна одна: Is there.",
+          "wrong": {
+            "Is it a bathroom on this floor?": "Чи є ванна – is there. Is it питає про вже відоме.",
+            "There is a bathroom on this floor?": "Is правильно. У питанні воно стоїть першим: Is there.",
+            "Does there a bathroom on this floor?": "Does не потрібне: Is there."
+          }
+        },
+        {
+          "id": "w2-h3-6",
+          "type": "fix",
+          "topic": "there-is",
+          "text": "In our town have two parks.",
+          "answers": [
+            "There are two parks in our town.",
+            "There are 2 parks in our town.",
+            "In our town there are two parks.",
+            "In our town there are 2 parks.",
+            "Our town has two parks.",
+            "Our town has 2 parks.",
+            "In our town, we have two parks.",
+            "In our town, we have 2 parks.",
+            "We have two parks in our town.",
+            "We have 2 parks in our town."
+          ],
+          "why": "Або there are, або Our town has. Змішувати не можна.",
+          "wrong": {
+            "In our town has two parks.": "З has місто стоїть саме, без in: Our town has two parks.",
+            "In our town has 2 parks.": "З has місто стоїть саме, без in: Our town has two parks.",
+            "In our town are two parks.": "Бракує there: There are two parks in our town.",
+            "In our town are 2 parks.": "Бракує there: There are two parks in our town.",
+            "There have two parks in our town.": "Після there – are.",
+            "There have 2 parks in our town.": "Після there – are.",
+            "There is two parks in our town.": "Парків два: there are.",
+            "There is 2 parks in our town.": "Парків два: there are."
+          }
+        },
+        {
+          "id": "w2-h3-7",
+          "type": "build",
+          "topic": "there-is",
+          "parts": [
+            "there",
+            "in your apartment?",
+            "a washing machine",
+            "Is"
+          ],
+          "answers": [
+            "Is there a washing machine in your apartment?"
+          ],
+          "why": "Is, потім there, потім що, місце в кінці.",
+          "wrong": {
+            "There is a washing machine in your apartment?": "Так лише перепитують із подивом. Звичайне питання починає is: Is there."
+          }
+        },
+        {
+          "id": "w2-h3-8",
+          "type": "translate",
+          "topic": "there-is",
+          "uk": "У нашому будинку немає ліфта, а я живу на п'ятому поверсі.",
+          "answers": [
+            "There is no elevator in our building, and I live on the fifth floor.",
+            "There is no elevator in our building, and I live on the 5th floor.",
+            "There is no elevator in our building, but I live on the fifth floor.",
+            "There is no elevator in our building, but I live on the 5th floor.",
+            "There is not an elevator in our building, and I live on the fifth floor.",
+            "There is not an elevator in our building, and I live on the 5th floor.",
+            "There is not an elevator in our building, but I live on the fifth floor.",
+            "There is not an elevator in our building, but I live on the 5th floor.",
+            "Our building does not have an elevator, and I live on the fifth floor.",
+            "Our building does not have an elevator, and I live on the 5th floor.",
+            "Our building does not have an elevator, but I live on the fifth floor.",
+            "Our building does not have an elevator, but I live on the 5th floor.",
+            "Our building has no elevator, and I live on the fifth floor.",
+            "Our building has no elevator, and I live on the 5th floor.",
+            "Our building has no elevator, but I live on the fifth floor.",
+            "Our building has no elevator, but I live on the 5th floor.",
+            "In our building there is no elevator, and I live on the fifth floor.",
+            "In our building there is no elevator, and I live on the 5th floor.",
+            "In our building there is no elevator, but I live on the fifth floor.",
+            "In our building there is no elevator, but I live on the 5th floor.",
+            "We do not have an elevator in our building, and I live on the fifth floor.",
+            "We do not have an elevator in our building, and I live on the 5th floor.",
+            "We do not have an elevator in our building, but I live on the fifth floor.",
+            "We do not have an elevator in our building, but I live on the 5th floor."
+          ],
+          "why": "«Немає» – there's no або there isn't an. На поверсі – on the fifth floor.",
+          "wrong": {
+            "In our building is no elevator, and I live on the fifth floor.": "Бракує there: There is no elevator in our building.",
+            "In our building is no elevator, and I live on the 5th floor.": "Бракує there: There is no elevator in our building.",
+            "In our building is no elevator, but I live on the fifth floor.": "Бракує there: There is no elevator in our building.",
+            "In our building is no elevator, but I live on the 5th floor.": "Бракує there: There is no elevator in our building.",
+            "In our building no elevator, and I live on the fifth floor.": "Англійською «немає» потребує there is: There is no elevator.",
+            "In our building no elevator, and I live on the 5th floor.": "Англійською «немає» потребує there is: There is no elevator.",
+            "In our building no elevator, but I live on the fifth floor.": "Англійською «немає» потребує there is: There is no elevator.",
+            "In our building no elevator, but I live on the 5th floor.": "Англійською «немає» потребує there is: There is no elevator.",
+            "There is not elevator in our building, and I live on the fifth floor.": "Або no elevator, або isn't an elevator. Решта правильно.",
+            "There is not elevator in our building, and I live on the 5th floor.": "Або no elevator, або isn't an elevator. Решта правильно.",
+            "There is not elevator in our building, but I live on the fifth floor.": "Або no elevator, або isn't an elevator. Решта правильно.",
+            "There is not elevator in our building, but I live on the 5th floor.": "Або no elevator, або isn't an elevator. Решта правильно.",
+            "There are no elevator in our building, and I live on the fifth floor.": "Ліфт один: there is no.",
+            "There are no elevator in our building, and I live on the 5th floor.": "Ліфт один: there is no.",
+            "There are no elevator in our building, but I live on the fifth floor.": "Ліфт один: there is no.",
+            "There are no elevator in our building, but I live on the 5th floor.": "Ліфт один: there is no."
+          }
+        },
+        {
+          "id": "w2-h3-9",
+          "type": "translate",
+          "topic": "there-is",
+          "uk": "Скільки людей у твоїй родині?",
+          "answers": [
+            "How many people are there in your family?",
+            "How many people are in your family?",
+            "How many people do you have in your family?"
+          ],
+          "why": "Людей кілька: are there.",
+          "wrong": {
+            "How many people is there in your family?": "People – кілька людей, тож are.",
+            "How many people is in your family?": "People – кілька людей, тож are.",
+            "How many people there are in your family?": "У питанні are стоїть перед there.",
+            "How many people in your family?": "Друзі зрозуміють, але в повному питанні є are there.",
+            "How much people are there in your family?": "Людей рахують, тож how many.",
+            "How much people are in your family?": "Людей рахують, тож how many.",
+            "How many people have in your family?": "Хто має? Або are there in your family, або do you have."
+          }
+        },
+        {
+          "id": "w2-h3-10",
+          "type": "translate",
+          "topic": "there-is",
+          "uk": "На третьому поверсі є спортзал. Він маленький, але тихий.",
+          "answers": [
+            "There is a gym on the third floor. It is small, but quiet.",
+            "There is a gym on the third floor. It is small, but it is quiet.",
+            "There is a gym on the 3rd floor. It is small, but quiet.",
+            "There is a gym on the 3rd floor. It is small, but it is quiet.",
+            "On the third floor there is a gym. It is small, but quiet.",
+            "On the 3rd floor there is a gym. It is small, but quiet.",
+            "We have a gym on the third floor. It is small, but quiet.",
+            "We have a gym on the 3rd floor. It is small, but quiet."
+          ],
+          "why": "Уперше – there is, далі it. Спортзал – річ, тож не he.",
+          "wrong": {
+            "There is a gym on the third floor. He is small but quiet.": "Перше речення правильне. Про річ кажуть it, навіть якщо українською «він».",
+            "There is a gym on the 3rd floor. He is small but quiet.": "Перше речення правильне. Про річ кажуть it, навіть якщо українською «він».",
+            "On the third floor is a gym. It is small but quiet.": "Так буває в письмових описах. У розмові потрібне there: there is a gym.",
+            "On the 3rd floor is a gym. It is small but quiet.": "Так буває в письмових описах. У розмові потрібне there: there is a gym.",
+            "There is a gym on the third floor. There is small but quiet.": "Спортзал уже назвали, тож далі it is.",
+            "There is a gym on the 3rd floor. There is small but quiet.": "Спортзал уже назвали, тож далі it is.",
+            "It is a gym on the third floor. It is small but quiet.": "Друге речення правильне. Що спортзал є, кажемо з there is.",
+            "It is a gym on the 3rd floor. It is small but quiet.": "Друге речення правильне. Що спортзал є, кажемо з there is."
+          }
+        }
+      ],
+      "words": [
+        {
+          "id": "w2-l3-01",
+          "en": "utilities",
+          "uk": "комунальні послуги",
+          "gap": "The rent is okay, but the [utilities] are expensive: water, gas, internet.",
+          "gapUk": "Оренда нормальна, але комунальні дорогі: вода, газ, інтернет."
+        },
+        {
+          "id": "w2-l3-02",
+          "en": "within walking distance",
+          "uk": "недалеко, можна дійти пішки",
+          "gap": "I never drive to work. My office is [within walking distance].",
+          "gapUk": "Я ніколи не їжджу на роботу машиною. До офісу можна дійти пішки.",
+          "accept": [
+            "in walking distance"
+          ]
+        },
+        {
+          "id": "w2-l3-03",
+          "en": "next door",
+          "uk": "по сусідству, у сусідньому будинку чи квартирі",
+          "gap": "My aunt lives [next door], so I see her every day.",
+          "gapUk": "Моя тітка живе по сусідству, тож я бачу її щодня."
+        },
+        {
+          "id": "w2-l3-04",
+          "en": "cozy",
+          "uk": "затишний",
+          "gap": "The living room is small but [cozy].",
+          "gapUk": "Вітальня маленька, але затишна.",
+          "accept": [
+            "cosy"
+          ]
+        },
+        {
+          "id": "w2-l3-05",
+          "en": "furnished",
+          "uk": "з меблями, мебльований",
+          "gap": "You don't need a bed. The apartment is [furnished].",
+          "gapUk": "Ліжко тобі не потрібне. Квартира з меблями.",
+          "accept": [
+            "fully furnished"
+          ]
+        },
+        {
+          "id": "w2-l3-06",
+          "en": "move in",
+          "uk": "заселятися",
+          "gap": "New roommates [move in] every summer.",
+          "gapUk": "Нові сусіди по квартирі заселяються щоліта."
+        },
+        {
+          "id": "w2-l3-07",
+          "en": "a mess",
+          "uk": "безлад",
+          "gap": "Don't look at my room! It's [a mess].",
+          "gapUk": "Не дивися на мою кімнату! Там безлад.",
+          "accept": [
+            "such a mess",
+            "a real mess",
+            "a total mess"
+          ]
+        },
+        {
+          "id": "w2-l3-08",
+          "en": "do the dishes",
+          "uk": "мити посуд",
+          "gap": "I cook, and my husband [does the dishes].",
+          "gapUk": "Я готую, а чоловік миє посуд.",
+          "accept": [
+            "washes the dishes",
+            "does dishes"
+          ]
+        },
+        {
+          "id": "w2-l3-09",
+          "en": "take out the trash",
+          "uk": "виносити сміття",
+          "gap": "My son [takes out the trash] every evening.",
+          "gapUk": "Мій син щовечора виносить сміття.",
+          "accept": [
+            "takes the trash out",
+            "takes out the garbage",
+            "takes the garbage out"
+          ]
+        },
+        {
+          "id": "w2-l3-10",
+          "en": "Make yourself at home.",
+          "uk": "Почувайся як удома.",
+          "gap": "Come in! [Make yourself at home].",
+          "gapUk": "Заходь! Почувайся як удома."
+        }
+      ],
+      "dialogue": {
+        "title": "Нова квартира Тео",
+        "lines": [
+          {
+            "who": "Theo",
+            "en": "Come in, Maya! Make yourself at home.",
+            "uk": "Заходь, Маю! Почувайся як удома."
+          },
+          {
+            "who": "Maya",
+            "en": "Wow, it's so cozy! Is this your couch?",
+            "uk": "Ого, як затишно! Це твій диван?"
+          },
+          {
+            "who": "Theo",
+            "en": "No, the apartment is furnished. There's a bed, a table, and four chairs.",
+            "uk": "Ні, квартира з меблями. Є ліжко, стіл і чотири стільці."
+          },
+          {
+            "who": "Maya",
+            "en": "Nice! Is there a supermarket near here?",
+            "uk": "Чудово! Тут поруч є супермаркет?"
+          },
+          {
+            "who": "Theo",
+            "en": "There's one next door. And the park is within walking distance.",
+            "uk": "Є один, у сусідньому будинку. І до парку можна дійти пішки."
+          },
+          {
+            "who": "Maya",
+            "en": "So what's the problem? There's always a problem.",
+            "uk": "То в чому проблема? Проблема завжди є."
+          },
+          {
+            "who": "Theo",
+            "en": "Well, the utilities are expensive, and new roommates move in every month. But Dave is great. He does the dishes, and he takes out the trash.",
+            "uk": "Ну, комунальні дорогі, і щомісяця заселяються нові сусіди. Але Дейв чудовий. Він миє посуд і виносить сміття."
+          },
+          {
+            "who": "Maya",
+            "en": "Then why is the kitchen such a mess?",
+            "uk": "Тоді чому на кухні такий безлад?"
+          },
+          {
+            "who": "Theo",
+            "en": "That's not a mess. That's our dinner.",
+            "uk": "Це не безлад. Це наша вечеря."
+          }
+        ]
+      },
+      "speak": [
+        {
+          "q": "Tell me about your street. What is there? What isn't there?",
+          "sample": "There's a small park on my street, and there are two coffee shops. One of them is really good. There isn't a supermarket, so I take the bus. And there's a school, so it's very loud at eight in the morning.",
+          "self": [
+            "Чи кожне «є» починається з there is або there are?",
+            "Чи про кілька речей сказано are?"
+          ]
+        },
+        {
+          "q": "What's your favorite room at home? What's in it?",
+          "sample": "My favorite room is the kitchen. It's small but cozy. There's a big window, and there are five plants. They're my mom's. There isn't a TV, so we talk.",
+          "self": [
+            "Чи вперше there's, а далі it's або they're?",
+            "Чи місце стоїть у кінці, а не на початку?"
+          ]
+        },
+        {
+          "q": "Describe your dream home. What does it have?",
+          "sample": "My dream home has a big yard, and it's on a quiet street. There are three bedrooms, and there's a room for my music. The park is within walking distance. There aren't any loud neighbors. And somebody does the dishes every day, but it isn't me.",
+          "self": [
+            "Чи після my home стоїть has?",
+            "Чи «немає» – це there isn't або there aren't?"
+          ]
+        }
+      ]
+    },
+    {
+      "lesson": 4,
+      "title": "Чий це дім?",
+      "topics": {
+        "base": [
+          "possessives-pronouns",
+          "have",
+          "there-is"
+        ],
+        "next": [
+          "not-have-to",
+          "article-or-nothing",
+          "fixed-phrases"
+        ]
+      },
+      "warmup": {
+        "base": [
+          {
+            "uk": "Це не моя сумка, а її.",
+            "en": "It's not my bag. It's hers."
+          },
+          {
+            "uk": "У мого брата немає машини.",
+            "en": "My brother doesn't have a car."
+          },
+          {
+            "uk": "У тебе є брати чи сестри?",
+            "en": "Do you have any brothers or sisters?"
+          },
+          {
+            "uk": "У нашому будинку є спортзал.",
+            "en": "There's a gym in our building."
+          },
+          {
+            "uk": "Скільки кімнат у твоїй квартирі?",
+            "en": "How many rooms are there in your apartment?"
+          }
+        ],
+        "next": [
+          {
+            "uk": "Тобі не обов'язково приходити рано.",
+            "en": "You don't have to come early."
+          },
+          {
+            "uk": "Тут не можна паркуватися.",
+            "en": "You can't park here."
+          },
+          {
+            "uk": "Я купив лампу й килим. Лампа не працює.",
+            "en": "I bought a lamp and a rug. The lamp doesn't work."
+          },
+          {
+            "uk": "Улітку ми їздимо в гори.",
+            "en": "We go to the mountains in the summer."
+          },
+          {
+            "uk": "Вона ходить у спортзал двічі на тиждень.",
+            "en": "She goes to the gym twice a week."
+          }
+        ]
+      },
+      "infogap": {
+        "goal": "Ви шукаєте квартиру на літо для великої родини: вас шестеро. Один із вас читає оголошення, другий уже стоїть у квартирі. В оголошенні не все правда. Розпитайте одне одного англійською, кімната за кімнатою, і знайдіть шість відмінностей. Потім домовтеся про три речі, які попросите в господаря: на більше він не погодиться. Екран не показуйте.",
+        "sides": [
+          {
+            "name": "Оголошення",
+            "facts": [
+              "Ти читаєш оголошення. Розповідай повними реченнями: In the ad, there are two windows in the living room. Are there two?",
+              "Living room: 1 couch, 2 windows, a big TV",
+              "Kitchen: a table and 6 chairs, a new fridge, a washing machine",
+              "Bedroom 1: a big bed, a closet",
+              "Bedroom 2: 4 beds, a balcony",
+              "Building: an elevator",
+              "Для тебе найважливіше: 6 стільців і пральна машина. У тебе двоє малих дітей, і щодня багато прання."
+            ],
+            "ask": [
+              "In the ad, there is… / there are… – В оголошенні є…",
+              "Is there a … in the kitchen? – На кухні є…?",
+              "How many … are there? – Скільки там…?",
+              "Does the bedroom have a …? – У спальні є…?",
+              "Really? That's not in the ad! – Справді? Цього немає в оголошенні!",
+              "Can you say that again? – Можеш повторити?",
+              "We need … because I have two kids. – Нам потрібно…, бо в мене двоє дітей.",
+              "That's important for me. – Для мене це важливо.",
+              "Okay, let's ask for … – Гаразд, попросімо…"
+            ]
+          },
+          {
+            "name": "Квартира",
+            "facts": [
+              "Ти стоїш у квартирі й бачиш, як усе насправді. Питань і фраз у тебе немає: веди розмову, переходь від кімнати до кімнати й наприкінці кожної коротко підсумуй, що не збігається.",
+              "Вітальня: диван є, вікно одне, телевізора немає.",
+              "Кухня: стіл є, стільців лише три, холодильник новий, пральної машини немає.",
+              "Перша спальня: велике ліжко, шафа.",
+              "Друга спальня: чотири ліжка, балкона немає, зате на ліжку спить чийсь кіт.",
+              "Будинок: ліфт є і працює.",
+              "Для тебе найважливіше: щоб кота забрали, бо в тебе алергія, і пральна машина. А ще телевізор: улітку чемпіонат із футболу. Поясни, без чого можна обійтися, а без чого ні."
+            ],
+            "ask": []
+          }
+        ],
+        "answer": [
+          "Вітальня: There's one window, not two. There isn't a TV.",
+          "Кухня: There are only three chairs, not six. There isn't a washing machine.",
+          "Друга спальня: There isn't a balcony. There's a cat!",
+          "Однакове: the couch, the table, the fridge, the big bed, the closet, four beds and the elevator.",
+          "Три речі для господаря вибираєте самі, одного правильного варіанта немає. Наприклад: a washing machine, three more chairs, and no cat.",
+          "Перевірте себе: вперше кажемо There's a cat, а далі It's on the bed."
+        ]
+      },
+      "roleplay": {
+        "scene": "Нова історія. Ви брат і сестра, двоє братів або дві сестри. Бабуся переїжджає в маленьку квартиру, а ви розбираєте речі в її старому домі. Треба вирішити про чотири: гітару, великий старий годинник, коробку з фотографіями й кота Бориса. Цілі партнера не читай. Розмова закінчується, коли про кожне з чотирьох вирішено, де воно буде.",
+        "roles": [
+          {
+            "name": "Маленька квартира",
+            "goals": [
+              "Хто ти: живеш у маленькій квартирі на п'ятому поверсі, ліфта немає. Тварин у тебе немає, але є малі діти, і вони люблять котів.",
+              "Ціль 1: забрати фотографії. На них твої батьки, коли вони були молоді.",
+              "Ціль 2: не брати годинника. Він величезний і дуже гучний.",
+              "Ціль 3: дізнайся, чи має партнер час на кота. Якщо кіт потрібен вам обом, вирішіть, у кого йому буде краще.",
+              "Твій секрет: бабусина гітара вже в тебе вдома. Зізнайся, лише якщо спитають прямо, де вона."
+            ],
+            "phrases": [
+              "The cat can live with me. – Кіт може жити в мене.",
+              "This is Grandma's clock. It's not mine. – Це бабусин годинник. Він не мій.",
+              "I want the photos. Our parents are in them. – Я хочу фотографії. На них наші батьки.",
+              "There's no room in my apartment. – У моїй квартирі немає місця.",
+              "There isn't an elevator in my building. – У моєму будинку немає ліфта.",
+              "Do you have room for it? – У тебе є для нього місце?",
+              "Do you have time for a cat? – У тебе є час на кота?",
+              "My kids love him. – Мої діти його люблять.",
+              "You take the clock, and I take the photos. – Ти береш годинник, а я – фотографії.",
+              "Can you say that again? – Можеш повторити?",
+              "Okay, I have the guitar. It's at my place. – Гаразд, гітара в мене. Вона вдома.",
+              "I can bring it tonight. – Можу привезти її сьогодні ввечері.",
+              "That's fair. – Це справедливо.",
+              "Sorry, that's not fair. – Вибач, це несправедливо."
+            ]
+          },
+          {
+            "name": "Будинок за містом",
+            "goals": [
+              "Хто ти: живеш за містом у великому будинку, часто їздиш у відрядження.",
+              "Розмову ведеш ти: став прості запитання й не поспішай. Половина розмови за партнером. Устигнути все не обов'язково.",
+              "Складність 1: щойно дзвонила бабуся. Вона хоче ввечері пограти на гітарі, а гітари в домі немає. Дізнайся, де вона, але нікого не звинувачуй, і домовся, коли її повернути.",
+              "Складність 2: фотографії теж хочеш ти. Запропонуй, як зробити, щоб вони були у вас обох.",
+              "Складність 3: годинник викидати не можна, бабуся просила. Тобі він не подобається, але місце в тебе є. Погоджуйся, лише якщо отримаєш щось навзаєм.",
+              "Складність 4: кота ти любиш, але тебе не буває вдома по два тижні на місяць. Поясни, що можна, а чого не варто робити з котом, і знайди рішення, яке влаштує обох.",
+              "Наприкінці підсумуй англійською, хто що забирає, і спитай, чи все так."
+            ],
+            "phrases": []
+          }
+        ]
+      },
+      "retell": {
+        "task": "Розкажи англійською про річ, яка є у вашій родині багато років: звідки вона, чия була спочатку й чому її не викидають. Нічого не згадується – розкажи про бабусин дім із рольової гри, ніби це сталося з тобою.",
+        "points": [
+          "Що це за річ і який вигляд має.",
+          "Чия вона була спочатку.",
+          "Яка історія з нею пов'язана.",
+          "Де вона тепер і що з нею буде далі."
+        ]
+      },
+      "game": {
+        "title": "Вгадай кімнату",
+        "minutes": 12,
+        "text": [
+          "Один загадує кімнату або місце, яке знаєте ви обоє: кухню батьків, офіс, кав'ярню, кімнату друга. Назву записує й не показує.",
+          "Другий ставить до 15 питань англійською, на які можна відповісти лише «так» або «ні»: Is there a bed in this room? Are there two windows? Does it have a balcony? Is it yours?",
+          "Відповідай коротко тим самим словом: Yes, there is. No, it doesn't. Якщо питання складене неправильно, скажи Try again: виправити можна один раз, нове питання не рахується.",
+          "Після п'ятого питання можна попросити одну підказку. Дай її повним реченням: There's a very old couch there. My mom has the key.",
+          "Потім міняєтеся. Виграє той, кому вистачило менше питань."
+        ]
+      },
+      "claude": "Пограймо в рольову гру англійською, голосом. Ти – Ліса, господиня, яка здає квартиру, а я хочу її винайняти й телефоную, щоб розпитати. Ти привітна й дуже хвалиш квартиру. У тебе є маленький секрет: у ванній живе твій папуга, і він голосно співає о шостій ранку. Час від часу ти натякаєш на дивні звуки.\n\nЯк говорити: американською розмовною англійською, найпростішими словами, одне-два короткі речення за раз, повільно. Використовуй there is/there are, have, my/mine, me/him, Present Simple. Інших часів уникай. Став одне запитання за раз і чекай на відповідь, навіть якщо я довго думаю. Не підказуй і не закінчуй за мене речення. Говори менше, ніж я.\n\nЯкщо я скажу \"Harder, please\", говори складніше: розкажи про правила в домі й питай, що мені дозволено, а що не обов'язково, і виправляй також don't have to, can't, shouldn't і артиклі a та the.\n\nПро що: скільки кімнат, що є на кухні, чи є ліфт і балкон, що поруч із будинком, яка в мене родина й чи є в мене тварини. Стеж, щоб я теж ставив або ставила питання: якщо я лише відповідаю, скажи: \"And what about you? Ask me something!\" Про папугу зізнайся, лише коли я спитаю прямо.\n\nЯк виправляти: зважай тільки на чотири речі – місце замість there is на початку (In the kitchen is a table), have not чи has замість don't have і doesn't have, my замість mine і he чи she замість him чи her після дієслова. Почуєш таку помилку – скажи лише \"Try that again?\" і чекай. Якщо вдруге теж неправильно, скажи правильне речення, дай мені його повторити й веди розмову далі. Інших помилок не виправляй, хіба що тебе зовсім не зрозуміло.\n\nПісля приблизно п'ятнадцяти моїх відповідей скажи \"Okay, let's stop here\" і перейди на українську. Назви одну річ, яка виходить добре, з прикладом із моїх слів. Потім до трьох моїх помилок: як я кажу, як правильно й чому, одним реченням кожну. Попроси мене сказати ці речення ще раз англійською. Якщо помилок менше трьох, не вигадуй.\n\nПочни зараз, англійською: візьми слухавку як Ліса, привітайся й постав перше запитання."
+    }
+  ]
+}

@@ -4006,6 +4006,282 @@
       ]
     }
   ],
+  "more": [
+    {
+      "id": "not-have-to",
+      "title": "don't have to, must not, shouldn't",
+      "uk": "Не обов'язково, не можна й не варто",
+      "search": [
+        "dont have to",
+        "don't have to",
+        "doesn't have to",
+        "didn't have to",
+        "must not",
+        "mustn't",
+        "shouldn't",
+        "can't",
+        "not allowed to",
+        "don't need to",
+        "не обов'язково",
+        "не треба",
+        "не мушу",
+        "не можна",
+        "не варто",
+        "заборона",
+        "порада",
+        "можеш не"
+      ],
+      "short": "{Don't have to} – «не обов'язково»: можна, але потреби немає. {Must not} і {can't} – «не можна»: заборона. {Shouldn't} – «не варто»: порада, рішення за тобою.",
+      "table": {
+        "head": [
+          "Що кажеш",
+          "Тепер",
+          "У минулому"
+        ],
+        "rows": [
+          [
+            "Немає потреби",
+            "you {don't have to} / {don't need to} go",
+            "you {didn't have to} go"
+          ],
+          [
+            "Заборона в розмові",
+            "you {can't} / {aren't allowed to} go",
+            "you {couldn't} / {weren't allowed to} go"
+          ],
+          [
+            "Заборона в правилах",
+            "you {must not} go",
+            "you {weren't allowed to} go"
+          ],
+          [
+            "Порада",
+            "you {shouldn't} go",
+            "you {shouldn't have gone}"
+          ]
+        ]
+      },
+      "hints": [
+        "Перевірка: можна це зробити, якщо хочеться? Так – {don't have to}. Ні – {can't} або {must not}.",
+        "«Можеш не відповідати» – You {don't have to} answer. А You {can't} answer – «не можеш відповісти».",
+        "Після he, she, it – {doesn't have to}, у питанні – {Do} I {have to}…?",
+        "Після {shouldn't}, {can't}, {must not} дієслово стоїть без to: You shouldn't {worry}."
+      ],
+      "compare": [
+        {
+          "en": "You {don't have to} tell her.",
+          "uk": "Казати їй не обов'язково. (Вирішуй сам.)"
+        },
+        {
+          "en": "You {must not} tell her.",
+          "uk": "Казати їй не можна. (Це таємниця.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "You mustn't bring anything, we have everything.",
+        "right": "You {don't have to} bring anything, we have everything.",
+        "why": "Українське «не мусиш» означає, що потреби немає. А mustn't англійською – заборона: гість подумає, що приносити щось не дозволено."
+      },
+      "see": [
+        "have-to-must",
+        "should",
+        "can-could"
+      ]
+    },
+    {
+      "id": "article-or-nothing",
+      "title": "a, the чи нічого",
+      "uk": "Якийсь, той самий чи взагалі",
+      "search": [
+        "a or the",
+        "no article",
+        "without article",
+        "артикль чи без",
+        "нульовий артикль",
+        "взагалі",
+        "загалом",
+        "the only",
+        "the same",
+        "the best",
+        "перша згадка",
+        "який саме"
+      ],
+      "short": "Вирішує той, хто слухає. Не знає, про який саме мова, – {a}. Знає – {the}. А коли йдеться про щось узагалі, у множині або те, чого не рахують, артикля немає.",
+      "table": {
+        "head": [
+          "Про що мова",
+          "Артикль",
+          "Приклад"
+        ],
+        "rows": [
+          [
+            "Один якийсь, уперше",
+            "{a}, {an}",
+            "I bought {a} lamp."
+          ],
+          [
+            "Про нього вже сказали",
+            "{the}",
+            "{The} lamp is broken."
+          ],
+          [
+            "Він тут один",
+            "{the}",
+            "Close {the} door."
+          ],
+          [
+            "Ти сам уточнюєш, який",
+            "{the}",
+            "{the} key to {the} garage"
+          ],
+          [
+            "Єдиний, перший, найкращий",
+            "{the}",
+            "{the} only key, {the} best day"
+          ],
+          [
+            "Узагалі",
+            "без артикля",
+            "Dogs need exercise."
+          ],
+          [
+            "Професія",
+            "{a}, {an}",
+            "She's {a} vet."
+          ]
+        ]
+      },
+      "hints": [
+        "Одна річ сама майже не стоїть: перед нею {a}, {the}, {my} або {this}. Винятки – готові вирази: at home, in bed.",
+        "Перевірка на «взагалі»: можна додати це слово – без артикля. Можна додати «ось цей» – the.",
+        "Після {my}, {this} та імені з 's артикля немає: Sam's car.",
+        "Після {there is} зазвичай a, бо річ нова: There's {a} balcony."
+      ],
+      "compare": [
+        {
+          "en": "I don't like {coffee}.",
+          "uk": "Я не люблю кави. (Узагалі.)"
+        },
+        {
+          "en": "I don't like {the coffee}.",
+          "uk": "Мені не подобається ця кава. (Та, що в чашці.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "The life is too short for bad coffee.",
+        "right": "{Life} is too short for bad coffee.",
+        "why": "Про життя загалом кажуть без артикля. The було б про конкретне життя: the life of my grandfather."
+      },
+      "see": [
+        "articles",
+        "some-any",
+        "there-is"
+      ]
+    },
+    {
+      "id": "fixed-phrases",
+      "title": "Сталі вирази: at home, go to the mountains",
+      "uk": "Вирази, де артикль треба просто запам'ятати",
+      "search": [
+        "at home",
+        "at work",
+        "in bed",
+        "go to bed",
+        "go to work",
+        "on vacation",
+        "by car",
+        "by bus",
+        "go to the mountains",
+        "to the beach",
+        "to the movies",
+        "in the country",
+        "in the morning",
+        "play the guitar",
+        "a hundred",
+        "twice a week",
+        "in a hurry",
+        "for a walk",
+        "have a good time",
+        "сталі вирази",
+        "у гори",
+        "на море",
+        "на тиждень",
+        "сто",
+        "поспішати"
+      ],
+      "short": "У готових виразах артикль не вибирають, а запам'ятовують разом зі словами: {at home} без нічого, {go to the mountains} із the, {twice a week} з a.",
+      "table": {
+        "head": [
+          "Без артикля",
+          "З {the}",
+          "З {a}"
+        ],
+        "rows": [
+          [
+            "at {home}, at {work}",
+            "go to {the} mountains",
+            "{a} hundred, {a} thousand"
+          ],
+          [
+            "go to {bed}, in {bed}",
+            "go to {the} beach",
+            "twice {a} week"
+          ],
+          [
+            "go to {work}, at {school}",
+            "go to {the} movies",
+            "$30 {an} hour"
+          ],
+          [
+            "on {vacation}",
+            "go to {the} gym, {the} doctor",
+            "have {a} good time"
+          ],
+          [
+            "by {bus}, by {car}, on {foot}",
+            "in {the} country",
+            "in {a} hurry"
+          ],
+          [
+            "have {breakfast}, for {dinner}",
+            "in {the} morning",
+            "go for {a} walk"
+          ],
+          [
+            "at {night}",
+            "play {the} guitar",
+            "take {a} break"
+          ]
+        ]
+      },
+      "hints": [
+        "Без артикля – коли важить справа, а не місце: {in bed} – спить, {at school} – учиться.",
+        "Про саме місце чи меблі – з the: The cat is on {the bed}.",
+        "«На тиждень, на годину» – просто a: once {a} month. Слова «на» тут немає.",
+        "Про хворого американці кажуть in {the} hospital, британці – in hospital."
+      ],
+      "compare": [
+        {
+          "en": "She's {in bed}.",
+          "uk": "Вона в ліжку. (Спить або хворіє.)"
+        },
+        {
+          "en": "Your bag is {on the bed}.",
+          "uk": "Твоя сумка на ліжку. (Лежить на меблях.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "We go to mountains every summer.",
+        "right": "We go to {the} mountains every summer.",
+        "why": "Здається, що гори тут «якісь». Але це готовий вираз: гори, море й пляж, куди їздять відпочивати, завжди з the."
+      },
+      "see": [
+        "articles",
+        "prepositions-time",
+        "prepositions-movement"
+      ]
+    }
+  ],
   "irregular": [
     {
       "base": "be",
