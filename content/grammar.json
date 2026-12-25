@@ -480,7 +480,7 @@
       "mistake": {
         "wrong": "In our building is a laundry room.",
         "right": "{There's} a laundry room in our building.",
-        "why": "Українською речення починається з місця: «У нашому будинку є пральня». І there губиться. Англійською there is потрібне завжди, а місце найпростіше поставити в кінець."
+        "why": "Українською речення починається з місця: «У нашому будинку є пральня». І there губиться. У розмові без there is не обійтися, а місце найпростіше поставити в кінець."
       },
       "see": [
         "have",
@@ -4066,7 +4066,7 @@
       "hints": [
         "Перевірка: можна це зробити, якщо хочеться? Так – {don't have to}. Ні – {can't} або {must not}.",
         "«Можеш не відповідати» – You {don't have to} answer. А You {can't} answer – «тобі не можна відповідати» або «не можеш відповісти».",
-        "Після he, she, it – {doesn't have to}, у питанні – {Do} I {have to}…?",
+        "Після he, she, it – {doesn't have to}, у питанні – {Does} she {have to}…?",
         "Після {shouldn't}, {can't}, {must not} дієслово стоїть без to: You shouldn't {worry}.",
         "You {shouldn't have gone} – «не варто було йти»: це вже не порада, а жаль чи докір."
       ],
@@ -4133,7 +4133,7 @@
             "Close {the} door."
           ],
           [
-            "Ти сам уточнюєш, який",
+            "Ти уточнюєш, і такий лише один",
             "{the}",
             "{the} key to {the} garage"
           ],
@@ -4156,8 +4156,8 @@
       },
       "hints": [
         "Одна річ сама майже не стоїть: перед нею {a}, {the}, {my} або {this}. Винятки – готові вирази: at home, in bed.",
-        "Перевірка на «взагалі»: можна додати це слово – без артикля. Можна додати «ось цей» – the.",
-        "Після {my}, {this} та імені з 's артикля немає: Sam's car.",
+        "Перевірка на «взагалі»: можна додати це слово – без артикля. Можна додати «ось цей» – the. Уточнення ще не означає the: {a} house in the suburbs – таких багато.",
+        "Після {my}, {this} та імені з 's артикля немає: Sam's car, {my} best friend.",
         "Після {there is} зазвичай a, бо річ нова: There's {a} balcony."
       ],
       "compare": [
@@ -4260,6 +4260,7 @@
       "hints": [
         "Без артикля – коли важить справа, а не місце: {in bed} – спить, {at school} – учиться.",
         "Про саме місце чи меблі – з the: The cat is on {the bed}.",
+        "Список із {the} треба запам'ятати. Restaurant, café, party до нього не входять: We went to {a} restaurant.",
         "«На тиждень, на годину» – просто a: once {a} month. Слова «на» тут немає.",
         "Про хворого американці кажуть in {the} hospital, британці – in hospital.",
         "Play {the} guitar і play guitar – обидва правильні."
@@ -5100,6 +5101,144 @@
           "uk": "Вона хвилюється через іспит."
         }
       ]
+    }
+  ],
+  "marks": [
+    {
+      "topic": "present-simple",
+      "mark": "every day, on Mondays, usually",
+      "take": "Present Simple",
+      "en": "I {usually} {cook} {on Mondays}.",
+      "uk": "Звичка, не лише зараз.",
+      "sure": true
+    },
+    {
+      "topic": "perfect-or-past",
+      "mark": "yesterday, last week, in 2019, two days ago",
+      "take": "Past Simple",
+      "en": "She {called} two days {ago}.",
+      "uk": "Момент названо, і він минув.",
+      "sure": true
+    },
+    {
+      "topic": "perfect-or-past",
+      "mark": "when I was…",
+      "take": "Past Simple",
+      "en": "I {played} chess {when I was} a kid.",
+      "uk": "Тоді, у дитинстві.",
+      "sure": true
+    },
+    {
+      "topic": "for-since",
+      "mark": "since May, since 2019",
+      "take": "Perfect",
+      "en": "Nick{'s worked} here {since May}.",
+      "uk": "Від якоїсь точки й дотепер.",
+      "sure": true
+    },
+    {
+      "topic": "present-perfect-continuous",
+      "mark": "lately",
+      "take": "Perfect, про дію з -ing",
+      "en": "I{'ve been cooking} a lot {lately}.",
+      "uk": "Останнім часом і досі.",
+      "sure": true
+    },
+    {
+      "topic": "for-since",
+      "mark": "so far",
+      "take": "Perfect",
+      "en": "We{'ve sold} two cars {so far}.",
+      "uk": "Підсумок дотепер.",
+      "sure": false
+    },
+    {
+      "topic": "for-since",
+      "mark": "so far",
+      "take": "Present Continuous",
+      "en": "It{'s going} well {so far}.",
+      "uk": "Як іде зараз.",
+      "sure": false
+    },
+    {
+      "topic": "for-since",
+      "mark": "for a year",
+      "take": "Perfect",
+      "en": "I{'ve worked} here {for a year}.",
+      "uk": "І досі тут.",
+      "sure": false
+    },
+    {
+      "topic": "for-since",
+      "mark": "for a year",
+      "take": "Past Simple",
+      "en": "I {worked} there {for a year}.",
+      "uk": "Уже не там.",
+      "sure": false
+    },
+    {
+      "topic": "for-since",
+      "mark": "How long…?",
+      "take": "Perfect",
+      "en": "{How long} {have} you {been} here?",
+      "uk": "Ще тут.",
+      "sure": false
+    },
+    {
+      "topic": "for-since",
+      "mark": "How long…?",
+      "take": "Past Simple",
+      "en": "{How long} {did} you {stay}?",
+      "uk": "Поїздка вже позаду.",
+      "sure": false
+    },
+    {
+      "topic": "perfect-or-past",
+      "mark": "today, this week",
+      "take": "Perfect",
+      "en": "I{'ve had} two meetings {today}.",
+      "uk": "Підсумок дотепер.",
+      "sure": false
+    },
+    {
+      "topic": "perfect-or-past",
+      "mark": "today, this week",
+      "take": "Past Simple",
+      "en": "I {saw} Grace {today}.",
+      "uk": "Окрема подія.",
+      "sure": false
+    },
+    {
+      "topic": "perfect-or-past",
+      "mark": "never",
+      "take": "Perfect",
+      "en": "I{'ve never tried} sushi.",
+      "uk": "За все життя.",
+      "sure": false
+    },
+    {
+      "topic": "perfect-or-past",
+      "mark": "never",
+      "take": "Past Simple",
+      "en": "I {never tried} it as a kid.",
+      "uk": "Дитинство минуло.",
+      "sure": false
+    },
+    {
+      "topic": "perfect-or-past",
+      "mark": "already, just, yet",
+      "take": "Perfect",
+      "en": "I{'ve} {already} {eaten}.",
+      "uk": "Так скажуть усюди.",
+      "sure": false
+    },
+    {
+      "topic": "perfect-or-past",
+      "mark": "already, just, yet",
+      "take": "Past Simple",
+      "en": "I {already} {ate}.",
+      "uk": "Так теж кажуть у США.",
+      "sure": false
     }
   ]
 }

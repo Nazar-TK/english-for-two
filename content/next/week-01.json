@@ -2704,8 +2704,8 @@
               "uk": "Ми граємо в шахи від обіду."
             },
             {
-              "en": "We{'ve had} this old chess set for years.",
-              "uk": "Ці старі шахи в нас уже багато років."
+              "en": "We{'ve had} this old chessboard for years.",
+              "uk": "Ця стара шахівниця в нас уже багато років."
             }
           ],
           "question": {
@@ -3071,7 +3071,7 @@
             "How long have you 2 been working together, and how did you meet?",
             "How long have you 2 worked together, and how did you meet?"
           ],
-          "why": "Працюєте й досі – have you been working. Познайомилися один раз – did you meet.",
+          "why": "Працюєте й досі – have you been working, і have you worked теж правильно. Познайомилися один раз – did you meet.",
           "wrong": {
             "How long are you working together, and how did you meet": "Друга частина правильна. У першій відрізок до сьогодні: have you been working.",
             "How long do you work together, and how did you meet": "Друга частина правильна. У першій відрізок до сьогодні: have you been working.",
@@ -3247,7 +3247,8 @@
             "Nick"
           ],
           "answers": [
-            "Nick has been boxing a lot, and he has lost some weight."
+            "Nick has been boxing a lot, and he has lost some weight.",
+            "Nik has been boxing a lot, and he has lost some weight."
           ],
           "why": "Обидва 's – це has. Been boxing – чим займається, has lost – що з того вийшло.",
           "wrong": {
