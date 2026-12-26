@@ -539,7 +539,7 @@
           "why": "Hungry каже, який ти, тому потрібне am, а після нього not.",
           "wrong": {
             "not": "Українською досить «не голодний». Англійською not чіпляється до «є»: I am not hungry.",
-            "do not": "Hungry – не дія, а стан, тож замість do потрібне am: I am not hungry."
+            "do not": "Hungry – не дієслово, а який ти, тож замість do потрібне am: I am not hungry."
           }
         },
         {
@@ -2187,10 +2187,10 @@
           "answers": [
             "She loves her job, but she is always busy."
           ],
-          "why": "Loves – дія з -s. She's always busy – це she is: про стан кажемо з is.",
+          "why": "Loves – дієслово з -s. She's always busy – це she is: яка вона, кажемо з is.",
           "wrong": {
             "She love her job, but she's always busy.": "She – отже loves, із -s на кінці.",
-            "She loves her job, but she always busy.": "She's = she is. Busy – це стан, тому перед ним потрібне is.",
+            "She loves her job, but she always busy.": "She's = she is. Busy – яка вона, а не дієслово, тому перед ним потрібне is.",
             "She loves her job, but always busy.": "У записі після but є she's: but she's always busy."
           }
         },

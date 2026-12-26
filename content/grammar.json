@@ -121,7 +121,7 @@
         ]
       },
       "hints": [
-        "Always, usually, often, sometimes, never, every day, on Fridays.",
+        "Always, usually, often, sometimes, never, on Fridays.",
         "Usually, often, never стоять перед дієсловом, але після am, is, are: She {usually} drives. She's {usually} late.",
         "Now і today самі не вирішують: I {need} it now. The store {closes} at six today.",
         "Пиши: go – go{es}, watch – watch{es}, study – stud{ies}, have – {has}."
@@ -535,8 +535,8 @@
         ]
       },
       "hints": [
-        "Right now, at the moment, these days, Look! Listen!",
-        "Today, now, this week самі не вирішують: I{'m working} from home today, але I {have} a meeting today.",
+        "Right now, at the moment, Look! Listen! – коли мова про дію. Без дії: I{'m} busy right now.",
+        "Today, now, these days самі не вирішують: I{'m working} from home today, але I {have} a meeting today.",
         "Не обов'язково цієї секунди: I{'m reading} a great book можна сказати й за вечерею.",
         "Пиши: make – mak{ing}, run – run{ning}, lie – l{ying}."
       ],
@@ -622,7 +622,7 @@
           ],
           [
             "Підказки",
-            "usually, every day, never",
+            "usually, on Mondays, never",
             "right now, at the moment"
           ]
         ]
@@ -4285,6 +4285,553 @@
         "prepositions-time",
         "prepositions-movement"
       ]
+    },
+    {
+      "id": "get-used-to",
+      "title": "be used to, get used to",
+      "uk": "Мені це звично, звикаю, звикну",
+      "search": [
+        "be used to",
+        "get used to",
+        "got used to",
+        "getting used to",
+        "used to doing",
+        "im used to",
+        "звикнути",
+        "звик",
+        "звикла",
+        "звикаю",
+        "звично",
+        "незвично",
+        "accustomed"
+      ],
+      "short": "{Be used to} – стан: звично або незвично. {Get used to} – зміна: звикати. Після обох – назва або дієслово з {-ing}: I'm used to {the cold}. I'm used to work{ing} late.",
+      "table": {
+        "head": [
+          "Час",
+          "звично: {be used to}",
+          "звикаю: {get used to}"
+        ],
+        "rows": [
+          [
+            "зараз",
+            "I{'m used to} it",
+            "I{'m getting used to} it"
+          ],
+          [
+            "минуле",
+            "I {was used to} it",
+            "I {got used to} it"
+          ],
+          [
+            "дотепер",
+            "–",
+            "I{'ve gotten used to} it"
+          ],
+          [
+            "майбутнє",
+            "I{'ll be used to} it soon",
+            "I{'ll get used to} it"
+          ],
+          [
+            "−",
+            "I{'m not used to} it",
+            "I {can't get used to} it"
+          ],
+          [
+            "?",
+            "{Are} you {used to} it?",
+            "{Did} you {get used to} it?"
+          ]
+        ]
+      },
+      "hints": [
+        "Спитай себе: це стан чи зміна? Звично або незвично – {be}, і «я звик рано вставати» теж. Звикаю, звикну, за місяць звикли – {get}.",
+        "Після to – назва або -ing: used to {spicy food}, used to {driving} at night.",
+        "Без be чи get це інше: I {used to drive} – колись водив машину, а тепер ні.",
+        "«Щоб хтось щось робив»: She's used to {people asking} for help.",
+        "Британці кажуть {got used to} й у Perfect: I've {got} used to it."
+      ],
+      "compare": [
+        {
+          "en": "I{'m used to living} in a big city.",
+          "uk": "Мені звично жити у великому місті."
+        },
+        {
+          "en": "I {used to live} in a big city.",
+          "uk": "Колись я жив у великому місті. (Тепер ні.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "He's used to drive on the left.",
+        "right": "He's used to {driving} on the left.",
+        "why": "Здається, що після to завжди просте дієслово: want to drive. Але тут to означає «до чого», як в used to the rain. Тому дія стає назвою: driving."
+      },
+      "see": [
+        "used-to",
+        "to-or-ing",
+        "verb-preposition"
+      ]
+    },
+    {
+      "id": "always-ing",
+      "title": "He's always losing his keys",
+      "uk": "Коли щось трапляється аж надто часто: «вічно він…»",
+      "search": [
+        "always continuous",
+        "is always doing",
+        "always ing",
+        "constantly",
+        "forever",
+        "keeps doing",
+        "вічно",
+        "постійно",
+        "знову",
+        "дратує",
+        "роздратування",
+        "was always"
+      ],
+      "short": "Факт – {always} і просте дієслово: She always {calls} on Sundays. «Вічно», з почуттям – {be always} і {-ing}: She{'s always calling} at the wrong time!",
+      "table": {
+        "head": [
+          "Що кажемо",
+          "Факт",
+          "Почуття: «вічно»"
+        ],
+        "rows": [
+          [
+            "зараз",
+            "he always {asks}",
+            "he{'s always asking}"
+          ],
+          [
+            "минуле",
+            "he always {asked}",
+            "he {was always asking}"
+          ],
+          [
+            "?",
+            "{Does} he always {ask}?",
+            "Why {is} he {always asking}?"
+          ],
+          [
+            "Настрій",
+            "спокійно",
+            "дратує, смішить, зворушує"
+          ]
+        ]
+      },
+      "hints": [
+        "Не завжди злість: My niece{'s always drawing} me pictures. (Тішить.)",
+        "Стани лишаються без -ing, навіть коли дратують: He always {thinks} he's right.",
+        "Розклад і правила почуттів не мають: The bank always {closes} at five.",
+        "Замість always кажуть {constantly}, {forever}, або {keep} і -ing: The printer {keeps breaking}.",
+        "Always стоїть одразу після am, is, are, was, were."
+      ],
+      "compare": [
+        {
+          "en": "Our boss always {starts} meetings on time.",
+          "uk": "Начальниця завжди починає наради вчасно. (Факт.)"
+        },
+        {
+          "en": "Our boss {is always starting} new projects!",
+          "uk": "Начальниця вічно починає нові проєкти! (Аж забагато.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "My brother always taking my charger!",
+        "right": "My brother{'s} always taking my charger!",
+        "why": "Always звучить так голосно, що маленьке is губиться. Але саме taking часу не показує: перед always потрібне am, is або are."
+      },
+      "timeline": {
+        "events": [
+          {
+            "kind": "habit",
+            "at": "past",
+            "to": "future",
+            "en": "She always calls on Sundays.",
+            "uk": "Завжди дзвонить у неділю."
+          },
+          {
+            "kind": "habit",
+            "at": "past",
+            "to": "now",
+            "en": "He's always taking my charger!",
+            "uk": "Вічно бере мою зарядку!"
+          }
+        ]
+      },
+      "see": [
+        "simple-or-continuous",
+        "present-continuous",
+        "stative-verbs"
+      ]
+    },
+    {
+      "id": "so-do-i",
+      "title": "So do I. Neither do I.",
+      "uk": "«Я теж», «я теж ні», «а я навпаки»",
+      "search": [
+        "so do i",
+        "neither do i",
+        "so am i",
+        "neither am i",
+        "so have i",
+        "me too",
+        "me neither",
+        "either",
+        "я теж",
+        "я також",
+        "теж ні",
+        "а я ні",
+        "погодитися"
+      ],
+      "short": "{So} + слово-помічник + {I} – «я теж». {Neither} + помічник + {I} – коли в реченні є «не». Помічника беремо з речення співрозмовника, а якщо його немає – {do}, {does}, {did}.",
+      "table": {
+        "head": [
+          "Тобі кажуть",
+          "я теж",
+          "він теж",
+          "а я навпаки"
+        ],
+        "rows": [
+          [
+            "I'm cold.",
+            "So {am} I.",
+            "So {is} he.",
+            "I{'m not}."
+          ],
+          [
+            "I was home.",
+            "So {was} I.",
+            "So {was} he.",
+            "I {wasn't}."
+          ],
+          [
+            "I need a break.",
+            "So {do} I.",
+            "So {does} he.",
+            "I {don't}."
+          ],
+          [
+            "I forgot.",
+            "So {did} I.",
+            "So {did} he.",
+            "I {didn't}."
+          ],
+          [
+            "I've finished.",
+            "So {have} I.",
+            "So {has} he.",
+            "I {haven't}."
+          ],
+          [
+            "I can't cook.",
+            "Neither {can} I.",
+            "Neither {can} he.",
+            "I {can}."
+          ],
+          [
+            "I won't go.",
+            "Neither {will} I.",
+            "Neither {will} he.",
+            "I {will}."
+          ]
+        ]
+      },
+      "hints": [
+        "Порядок як у питанні: So {do I}, не «So I do».",
+        "Never – теж «не»: I{'ve never} skied. – Neither {have} I.",
+        "Have у значенні «мати» – просте дієслово: I have a headache. – So {do} I.",
+        "Коротко в розмові: {Me too} і {Me neither}.",
+        "Інакше те саме: I do {too}. I don't {either}."
+      ],
+      "compare": [
+        {
+          "en": "– I like horror movies. – {So do I}.",
+          "uk": "– Люблю фільми жахів. – Я теж."
+        },
+        {
+          "en": "– I don't like horror movies. – {Neither do I}.",
+          "uk": "– Не люблю фільмів жахів. – Я теж."
+        }
+      ],
+      "mistake": {
+        "wrong": "– I didn't see the email. – Me too.",
+        "right": "– I didn't see the email. – {Me neither}.",
+        "why": "Українське «я теж» годиться завжди. Англійською too – лише коли в реченні немає «не», інакше me neither або neither did I."
+      },
+      "see": [
+        "present-simple-questions",
+        "past-simple-questions",
+        "present-perfect"
+      ]
+    },
+    {
+      "id": "uncountable",
+      "title": "advice, plenty of, a couple of",
+      "uk": "Чого англійською не рахують і як сказати, скільки",
+      "search": [
+        "uncountable",
+        "advice",
+        "news",
+        "information",
+        "furniture",
+        "luggage",
+        "homework",
+        "research",
+        "traffic",
+        "piece of",
+        "plenty of",
+        "a couple of",
+        "several",
+        "порада",
+        "новина",
+        "меблі",
+        "багаж",
+        "інформація",
+        "незлічувані",
+        "вдосталь",
+        "пара"
+      ],
+      "short": "{Advice, news, information, furniture} не рахують: немає ні {a}, ні {-s}, а дієслово в однині. Одну річ називають через {a piece of}: a piece of {advice}.",
+      "table": {
+        "head": [
+          "Скільки",
+          "Рахуємо",
+          "Не рахуємо"
+        ],
+        "rows": [
+          [
+            "Один, одна",
+            "{a} chair",
+            "{a piece of} furniture"
+          ],
+          [
+            "Дві-три",
+            "{a couple of} chairs",
+            "{a couple of pieces of} furniture"
+          ],
+          [
+            "Кілька, трохи",
+            "{a few, several} chairs",
+            "{a little, some} furniture"
+          ],
+          [
+            "Досить, із запасом",
+            "{plenty of} chairs",
+            "{plenty of} furniture"
+          ],
+          [
+            "Скільки?",
+            "{How many} chairs?",
+            "{How much} furniture?"
+          ],
+          [
+            "Дієслово",
+            "The chairs {are} new.",
+            "The furniture {is} new."
+          ]
+        ]
+      },
+      "hints": [
+        "Не рахують: advice, news, information, furniture, luggage, homework, research, progress, traffic, equipment, money, hair.",
+        "News має -s, але це одне: The news {is} good. Далі – {it}. Hair теж одне, а {a hair} – одна волосина.",
+        "Рахувати можна інше слово: a {tip}, a {chair}, a {suitcase}, an {article}.",
+        "Перед plenty немає a. А перед couple – є: {a couple of} days.",
+        "Experience – досвід, його не рахують. {An experience} – пригода, їх рахують."
+      ],
+      "compare": [
+        {
+          "en": "She has {a lot of experience}.",
+          "uk": "У неї великий досвід."
+        },
+        {
+          "en": "It was {a great experience}.",
+          "uk": "Це була чудова пригода."
+        }
+      ],
+      "mistake": {
+        "wrong": "The news are terrible today.",
+        "right": "The news {is} terrible today.",
+        "why": "Новини українською – множина, та й -s на кінці схоже на множину. Але news англійською одне: is, was, has."
+      },
+      "see": [
+        "quantity",
+        "some-any",
+        "articles"
+      ]
+    },
+    {
+      "id": "to-or-ing-meaning",
+      "title": "to чи -ing: stop, try, remember",
+      "uk": "Те саме дієслово, а думка інша",
+      "search": [
+        "stop to",
+        "stop doing",
+        "stop ing",
+        "try to",
+        "try doing",
+        "remember to",
+        "remember doing",
+        "forget to",
+        "forget doing",
+        "never forget",
+        "quit",
+        "give up",
+        "перестати",
+        "зупинитися",
+        "кинути",
+        "не забути",
+        "пам'ятати",
+        "намагатися",
+        "спробувати"
+      ],
+      "short": "{To} – це справа: її треба або треба було зробити. {-ing} – сама дія: її кидають, згадують або просто пробують. Stop {to eat} – зупинитися поїсти, stop {eating} – перестати їсти.",
+      "table": {
+        "head": [
+          "Дієслово",
+          "{to}",
+          "{-ing}"
+        ],
+        "rows": [
+          [
+            "stop",
+            "We stopped {to rest}. Щоб відпочити.",
+            "We stopped {arguing}. Перестали."
+          ],
+          [
+            "remember",
+            "Remember {to pay}. Не забудь.",
+            "I remember {paying}. Пам'ятаю, як платив."
+          ],
+          [
+            "forget",
+            "I forgot {to pay}. Не заплатив.",
+            "I'll never forget {meeting} her. Спогад."
+          ],
+          [
+            "try",
+            "I tried {to lift} it. Намагався.",
+            "Try {calling} him. Може, допоможе."
+          ]
+        ]
+      },
+      "hints": [
+        "Спитай себе: дію кидають або згадують, як вона була? Тоді {-ing}. Це справа, яку треба (чи треба було) зробити? Тоді {to}.",
+        "Not стоїть перед to: I'm trying {not to laugh}.",
+        "{Quit} і {give up} теж «кинути». Дія після них – з -ing: She quit {smoking}. Річ – як є: She quit {sugar}.",
+        "У розмові {try to} часто кажуть і замість try + -ing. Навпаки не виходить: коли важко, лише {try to}.",
+        "Після like, love, hate, start різниці майже немає: It started {to rain}, It started {raining}."
+      ],
+      "compare": [
+        {
+          "en": "She remembered {to lock} the door.",
+          "uk": "Вона не забула замкнути двері."
+        },
+        {
+          "en": "She remembered {locking} the door.",
+          "uk": "Вона згадала, як замикала двері."
+        }
+      ],
+      "mistake": {
+        "wrong": "He stopped to work here in May.",
+        "right": "He stopped {working} here in May.",
+        "why": "Після «перестав» українською стоїть «працювати», і воно здається схожим на to work. Але stopped to work – «зупинився, щоб попрацювати»."
+      },
+      "see": [
+        "to-or-ing",
+        "verb-preposition",
+        "used-to"
+      ]
+    },
+    {
+      "id": "would-rather",
+      "title": "I'd rather, I feel like",
+      "uk": "«Я б краще» і «мені хочеться»",
+      "search": [
+        "would rather",
+        "id rather",
+        "i'd rather",
+        "rather than",
+        "rather not",
+        "would you rather",
+        "feel like",
+        "dont feel like",
+        "in the mood",
+        "я б краще",
+        "радше",
+        "мені хочеться",
+        "не хочеться",
+        "краще ні"
+      ],
+      "short": "{I'd rather} – вибираєш одне з кількох; далі дієслово без {to}. {I feel like} – хочеться просто зараз; далі {-ing} або сама річ.",
+      "table": {
+        "head": [
+          "Речення",
+          "{would rather}",
+          "{feel like}"
+        ],
+        "rows": [
+          [
+            "+",
+            "I'd {rather drive}",
+            "I {feel like driving}"
+          ],
+          [
+            "−",
+            "I'd {rather not drive}",
+            "I {don't feel like driving}"
+          ],
+          [
+            "?",
+            "{Would} you {rather drive}?",
+            "{Do} you {feel like driving}?"
+          ],
+          [
+            "він, вона",
+            "she'd {rather drive}",
+            "she {feels like driving}"
+          ],
+          [
+            "ніж",
+            "I'd {rather drive than fly}",
+            "–"
+          ],
+          [
+            "річ",
+            "I'd {rather have} tea",
+            "I {feel like} tea"
+          ]
+        ]
+      },
+      "hints": [
+        "Would не змінюється: I'd, she'd, they'd {rather}. Дієслово після нього теж.",
+        "{I'd rather not} – ввічливе «краще ні». Можна сказати й саме, без дієслова.",
+        "Поруч стоять want {to go} і would like {to go}: там to потрібне.",
+        "Не плутай із I'd better: {I'd rather} go – мені так більше хочеться, {I'd better} go – треба, бо буде гірше.",
+        "У минулому: I {didn't feel like} cooking last night."
+      ],
+      "compare": [
+        {
+          "en": "I'd {like to walk}.",
+          "uk": "Я хочу пройтися."
+        },
+        {
+          "en": "I'd {rather walk}.",
+          "uk": "Я краще пройдуся. (А не поїду.)"
+        }
+      ],
+      "mistake": {
+        "wrong": "I don't feel like to go out.",
+        "right": "I don't feel like {going} out.",
+        "why": "«Хочеться піти» тягне за собою to, як у want to go. Але like тут – «як», а після нього йде назва: soup, a walk, going out."
+      },
+      "see": [
+        "to-or-ing",
+        "can-could",
+        "verb-preposition"
+      ]
     }
   ],
   "irregular": [
@@ -5106,10 +5653,26 @@
   "marks": [
     {
       "topic": "present-simple",
-      "mark": "every day, on Mondays, usually",
+      "mark": "usually, often, on Mondays",
       "take": "Present Simple",
       "en": "I {usually} {cook} {on Mondays}.",
       "uk": "Звичка, не лише зараз.",
+      "sure": true
+    },
+    {
+      "topic": "present-continuous",
+      "mark": "right now, at the moment",
+      "take": "Present Continuous, якщо це дія",
+      "en": "I{'m driving} {right now}.",
+      "uk": "Триває цієї миті.",
+      "sure": true
+    },
+    {
+      "topic": "present-continuous",
+      "mark": "Look! Listen!",
+      "take": "Present Continuous, якщо це дія",
+      "en": "{Look!} It{'s snowing}!",
+      "uk": "Дивись, що відбувається.",
       "sure": true
     },
     {
@@ -5143,6 +5706,38 @@
       "en": "I{'ve been cooking} a lot {lately}.",
       "uk": "Останнім часом і досі.",
       "sure": true
+    },
+    {
+      "topic": "simple-or-continuous",
+      "mark": "today",
+      "take": "Present Simple",
+      "en": "The bank {closes} at three {today}.",
+      "uk": "Розклад на сьогодні.",
+      "sure": false
+    },
+    {
+      "topic": "simple-or-continuous",
+      "mark": "today",
+      "take": "Present Continuous",
+      "en": "I{'m working} from home {today}.",
+      "uk": "Сьогодні не так, як зазвичай.",
+      "sure": false
+    },
+    {
+      "topic": "always-ing",
+      "mark": "always",
+      "take": "Present Simple",
+      "en": "She {always calls} on Sundays.",
+      "uk": "Просто факт.",
+      "sure": false
+    },
+    {
+      "topic": "always-ing",
+      "mark": "always",
+      "take": "Present Continuous",
+      "en": "She{'s always calling} at the wrong time!",
+      "uk": "«Вічно», аж надто часто.",
+      "sure": false
     },
     {
       "topic": "for-since",
