@@ -5717,6 +5717,977 @@
         "possessives-pronouns",
         "articles"
       ]
+    },
+    {
+      "id": "place-articles",
+      "title": "the Danube, Lake Como",
+      "uk": "Артикль із назвами місць",
+      "search": [
+        "the with places",
+        "place names",
+        "the alps",
+        "the danube",
+        "the united states",
+        "the netherlands",
+        "lake",
+        "mount",
+        "river",
+        "ocean",
+        "the ukraine",
+        "артикль із назвами",
+        "географічні назви",
+        "річки",
+        "моря",
+        "гори",
+        "острови",
+        "країни",
+        "готелі музеї"
+      ],
+      "short": "Вода, гірські ланцюги, групи островів, готелі й музеї – з {the}. Міста, більшість країн, континенти, вулиці, одна гора, одне озеро – {без артикля}.",
+      "table": {
+        "head": [
+          "Що",
+          "З the",
+          "Без артикля"
+        ],
+        "rows": [
+          [
+            "вода",
+            "{the} Thames, {the} Baltic Sea",
+            "Lake Tahoe"
+          ],
+          [
+            "гори",
+            "{the} Andes",
+            "Mount Hoverla"
+          ],
+          [
+            "острови",
+            "{the} Maldives",
+            "Malta"
+          ],
+          [
+            "країни",
+            "{the} Dominican Republic",
+            "Ukraine, Peru"
+          ],
+          [
+            "у місті",
+            "{the} British Museum, {the} Hilton",
+            "Baker Street, Hyde Park"
+          ],
+          [
+            "частини світу",
+            "{the} north of Spain",
+            "northern Spain, Asia"
+          ]
+        ]
+      },
+      "hints": [
+        "Назва в множині – майже завжди {the}: {the} Netherlands, {the} Great Lakes.",
+        "Університет: {the} University of Chicago, але Harvard University.",
+        "Країни зі словами States, Kingdom, Republic – з {the}.",
+        "{Ukraine} – без the. The Ukraine – стара назва.",
+        "Винятки: {the} Hague, {the} Bronx, а Tower Bridge – без the."
+      ],
+      "compare": [
+        {
+          "en": "We're staying at {the} Hilton.",
+          "uk": "Той самий готель, про який ти знаєш."
+        },
+        {
+          "en": "We're staying at {a} Hilton.",
+          "uk": "Один із готелів мережі."
+        }
+      ],
+      "mistake": {
+        "wrong": "He swam across Danube and the Lake Geneva.",
+        "right": "He swam across {the Danube} and {Lake Geneva}.",
+        "why": "Українською артиклів немає, тож здається, що вода є вода. Але річки й моря беруть the, а озеро з іменем – ні."
+      },
+      "see": [
+        "articles",
+        "prepositions-place"
+      ]
+    },
+    {
+      "id": "experience-story",
+      "title": "I've been there once. We got lost.",
+      "uk": "Розповідь про досвід",
+      "search": [
+        "experience",
+        "the first time",
+        "it's the first time",
+        "the best ever",
+        "i've ever",
+        "since then",
+        "once",
+        "telling a story",
+        "have you ever",
+        "уперше",
+        "найкращий у житті",
+        "відтоді",
+        "одного разу",
+        "розповідь",
+        "досвід"
+      ],
+      "short": "Відкрий історію {Perfect}: {I've been} there once. Розповідай {минулим}: we {got} lost. Підсумуй знову {Perfect}: the best trip I{'ve ever had}.",
+      "table": {
+        "head": [
+          "Крок",
+          "Час",
+          "Приклад"
+        ],
+        "rows": [
+          [
+            "тема",
+            "Present Perfect",
+            "I{'ve been stuck} in an elevator once."
+          ],
+          [
+            "де й коли",
+            "Past Simple",
+            "It {was} my first day at work."
+          ],
+          [
+            "що тривало",
+            "Past Continuous",
+            "I {was carrying} a huge cake."
+          ],
+          [
+            "що сталося до того",
+            "Past Perfect",
+            "Somebody {had pushed} every button."
+          ],
+          [
+            "що сталося",
+            "Past Simple",
+            "We {stopped}, and we {ate} the cake."
+          ],
+          [
+            "підсумок",
+            "Present Perfect",
+            "I{'ve taken} the stairs since then."
+          ]
+        ]
+      },
+      "hints": [
+        "{It's the first time I've} tried it. I'm trying почуєш у розмові, але I've правильно завжди.",
+        "Про минуле: {It was the first time I'd} tried it.",
+        "The best, the worst + {I've ever}: the worst movie I{'ve ever seen}.",
+        "{Since then} – від того дня й дотепер, тож Perfect.",
+        "Американці кажуть і {I went} there once, і {the best soup I ever had}."
+      ],
+      "compare": [
+        {
+          "en": "It's {the first time I've driven} here.",
+          "uk": "Їду тут просто зараз, уперше."
+        },
+        {
+          "en": "{The first time I drove} here, I got lost.",
+          "uk": "Того першого разу я заблукав."
+        }
+      ],
+      "mistake": {
+        "wrong": "I've been to Oslo once. On the first day, I've met a man with a bear.",
+        "right": "I've been to Oslo once. On the first day, {I met} a man with a bear.",
+        "why": "Українською всі дієслова в одному минулому. Англійська після першого речення перемикається: далі вже про ту поїздку, а не про все життя."
+      },
+      "see": [
+        "present-perfect",
+        "perfect-or-past"
+      ]
+    },
+    {
+      "id": "worth-takes",
+      "title": "it's worth it, it takes an hour",
+      "uk": "Чи варто й скільки часу забирає",
+      "search": [
+        "worth",
+        "worth it",
+        "worth visiting",
+        "worth doing",
+        "it takes",
+        "it took me",
+        "how long does it take",
+        "take or spend",
+        "варто",
+        "вартий",
+        "воно того варте",
+        "займає час",
+        "скільки часу",
+        "забирає"
+      ],
+      "short": "Варто – {be worth} + -ing: It{'s worth seeing}. Скільки часу забирає – {it takes} + час + {to}: {It takes} an hour {to} get there.",
+      "table": {
+        "head": [
+          "Форма",
+          "worth",
+          "take"
+        ],
+        "rows": [
+          [
+            "+",
+            "it{'s worth} trying",
+            "it {takes} an hour"
+          ],
+          [
+            "не",
+            "it{'s not worth} it",
+            "it {doesn't take} long"
+          ],
+          [
+            "?",
+            "{is} it {worth} it?",
+            "how long {does} it {take}?"
+          ],
+          [
+            "минулий",
+            "it {was worth} it",
+            "it {took} me a day"
+          ]
+        ]
+      },
+      "hints": [
+        "Worth – не дієслово: it {is} worth, а не it worths. Після іменника – без be: a movie {worth seeing}.",
+        "Після worth – -ing або річ: worth {waiting}, worth {the money}.",
+        "У кого пішов час – одразу після take, без to: it took {me} a week {to} finish.",
+        "Людина в підметі – {spend} + -ing: I {spent} a week {painting}. Або take: She {takes} forever {to} get ready.",
+        "Підсилюй через well або really: {well worth} it."
+      ],
+      "compare": [
+        {
+          "en": "{It took me} an hour {to} find it.",
+          "uk": "Пошуки забрали в мене годину."
+        },
+        {
+          "en": "{I spent} an hour {looking} for it.",
+          "uk": "Я витратив годину на пошуки."
+        }
+      ],
+      "mistake": {
+        "wrong": "It worths to wait.",
+        "right": "It{'s worth waiting}.",
+        "why": "«Варто» схоже на дієслово, тож рука додає -s і to. Worth ближче до прикметника: спершу is, а далі -ing."
+      },
+      "see": [
+        "to-or-ing",
+        "present-perfect"
+      ]
+    },
+    {
+      "id": "adjective-preposition",
+      "title": "good at, afraid of, depend on",
+      "uk": "Прикметник і його прийменник",
+      "search": [
+        "adjective preposition",
+        "good at",
+        "bad at",
+        "afraid of",
+        "scared of",
+        "tired of",
+        "proud of",
+        "married to",
+        "allergic to",
+        "responsible for",
+        "famous for",
+        "worried about",
+        "excited about",
+        "interested in",
+        "different from",
+        "depend on",
+        "прикметник із прийменником",
+        "боятися",
+        "одружений з",
+        "відповідати за",
+        "залежати від"
+      ],
+      "short": "Прикметник має свій прийменник, і він часто не збігається з українським: {good at}, {afraid of}, {married to}. Далі йде річ або {-ing}.",
+      "table": {
+        "head": [
+          "Прийменник",
+          "З якими словами",
+          "Приклад"
+        ],
+        "rows": [
+          [
+            "at",
+            "good, bad, terrible",
+            "She's {good at} chess."
+          ],
+          [
+            "of",
+            "afraid, scared, tired, proud, jealous, full",
+            "I'm {scared of} geese."
+          ],
+          [
+            "to",
+            "married, allergic, similar, nice",
+            "Be {nice to} her."
+          ],
+          [
+            "for",
+            "responsible, famous, ready, late",
+            "We're {late for} dinner."
+          ],
+          [
+            "about",
+            "worried, excited, serious, crazy",
+            "Are you {serious about} it?"
+          ],
+          [
+            "інші",
+            "interested {in}, different {from}, bored {with}",
+            "I'm {bored with} it."
+          ]
+        ]
+      },
+      "hints": [
+        "Дія після прийменника – з {-ing}: tired of {waiting}.",
+        "Питаєш «чого?», «чим?» – прийменник у кінці: What are you {afraid of}?",
+        "Дієслова теж мають свій: it {depends on} you, без is.",
+        "{Married to} – у шлюбі. А «одружитися» – без прийменника: she {married} him.",
+        "Два варіанти: angry {at} або {with} him, different {from} або {than}."
+      ],
+      "compare": [
+        {
+          "en": "I'm {tired of} driving.",
+          "uk": "Мені набридло їздити."
+        },
+        {
+          "en": "I'm {tired from} driving.",
+          "uk": "Я втомився після дороги."
+        }
+      ],
+      "mistake": {
+        "wrong": "He's married with a pilot and afraid from planes.",
+        "right": "He's {married to} a pilot and {afraid of} planes.",
+        "why": "«Одружений з», «боїться від» – переклад слово за словом. Прийменник тут вибирає сусіднє слово, тож вчи їх парою."
+      },
+      "see": [
+        "verb-preposition",
+        "to-or-ing"
+      ]
+    },
+    {
+      "id": "make-let-get",
+      "title": "make, let, get someone to",
+      "uk": "Змусити, дозволити, умовити",
+      "search": [
+        "make someone do",
+        "let someone do",
+        "get someone to do",
+        "have someone do",
+        "be made to",
+        "be allowed to",
+        "want someone to",
+        "ask someone to",
+        "help someone",
+        "causative",
+        "змусити",
+        "дозволити",
+        "умовити",
+        "хочу щоб",
+        "попросити щоб"
+      ],
+      "short": "Змусити – {make him do}, дозволити – {let him do}, умовити – {get him to do}. Після make і let to немає.",
+      "table": {
+        "head": [
+          "Дієслово",
+          "Далі",
+          "Приклад"
+        ],
+        "rows": [
+          [
+            "make",
+            "хто + дієслово",
+            "She {made us sing}."
+          ],
+          [
+            "let",
+            "хто + дієслово",
+            "He {let me win}."
+          ],
+          [
+            "have",
+            "хто + дієслово",
+            "{Have him wait} outside."
+          ],
+          [
+            "help",
+            "хто + (to) дієслово",
+            "{Help me carry} this."
+          ],
+          [
+            "get",
+            "хто + to",
+            "I {got her to smile}."
+          ],
+          [
+            "ask, tell, want, allow",
+            "хто + to",
+            "I {want you to stay}."
+          ]
+        ]
+      },
+      "hints": [
+        "«Хочу, щоб ти…» – I want {you to}…, а не I want that you…",
+        "Let у минулому не змінюється: they {let} me go.",
+        "Не кажеш, хто змусив, – {to} повертається: I {was made to} wait. Дозволили – I {was allowed to} go.",
+        "Почуття теж через make: it {makes me feel} old."
+      ],
+      "compare": [
+        {
+          "en": "I {made} him {call} her.",
+          "uk": "Він мусив: вибору я не дав."
+        },
+        {
+          "en": "I {got} him {to call} her.",
+          "uk": "Я його вмовив."
+        }
+      ],
+      "mistake": {
+        "wrong": "They let us to stay, but made us to pay.",
+        "right": "They {let us stay}, but {made us pay}.",
+        "why": "«Дозволили залишитися» – інфінітив, тож рука пише to. Після let і make воно зайве."
+      },
+      "see": [
+        "to-or-ing",
+        "verb-preposition"
+      ]
+    },
+    {
+      "id": "much-cheaper",
+      "title": "much cheaper, the more the better",
+      "uk": "Набагато дешевше, що більше, то краще",
+      "search": [
+        "much better",
+        "a lot cheaper",
+        "way better",
+        "far better",
+        "even worse",
+        "a bit bigger",
+        "slightly",
+        "the more the better",
+        "the sooner the better",
+        "more and more",
+        "better and better",
+        "by far",
+        "not nearly as",
+        "many more",
+        "набагато",
+        "трохи більше",
+        "ще гірше",
+        "що більше то краще",
+        "дедалі",
+        "щораз",
+        "далеко не такий"
+      ],
+      "short": "Перед порівнянням – {much}, {a lot}, {way}, а не very. «Що …, то …» – {the} з порівнянням двічі: {the more, the better}.",
+      "table": {
+        "head": [
+          "Зміст",
+          "Як",
+          "Приклад"
+        ],
+        "rows": [
+          [
+            "набагато",
+            "much, a lot, way",
+            "It's {much cheaper}."
+          ],
+          [
+            "трохи",
+            "a little, a bit, slightly",
+            "He's {a bit taller}."
+          ],
+          [
+            "ще",
+            "even",
+            "The second one is {even worse}."
+          ],
+          [
+            "що …, то …",
+            "the + -er, the + -er",
+            "{The older}, {the better}."
+          ],
+          [
+            "дедалі",
+            "-er and -er, more and more",
+            "It's getting {colder and colder}."
+          ],
+          [
+            "далеко не такий",
+            "not nearly as … as",
+            "It's {not nearly as} bad {as} you think."
+          ]
+        ]
+      },
+      "hints": [
+        "Те, що рахуємо, – {many more}: many more people. Або завжди {a lot more}.",
+        "Найвищий ступінь із відривом – {by far}: by far the best.",
+        "У «що …, то …» порівняння стоїть на початку: the more I read, {the less} I know.",
+        "{Way} – розмовне. У листі краще much."
+      ],
+      "compare": [
+        {
+          "en": "This one is {very} cheap.",
+          "uk": "Дуже дешевий, сам по собі."
+        },
+        {
+          "en": "This one is {much} cheaper.",
+          "uk": "Набагато дешевший за інший."
+        }
+      ],
+      "mistake": {
+        "wrong": "It's very cheaper, and the more you buy, you pay less.",
+        "right": "It's {much cheaper}, and {the more} you buy, {the less} you pay.",
+        "why": "Very стоїть лише перед простою ознакою. А the в «що …, то …» потрібне в обох половинах."
+      },
+      "see": [
+        "comparatives",
+        "as-as"
+      ]
+    },
+    {
+      "id": "so-such-that",
+      "title": "so … that, such a … that",
+      "uk": "Такий, що",
+      "search": [
+        "so that",
+        "such that",
+        "so good that",
+        "such a good",
+        "such an",
+        "such nice people",
+        "so many",
+        "so much",
+        "so few",
+        "so little",
+        "so or such",
+        "такий що",
+        "так що",
+        "стільки що",
+        "настільки",
+        "така гарна",
+        "so чи such"
+      ],
+      "short": "Лише ознака – {so good}. Ознака з річчю – {such a good movie}. Наслідок додає {that}, і в розмові його часто пропускають.",
+      "table": {
+        "head": [
+          "Що далі",
+          "Як",
+          "Приклад"
+        ],
+        "rows": [
+          [
+            "лише ознака",
+            "so",
+            "I'm {so tired}."
+          ],
+          [
+            "ознака й одна річ",
+            "such a, such an",
+            "It's {such an old car}."
+          ],
+          [
+            "ознака й багато речей",
+            "such",
+            "They're {such nice people}."
+          ],
+          [
+            "ознака й те, чого не рахуємо",
+            "such",
+            "We had {such bad weather}."
+          ],
+          [
+            "many, much, few, little",
+            "so",
+            "I have {so much work}."
+          ]
+        ]
+      },
+      "hints": [
+        "So працює і з тим, як хтось щось робить: he talks {so fast}.",
+        "Ознаки може не бути: {such a mess}!",
+        "Без наслідку це просто емоція: You're {so} kind!"
+      ],
+      "compare": [
+        {
+          "en": "It was {so} cold that we left.",
+          "uk": "Так холодно, що ми пішли."
+        },
+        {
+          "en": "It was {too} cold to stay.",
+          "uk": "Занадто холодно, щоб лишатися."
+        }
+      ],
+      "mistake": {
+        "wrong": "It was so good price that I bought two.",
+        "right": "It was {such a good price} that I bought two.",
+        "why": "Далі є річ, price, тож such. А що вона одна, то ще й a."
+      },
+      "see": [
+        "linking-words",
+        "too-enough"
+      ]
+    },
+    {
+      "id": "the-one-that",
+      "title": "the one that, the guy who",
+      "uk": "Той, який",
+      "search": [
+        "relative clauses",
+        "who which that",
+        "whose",
+        "whom",
+        "the one",
+        "the ones",
+        "the guy I met",
+        "omit that",
+        "preposition at the end",
+        "what or that",
+        "який",
+        "яка",
+        "той що",
+        "та що",
+        "чий",
+        "з яким",
+        "у якого",
+        "про якого",
+        "той самий"
+      ],
+      "short": "Людина – {who} або {that}, річ – {that} або {which}. Якщо далі новий діяч, їх можна пропустити: the shoes {I bought}.",
+      "table": {
+        "head": [
+          "Що далі",
+          "Як",
+          "Приклад"
+        ],
+        "rows": [
+          [
+            "дієслово, про людину",
+            "who, that",
+            "the guy {who called}"
+          ],
+          [
+            "дієслово, про річ",
+            "that, which",
+            "a bag {that closes}"
+          ],
+          [
+            "новий діяч",
+            "that або нічого",
+            "the cake {you made}"
+          ],
+          [
+            "дієслово з прийменником",
+            "прийменник у кінці",
+            "the man I {bought it from}"
+          ],
+          [
+            "чий",
+            "whose",
+            "a man {whose dog} sings"
+          ],
+          [
+            "річ ясна",
+            "the one, the ones",
+            "{the one} on the left"
+          ]
+        ]
+      },
+      "hints": [
+        "Одразу дієслово – who або that не пропускай: the woman {who lives} here.",
+        "Зайвого it, him, them немає: the shoes I bought, крапка.",
+        "Є is або are з місцем – можна коротше: the store {on the corner}.",
+        "Whose – «чий», {who's} – це who is."
+      ],
+      "compare": [
+        {
+          "en": "the shoes {that} I bought",
+          "uk": "черевики, які я купив"
+        },
+        {
+          "en": "{what} I bought",
+          "uk": "те, що я купив: речі попереду немає"
+        }
+      ],
+      "mistake": {
+        "wrong": "The jacket what I bought it here is too small.",
+        "right": "The jacket {I bought here} is too small.",
+        "why": "Після названої речі what не ставлять, а it зайве: jacket уже сказано."
+      },
+      "see": [
+        "relative-clauses"
+      ]
+    },
+    {
+      "id": "must-be",
+      "title": "must be, can't be, might be",
+      "uk": "Мабуть, не може бути: здогад про тепер",
+      "search": [
+        "must be",
+        "cant be",
+        "can't be",
+        "cannot be",
+        "might be",
+        "could be",
+        "must not be",
+        "must be doing",
+        "guess",
+        "deduction",
+        "мабуть",
+        "не може бути",
+        "напевно",
+        "здогад",
+        "певно",
+        "схоже що",
+        "може бути"
+      ],
+      "short": "Усе вказує, що так, – {must be}. Не може бути – {can't be}. Може, так, а може, й ні – {might be}. Знаєш точно – просто {is}.",
+      "table": {
+        "head": [
+          "Наскільки певно",
+          "Як",
+          "Приклад"
+        ],
+        "rows": [
+          [
+            "мабуть",
+            "must be",
+            "You {must be} tired."
+          ],
+          [
+            "мабуть, ні",
+            "must not",
+            "He {must not know} yet."
+          ],
+          [
+            "не може бути",
+            "can't be",
+            "It {can't be} midnight!"
+          ],
+          [
+            "може, так, а може, й ні",
+            "might be, could be",
+            "She {might be} at work."
+          ],
+          [
+            "мабуть, просто зараз",
+            "must be + -ing",
+            "They {must be sleeping}."
+          ]
+        ]
+      },
+      "hints": [
+        "Далі просте дієслово без to і без -s: she {must know}.",
+        "Про один випадок can be не кажуть: It {might be} the flu.",
+        "Стани й тут без -ing: he {must love} cats.",
+        "Питають: {Do you think he's} sick?"
+      ],
+      "compare": [
+        {
+          "en": "He {must be sleeping}.",
+          "uk": "Мабуть, спить. Здогад про зараз."
+        },
+        {
+          "en": "He {must sleep} more.",
+          "uk": "Він мусить більше спати. Не здогад."
+        }
+      ],
+      "mistake": {
+        "wrong": "That mustn't be Sam. Sam is in Peru.",
+        "right": "That {can't be} Sam. Sam is in Peru.",
+        "why": "«Не може бути» – can't be. Mustn't американець чує як заборону."
+      },
+      "see": [
+        "have-to-must",
+        "can-could"
+      ]
+    },
+    {
+      "id": "must-have-done",
+      "title": "must have done, should have done",
+      "uk": "Мабуть, так і було; треба було",
+      "search": [
+        "must have",
+        "mustve",
+        "must've",
+        "must of",
+        "could have",
+        "couldn't have",
+        "cant have",
+        "might have",
+        "may have",
+        "should have",
+        "shouldve",
+        "should've",
+        "shouldn't have",
+        "мабуть забув",
+        "не міг",
+        "треба було",
+        "не треба було",
+        "шкода що",
+        "здогад про минуле",
+        "жаль"
+      ],
+      "short": "Здогад про минуле – {must have}, {couldn't have}, {might have} і третя форма. Треба було, та не зроблено, – {should have}.",
+      "table": {
+        "head": [
+          "Зміст",
+          "Як",
+          "Приклад"
+        ],
+        "rows": [
+          [
+            "мабуть, було",
+            "must have",
+            "He {must have forgotten}."
+          ],
+          [
+            "мабуть, не було",
+            "must not have",
+            "She {must not have heard}."
+          ],
+          [
+            "не могло такого бути",
+            "couldn't have, can't have",
+            "You {couldn't have seen} me."
+          ],
+          [
+            "може, було",
+            "might have, could have",
+            "I {might have left} it there."
+          ],
+          [
+            "треба було",
+            "should have",
+            "We {should have taken} a taxi."
+          ],
+          [
+            "не треба було",
+            "shouldn't have",
+            "I {shouldn't have said} that."
+          ]
+        ]
+      },
+      "hints": [
+        "Have однакове для всіх: she must {have}, а не has.",
+        "У розмові це одне слово: {must've}, {should've}. Must of – помилка.",
+        "Про процес додай been: he {must have been sleeping}.",
+        "{Could have} – ще й докір: You {could have called}!"
+      ],
+      "compare": [
+        {
+          "en": "I {should have waited}.",
+          "uk": "Треба було зачекати. Але не дочекано."
+        },
+        {
+          "en": "I {had to wait}.",
+          "uk": "Довелося чекати. Так і було."
+        }
+      ],
+      "mistake": {
+        "wrong": "He must forgot about the meeting.",
+        "right": "He {must have forgotten} about the meeting.",
+        "why": "Після must минулої форми не буває. Минуле показує have."
+      },
+      "see": [
+        "have-to-must",
+        "should"
+      ]
+    },
+    {
+      "id": "had-better",
+      "title": "had better, be supposed to",
+      "uk": "Краще зроби, а то; маю зробити",
+      "search": [
+        "had better",
+        "d better",
+        "you better",
+        "better not",
+        "supposed to",
+        "suppose to",
+        "be supposed to",
+        "not supposed to",
+        "was supposed to",
+        "краще зроби",
+        "краще не",
+        "а то",
+        "маю зробити",
+        "мав зробити",
+        "мала зробити",
+        "не годиться",
+        "кажуть що",
+        "домовлено",
+        "попередження"
+      ],
+      "short": "Інакше буде біда – {'d better}, далі без to. Так домовлено чи звелено – {be supposed to}. Просто порада – should.",
+      "table": {
+        "head": [
+          "Зміст",
+          "Як",
+          "Приклад"
+        ],
+        "rows": [
+          [
+            "краще зроби, а то…",
+            "'d better",
+            "You{'d better go}."
+          ],
+          [
+            "краще не роби, а то…",
+            "'d better not",
+            "We{'d better not wait}."
+          ],
+          [
+            "так домовлено, звелено",
+            "be supposed to",
+            "I{'m supposed to rest}."
+          ],
+          [
+            "за правилами не годиться",
+            "be not supposed to",
+            "You{'re not supposed to park} here."
+          ],
+          [
+            "мало бути, а вийшло інакше",
+            "was supposed to",
+            "He {was supposed to call}."
+          ],
+          [
+            "кажуть, що воно таке",
+            "be supposed to be",
+            "It{'s supposed to be} good."
+          ]
+        ]
+      },
+      "hints": [
+        "'d better – це had better, але про тепер, а не про минуле.",
+        "Начальникові так не кажуть: звучить як погроза. Краще {should}.",
+        "У розмові 'd часто губиться: You better go. На письмі лишай.",
+        "D у supposed не чути, але пишемо {supposed to}."
+      ],
+      "compare": [
+        {
+          "en": "You {should} call her.",
+          "uk": "Варто їй подзвонити. Порада."
+        },
+        {
+          "en": "You{'d better} call her.",
+          "uk": "Краще подзвони, а то буде лихо."
+        }
+      ],
+      "mistake": {
+        "wrong": "You better to call a doctor.",
+        "right": "You{'d better call} a doctor.",
+        "why": "Better тут у парі з had, а після нього одразу дієслово, без to."
+      },
+      "see": [
+        "should",
+        "have-to-must"
+      ]
     }
   ],
   "irregular": [
@@ -6587,7 +7558,7 @@
     {
       "topic": "present-perfect-continuous",
       "mark": "lately",
-      "take": "Perfect, про дію з -ing",
+      "take": "Perfect",
       "en": "I{'ve been cooking} a lot {lately}.",
       "uk": "Останнім часом і досі.",
       "sure": true
@@ -6710,6 +7681,70 @@
       "take": "Past Simple",
       "en": "{How long} {did} you {stay}?",
       "uk": "Поїздка вже позаду.",
+      "sure": false
+    },
+    {
+      "topic": "perfect-simple-or-continuous",
+      "mark": "twice, three times",
+      "take": "Perfect",
+      "en": "I{'ve called} her {twice} today.",
+      "uk": "Підсумок дотепер.",
+      "sure": false
+    },
+    {
+      "topic": "perfect-simple-or-continuous",
+      "mark": "twice, three times",
+      "take": "Past Simple",
+      "en": "I {called} her {twice} yesterday.",
+      "uk": "Учора вже минуло.",
+      "sure": false
+    },
+    {
+      "topic": "perfect-simple-or-continuous",
+      "mark": "all day",
+      "take": "Perfect + -ing",
+      "en": "I{'ve been cooking} {all day}.",
+      "uk": "Від ранку й досі.",
+      "sure": false
+    },
+    {
+      "topic": "perfect-simple-or-continuous",
+      "mark": "all day",
+      "take": "Past Simple",
+      "en": "I {cooked} {all day} on Sunday.",
+      "uk": "Той день минув.",
+      "sure": false
+    },
+    {
+      "topic": "present-perfect",
+      "mark": "in my life",
+      "take": "Present Perfect",
+      "en": "I{'ve never been} so happy {in my life}.",
+      "uk": "Усе життя дотепер.",
+      "sure": false
+    },
+    {
+      "topic": "present-perfect",
+      "mark": "in my life",
+      "take": "Past Simple",
+      "en": "I {flew} for the first time {in my life}.",
+      "uk": "Той один раз уже позаду.",
+      "sure": false
+    },
+    {
+      "topic": "present-perfect",
+      "mark": "ever",
+      "take": "Present Perfect",
+      "en": "{Have} you {ever seen} snow?",
+      "uk": "Хоч раз за життя.",
+      "sure": false
+    },
+    {
+      "topic": "present-perfect",
+      "mark": "ever",
+      "take": "Past Simple",
+      "en": "{Did} he {ever call} you back?",
+      "uk": "Про той один випадок. У США так питають і про досвід.",
       "sure": false
     },
     {
