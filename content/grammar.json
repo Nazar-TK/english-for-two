@@ -6688,6 +6688,782 @@
         "should",
         "have-to-must"
       ]
+    },
+    {
+      "id": "if-i-were-you",
+      "title": "If I were you, I'd…",
+      "uk": "На твоєму місці; якби було інакше",
+      "search": [
+        "if i were you",
+        "if i was you",
+        "if i had",
+        "i would",
+        "i wouldn't",
+        "i'd",
+        "what would you do",
+        "would",
+        "could",
+        "might",
+        "in your shoes",
+        "на твоєму місці",
+        "якби",
+        "я б",
+        "порада",
+        "уявна ситуація",
+        "умовні речення"
+      ],
+      "short": "Уявляєш себе на чужому місці або те, чого тепер немає: {if I were you}, {if I had}. А в другій частині – {I'd} і просте дієслово.",
+      "table": {
+        "head": [
+          "Зміст",
+          "Як",
+          "Приклад"
+        ],
+        "rows": [
+          [
+            "порада",
+            "If I were you, I'd",
+            "If I {were} you, I{'d wait}."
+          ],
+          [
+            "порада не робити",
+            "I wouldn't",
+            "I {wouldn't go} if I {were} you."
+          ],
+          [
+            "якби тепер було інакше",
+            "if + минула форма, would",
+            "If I {had} time, I{'d help}."
+          ],
+          [
+            "міг би; може, зробив би",
+            "could, might",
+            "If we {tried}, we {might win}."
+          ],
+          [
+            "уявне питання",
+            "What would you do if…?",
+            "What {would} you {do} if you {won}?"
+          ]
+        ]
+      },
+      "hints": [
+        "Would не ставимо одразу після if: не if I would have, а if I {had}.",
+        "If на початку – перед наслідком кома. If посередині – без коми.",
+        "У розмові чути й if I was you. На письмі краще {were}.",
+        "Коротка порада буває без if: I {wouldn't do} that."
+      ],
+      "compare": [
+        {
+          "en": "If they {call}, I{'ll} tell you.",
+          "uk": "Якщо подзвонять. Цілком можливо."
+        },
+        {
+          "en": "If they {called}, I{'d} tell you.",
+          "uk": "Якби подзвонили. Лише уява."
+        }
+      ],
+      "mistake": {
+        "wrong": "If I would be you, I'd wait.",
+        "right": "If I {were} you, I'd wait.",
+        "why": "В українській «б» двічі, а в англійській would лише раз, у наслідку."
+      },
+      "see": [
+        "second-conditional",
+        "first-conditional",
+        "should"
+      ]
+    },
+    {
+      "id": "third-conditional",
+      "title": "If I had known, I would have…",
+      "uk": "Якби тоді все було інакше",
+      "search": [
+        "third conditional",
+        "if i had known",
+        "if i'd known",
+        "would have",
+        "would've",
+        "would of",
+        "wouldn't have",
+        "could have",
+        "might have",
+        "if i hadn't",
+        "had had",
+        "якби я знав",
+        "якби тоді",
+        "було б інакше",
+        "сталося б",
+        "умовні речення",
+        "минуле"
+      ],
+      "short": "Уявляєш інше минуле: {if I had known}, {I would have called}. Насправді ж не знав і не подзвонив.",
+      "table": {
+        "head": [
+          "Зміст",
+          "Як",
+          "Приклад"
+        ],
+        "rows": [
+          [
+            "не сталося, а могло б",
+            "if I had, would have",
+            "If I {had seen} it, I {would have bought} it."
+          ],
+          [
+            "сталося, а могло б і ні",
+            "if I hadn't",
+            "If he {hadn't called}, I {would have left}."
+          ],
+          [
+            "наслідок лише можливий",
+            "could have, might have",
+            "If you {had asked}, I {could have helped}."
+          ],
+          [
+            "питання",
+            "would you have",
+            "What {would} you {have done}?"
+          ],
+          [
+            "наслідок тепер",
+            "if I had, would",
+            "If I {had slept}, I{'d be} fine now."
+          ]
+        ]
+      },
+      "hints": [
+        "Після had і після have – третя форма: had {gone}, have {gone}.",
+        "'d перед третьою формою – had, перед have – would.",
+        "У розмові {would've} звучить як «вудав». Would of – помилка.",
+        "If I had had time: перше had допоміжне, друге – «мати»."
+      ],
+      "compare": [
+        {
+          "en": "If I {knew}, I{'d tell} you.",
+          "uk": "Про тепер: я не знаю."
+        },
+        {
+          "en": "If I {had known}, I {would have told} you.",
+          "uk": "Про минуле: тоді я не знав."
+        }
+      ],
+      "mistake": {
+        "wrong": "If I would have known, I would have called.",
+        "right": "If I {had known}, I would have called.",
+        "why": "Would have – лише в наслідку. Після if – had."
+      },
+      "see": [
+        "second-conditional",
+        "past-perfect"
+      ]
+    },
+    {
+      "id": "wish-past",
+      "title": "I wish I knew, I wish I had known",
+      "uk": "Шкода про тепер і про минуле",
+      "search": [
+        "i wish",
+        "wish i had",
+        "wish i knew",
+        "wish i hadn't",
+        "wish i could have",
+        "wish you would",
+        "if only",
+        "i hope",
+        "regret",
+        "шкода що",
+        "шкодую",
+        "жаль",
+        "хоч би",
+        "якби ж то",
+        "і навіщо я",
+        "сподіваюся"
+      ],
+      "short": "Шкода про тепер – {I wish I knew}. Шкода про минуле – {I wish I had known}. Хочеш, щоб інший щось зробив, – {I wish he would}.",
+      "table": {
+        "head": [
+          "Зміст",
+          "Як",
+          "Приклад"
+        ],
+        "rows": [
+          [
+            "шкода про тепер",
+            "минула форма",
+            "I wish I {knew}."
+          ],
+          [
+            "шкода, що не зроблено",
+            "had + третя форма",
+            "I wish I {had asked}."
+          ],
+          [
+            "шкода, що зроблено",
+            "hadn't + третя форма",
+            "I wish I {hadn't said} that."
+          ],
+          [
+            "шкода, що не вийшло",
+            "could have",
+            "I wish I {could have come}."
+          ],
+          [
+            "хай інший щось зробить",
+            "would",
+            "I wish they{'d call}."
+          ]
+        ]
+      },
+      "hints": [
+        "Кажеш навпаки до правди: I said yes – I wish I {hadn't}.",
+        "Після he і she – {wishes}: She wishes she had stayed.",
+        "Про себе would не кажуть. Не вмієш чи не можеш – {could}.",
+        "{If only} – те саме, лише сильніше: If only I{'d known}!"
+      ],
+      "compare": [
+        {
+          "en": "I {hope} it {went} well.",
+          "uk": "Ще не знаю, як було, і сподіваюся."
+        },
+        {
+          "en": "I {wish} it {had gone} well.",
+          "uk": "Уже знаю, що вийшло погано."
+        }
+      ],
+      "mistake": {
+        "wrong": "I wish I didn't say that.",
+        "right": "I wish I {hadn't said} that.",
+        "why": "Слова вже сказано, це минуле, тож had. А didn't – про тепер."
+      },
+      "see": [
+        "i-wish",
+        "past-perfect"
+      ]
+    },
+    {
+      "id": "passive-now",
+      "title": "is being fixed, has been stolen",
+      "uk": "Пасив: зараз, уже, тоді",
+      "search": [
+        "is being",
+        "are being",
+        "was being",
+        "has been",
+        "have been",
+        "being done",
+        "been done",
+        "was stolen",
+        "got stolen",
+        "get stolen",
+        "passive",
+        "passive continuous",
+        "passive perfect",
+        "пасив",
+        "лагодять",
+        "полагодили",
+        "вкрали",
+        "ремонтують",
+        "саме роблять",
+        "вже зроблено"
+      ],
+      "short": "Важлива річ, а не хто це робить: {be} і третя форма. Час показує лише be: {is being} fixed – саме лагодять, {has been} fixed – вже полагоджено.",
+      "table": {
+        "head": [
+          "Коли",
+          "Як",
+          "Приклад"
+        ],
+        "rows": [
+          [
+            "просто зараз",
+            "is / are being",
+            "The roof {is being fixed}."
+          ],
+          [
+            "уже, важливий результат",
+            "has / have been",
+            "The locks {have been changed}."
+          ],
+          [
+            "названо, коли",
+            "was / were",
+            "It {was sold} in May."
+          ],
+          [
+            "саме тоді тривало",
+            "was / were being",
+            "It {was being painted} when I came."
+          ],
+          [
+            "попереду, треба",
+            "will be, has to be",
+            "It {has to be replaced}."
+          ]
+        ]
+      },
+      "hints": [
+        "Без слова про час можна і {has been}, і {was}: My bike has been stolen, my bike was stolen.",
+        "So far, since, still not – лише {has been}. Last night, last May, ago – {was}.",
+        "У розмові чути {get}: It {got stolen}. I {got fired}.",
+        "У питанні перше слово виходить наперед: {Has} it {been fixed}?"
+      ],
+      "compare": [
+        {
+          "en": "The house {is being painted}.",
+          "uk": "Маляри саме там."
+        },
+        {
+          "en": "The house {has been painted}.",
+          "uk": "Уже пофарбовано."
+        }
+      ],
+      "mistake": {
+        "wrong": "The elevator is fixing.",
+        "right": "The elevator {is being fixed}.",
+        "why": "Українською «ліфт ремонтується». Англійською виходить, що ліфт сам щось лагодить."
+      },
+      "see": [
+        "passive",
+        "present-perfect",
+        "present-continuous"
+      ]
+    },
+    {
+      "id": "have-it-fixed",
+      "title": "have it fixed, get it done",
+      "uk": "Коли роблять чужими руками",
+      "search": [
+        "have it fixed",
+        "have it done",
+        "get it fixed",
+        "get it done",
+        "had it fixed",
+        "have something done",
+        "get something done",
+        "causative",
+        "get my hair cut",
+        "have my hair cut",
+        "have someone do",
+        "get someone to",
+        "had stolen",
+        "чужими руками",
+        "майстер",
+        "віддати в ремонт",
+        "підстригтися",
+        "замовити роботу"
+      ],
+      "short": "Роботу робить хтось інший – {have} або {get}, річ і третя форма: I {had my car washed}. А I washed my car – мию власноруч.",
+      "table": {
+        "head": [
+          "Зміст",
+          "Як",
+          "Приклад"
+        ],
+        "rows": [
+          [
+            "чужими руками",
+            "have + річ + третя форма",
+            "I {had my car washed}."
+          ],
+          [
+            "те саме в розмові",
+            "get + річ + третя форма",
+            "I {got my hair cut}."
+          ],
+          [
+            "сталося погане",
+            "had + річ + третя форма",
+            "She {had her bag stolen}."
+          ],
+          [
+            "кажеш, хто зробить",
+            "have + людина + дієслово",
+            "I'll {have Sam check} it."
+          ],
+          [
+            "те саме з get",
+            "get + людина + to",
+            "I'll {get Sam to check} it."
+          ]
+        ]
+      },
+      "hints": [
+        "Have тут – звичайна дія, тож {do}, {did}: {Did} you have it fixed?",
+        "Час показує have або get: I{'m having} it fixed, I{'ll get} it fixed.",
+        "Власноруч – звичайне дієслово, часто з myself: I fixed it {myself}.",
+        "I got my homework {done} – власноруч, але нарешті до кінця."
+      ],
+      "compare": [
+        {
+          "en": "I {had repaired} the car.",
+          "uk": "До того часу я вже полагодив машину, власноруч."
+        },
+        {
+          "en": "I {had} the car {repaired}.",
+          "uk": "Мені її полагодили."
+        }
+      ],
+      "mistake": {
+        "wrong": "I repaired my car at the garage.",
+        "right": "I {had} my car {repaired} at the garage.",
+        "why": "Українською «я полагодив у майстерні», а працював майстер. Англійською виходить, що працюєш ти."
+      },
+      "see": [
+        "passive",
+        "phrasal-verbs"
+      ]
+    },
+    {
+      "id": "three-word-verbs",
+      "title": "run out of, put up with, come up with",
+      "uk": "Дієслова з трьох слів",
+      "search": [
+        "three-word verbs",
+        "three word verbs",
+        "phrasal verbs",
+        "run out of",
+        "put up with",
+        "come up with",
+        "keep up with",
+        "catch up on",
+        "catch up with",
+        "cut down on",
+        "cut back on",
+        "look forward to",
+        "get along with",
+        "be out of",
+        "get rid of",
+        "терпіти",
+        "закінчилося",
+        "придумати",
+        "чекати з нетерпінням",
+        "ладнати",
+        "надолужити",
+        "не відставати"
+      ],
+      "short": "Дієслово й два маленькі слова разом – нове слово. Їх не розсувають, а {it} і {them} стають у кінці: put up with {it}.",
+      "table": {
+        "head": [
+          "Вираз",
+          "Зміст",
+          "Приклад"
+        ],
+        "rows": [
+          [
+            "{run out of}",
+            "лишитися без чогось",
+            "We {ran out of} paint."
+          ],
+          [
+            "{put up with}",
+            "терпіти",
+            "I can't {put up with} it."
+          ],
+          [
+            "{come up with}",
+            "придумати",
+            "She {came up with} a plan."
+          ],
+          [
+            "{look forward to}",
+            "радо чекати",
+            "I {look forward to} moving."
+          ],
+          [
+            "{keep up with}",
+            "не відставати",
+            "I can't {keep up with} you."
+          ],
+          [
+            "{catch up on}",
+            "надолужити",
+            "I need to {catch up on} sleep."
+          ],
+          [
+            "{cut down on}",
+            "зменшити",
+            "I{'ve cut down on} sugar."
+          ],
+          [
+            "{get along with}",
+            "ладнати",
+            "We {get along with} them."
+          ]
+        ]
+      },
+      "hints": [
+        "Немає на що чи на кого – останнє слово зникає: Time ran {out}. I can't keep {up}!",
+        "Далі дія – {-ing}: look forward to {seeing}.",
+        "У питанні маленькі слова в кінці: What did you run {out of}?"
+      ],
+      "compare": [
+        {
+          "en": "I need to {catch up on} work.",
+          "uk": "Надолужити справу – зазвичай on."
+        },
+        {
+          "en": "I'll {catch up with} you.",
+          "uk": "Наздогнати людину – лише with."
+        }
+      ],
+      "mistake": {
+        "wrong": "We've run out milk.",
+        "right": "We've run {out of} milk.",
+        "why": "Українською «закінчилося молоко», без прийменника, тож of губиться."
+      },
+      "see": [
+        "phrasal-verbs",
+        "verb-preposition"
+      ]
+    },
+    {
+      "id": "although-despite",
+      "title": "although, despite, however",
+      "uk": "Хоча, попри, проте",
+      "search": [
+        "although",
+        "even though",
+        "though",
+        "despite",
+        "in spite of",
+        "despite the fact that",
+        "however",
+        "even if",
+        "contrast",
+        "concession",
+        "хоча",
+        "попри",
+        "незважаючи",
+        "проте",
+        "однак",
+        "зате",
+        "всупереч"
+      ],
+      "short": "Щось мало б завадити, та не завадило. Далі хто й що робить – {although}. Далі назва або -ing – {despite}.",
+      "table": {
+        "head": [
+          "Далі",
+          "Слово",
+          "Приклад"
+        ],
+        "rows": [
+          [
+            "хто й що робить",
+            "although, even though",
+            "{Although it rained}, we went out."
+          ],
+          [
+            "назва",
+            "despite, in spite of",
+            "{Despite the rain}, we went out."
+          ],
+          [
+            "дія тієї самої людини",
+            "despite + -ing",
+            "{Despite losing}, he smiled."
+          ],
+          [
+            "нове речення",
+            "However, …",
+            "It rained. {However}, we went out."
+          ],
+          [
+            "кінець речення",
+            "…, though.",
+            "It rained. It was fun, {though}."
+          ]
+        ]
+      },
+      "hints": [
+        "Разом із {but} – ні although, ні despite.",
+        "{Of} буває лише в in spite of, а після despite його немає.",
+        "Потрібне ціле речення? {Despite the fact that} it rained.",
+        "«Не»: despite {not knowing} anybody."
+      ],
+      "compare": [
+        {
+          "en": "{Even though} he's rich, he's sad.",
+          "uk": "Хоча: він справді багатий."
+        },
+        {
+          "en": "{Even if} he's rich, I don't care.",
+          "uk": "Навіть якщо: я не знаю."
+        }
+      ],
+      "mistake": {
+        "wrong": "Despite it rained, we went out.",
+        "right": "{Although} it rained, we went out.",
+        "why": "Українське «попри те що» веде за собою речення, а despite – лише назву або -ing."
+      },
+      "see": [
+        "linking-words"
+      ]
+    },
+    {
+      "id": "so-that",
+      "title": "so that, in order to, to",
+      "uk": "Щоб: навіщо це робиш",
+      "search": [
+        "so that",
+        "so",
+        "in order to",
+        "in order not to",
+        "so as to",
+        "so as not to",
+        "to do",
+        "for doing",
+        "what for",
+        "purpose",
+        "щоб",
+        "щоб не",
+        "навіщо",
+        "для чого",
+        "мета",
+        "для того щоб"
+      ],
+      "short": "Діє та сама людина – {to} й дієслово. Діє хтось інший, або «щоб не» – {so} чи {so that}.",
+      "table": {
+        "head": [
+          "Зміст",
+          "Як",
+          "Приклад"
+        ],
+        "rows": [
+          [
+            "та сама людина",
+            "to, in order to",
+            "I stopped {to rest}."
+          ],
+          [
+            "хтось інший",
+            "so + can, will",
+            "Move {so I can} see."
+          ],
+          [
+            "щоб не",
+            "so … don't, won't",
+            "Run {so you don't} miss it."
+          ],
+          [
+            "про минуле",
+            "so … could, would, didn't",
+            "I hid it {so he wouldn't} find it."
+          ],
+          [
+            "для чого річ",
+            "for + -ing",
+            "It's {for opening} cans."
+          ]
+        ]
+      },
+      "hints": [
+        "У розмові частіше просто {so}, а {so that} чіткіше.",
+        "Мета ще чинна? Можна й {can}, {don't}: I wrote it down {so I don't} forget.",
+        "Офіційне «щоб не»: {in order not to} wake him, {so as not to} wake him.",
+        "Питаєш про мету: {What} is it {for}?"
+      ],
+      "compare": [
+        {
+          "en": "It was hot, {so} I left.",
+          "uk": "Тому: наслідок."
+        },
+        {
+          "en": "I left {so} I could sleep.",
+          "uk": "Щоб: мета."
+        }
+      ],
+      "mistake": {
+        "wrong": "I came for see you.",
+        "right": "I came {to see} you.",
+        "why": "Українське «для» стає for, але перед дієсловом мета – це to."
+      },
+      "see": [
+        "linking-words",
+        "to-or-ing"
+      ]
+    },
+    {
+      "id": "what-i-like",
+      "title": "What I like is… It was Sam who…",
+      "uk": "Винести головне наперед",
+      "search": [
+        "what i like is",
+        "what i need is",
+        "all i want is",
+        "the thing is",
+        "the best part is",
+        "it was me who",
+        "it is that",
+        "cleft sentences",
+        "cleft",
+        "emphasis",
+        "те що",
+        "саме",
+        "що мені подобається",
+        "усе що",
+        "найкраще те",
+        "наголос"
+      ],
+      "short": "Рамка виносить головне: {What I need is} help. {All I want is} help. {It was Sam who} helped.",
+      "table": {
+        "head": [
+          "Зміст",
+          "Рамка",
+          "Приклад"
+        ],
+        "rows": [
+          [
+            "те, що…",
+            "What … is",
+            "{What I miss is} the sun."
+          ],
+          [
+            "ціла думка",
+            "What … is that",
+            "{What I like is that} it's free."
+          ],
+          [
+            "лише це",
+            "All … is",
+            "{All I ate was} an apple."
+          ],
+          [
+            "найкраще, біда",
+            "The best part is",
+            "{The problem is} the price."
+          ],
+          [
+            "саме він",
+            "It was … who, that",
+            "{It was Mom who} won."
+          ]
+        ]
+      },
+      "hints": [
+        "Усередині рамки порядок звичайний: what {I like}, а не what do I like.",
+        "Після названого слова – {that}: the thing {that} I like.",
+        "Про минуле: What I {liked was} the end.",
+        "Головне – дія: What I did was {call} her."
+      ],
+      "compare": [
+        {
+          "en": "{What do you need}?",
+          "uk": "Питання."
+        },
+        {
+          "en": "{What you need} is sleep.",
+          "uk": "Те, що тобі треба."
+        }
+      ],
+      "mistake": {
+        "wrong": "What I like it's the music.",
+        "right": "What I like {is} the music.",
+        "why": "Українське «це» проситься як it, але what I like уже стоїть на місці підмета."
+      },
+      "see": [
+        "relative-clauses"
+      ]
     }
   ],
   "irregular": [
